@@ -399,21 +399,21 @@
     }
   },
   "street": {
-    "asOf": "2026-11-23",
+    "asOf": "2026-11-29",
     "source": {
-      "label": "StockAnalysis / S&P Global Market Intelligence (40 analysts); recent actions via TipRanks, TheFly, StreetInsider",
+      "label": "StockAnalysis / S&P Global Market Intelligence (41 analysts); individual actions via TipRanks",
       "url": "https://stockanalysis.com/stocks/spcx/forecast/"
     },
     "rating": "Buy",
-    "analysts": 40,
+    "analysts": 41,
     "priceTarget": {
       "low": 70,
-      "average": 257.5,
-      "median": 250,
+      "average": 256.25,
+      "median": 247.5,
       "high": 800
     },
     "ratings": {
-      "strongBuy": 24,
+      "strongBuy": 25,
       "buy": 8,
       "hold": 6,
       "sell": 0,
@@ -421,31 +421,55 @@
     },
     "revenueFY2026": {
       "low": 40800,
-      "avg": 49020,
-      "high": 54500,
+      "avg": 49060,
+      "high": 53100,
       "unit": "million USD"
     },
     "revenueFY2027": {
-      "avg": 182260,
+      "avg": 181860,
       "unit": "million USD",
-      "note": "Consensus average per StockAnalysis, 23 Nov 2026."
+      "note": "Consensus average per StockAnalysis (S&P Global), 29 Nov 2026."
     },
     "recent": [
       {
         "firm": "Jefferies",
         "analyst": "Sheila Kahyaoglu",
-        "action": "Initiates",
+        "action": "Maintains",
         "rating": "Buy",
         "target": 210,
-        "date": "2026-11-22"
+        "date": "2026-11-29"
       },
       {
         "firm": "Morgan Stanley",
         "analyst": "Adam Jonas",
-        "action": "Maintains",
+        "action": "Reiterates",
         "rating": "Buy",
         "target": 300,
-        "date": "2026-11-20"
+        "date": "2026-11-25"
+      },
+      {
+        "firm": "Bank of America Securities",
+        "analyst": "Ronald Epstein",
+        "action": "Maintains",
+        "rating": "Buy",
+        "target": 275,
+        "date": "2026-11-25"
+      },
+      {
+        "firm": "RBC Capital",
+        "analyst": "Kenneth Herbert",
+        "action": "Maintains",
+        "rating": "Buy",
+        "target": 225,
+        "date": "2026-11-24"
+      },
+      {
+        "firm": "Mizuho Securities",
+        "analyst": "Greg Konrad",
+        "action": "Initiates",
+        "rating": "Buy",
+        "target": 205,
+        "date": "2026-11-23"
       },
       {
         "firm": "HSBC",
@@ -502,13 +526,6 @@
         "rating": "Buy",
         "target": 250,
         "date": "2026-11-16"
-      },
-      {
-        "firm": "Bank of America Securities",
-        "analyst": "Ronald Epstein",
-        "action": "Maintains",
-        "rating": "Buy",
-        "date": "2026-11-10"
       },
       {
         "firm": "Stifel Nicolaus",
