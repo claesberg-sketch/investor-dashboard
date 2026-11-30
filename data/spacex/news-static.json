@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27T08:47:04+01:00",
+  "updated": "2026-11-30T08:05:47+01:00",
   "items": [
     {
       "id": "pr-invest-next-generation",
@@ -74,16 +74,16 @@
     {
       "id": "pr-ussf380",
       "type": "press",
-      "date": "2026-11-18",
+      "date": "2026-11-30",
       "title": "USSF-380 mission",
-      "summary": "SpaceX’s official USSF-380 mission page says the company is targeting Saturday, 28 November 2026 for a Falcon 9 launch from Space Launch Complex 4E at Vandenberg Space Force Base, with a four-hour window opening at 8:39 p.m. PT and a backup at 6:26 p.m. PT on Sunday, 29 November. It says this will be the 27th flight for the first-stage booster, which previously launched USSF-62, OneWeb Launch 20, NROL-145, Transporter-18 and 22 Starlink missions, that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean, and that a live webcast will begin about 10 minutes prior to liftoff on the site and on X @SpaceX.",
+      "summary": "SpaceX’s official USSF-380 mission page now confirms that Falcon 9 launched the USSF-380 mission at 8:22 p.m. PT on Sunday, 29 November 2026 from Space Launch Complex 4E at Vandenberg Space Force Base in California. It says this was the 27th flight for the first-stage booster, which previously launched USSF-62, OneWeb Launch 20, NROL-145, Transporter-18 and 22 Starlink missions, and that after stage separation the first stage landed on the Of Course I Still Love You droneship in the Pacific Ocean.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/launches/ussf380",
       "topics": [
         "Launch"
       ],
-      "datetime": "2026-11-18T16:35:04Z",
-      "timeSource": "Google News first listing of the official SpaceX mission page"
+      "datetime": "2026-11-30T04:22:00Z",
+      "timeSource": "Official SpaceX USSF-380 mission page liftoff time (8:22 p.m. PT)"
     },
     {
       "id": "pr-starship-flight-15",
@@ -189,16 +189,16 @@
     {
       "id": "pr-ng25",
       "type": "press",
-      "date": "2026-10-14",
+      "date": "2026-11-29",
       "title": "NG-25 mission",
-      "summary": "SpaceX’s official NG-25 mission page says the company is targeting Sunday, 29 November 2026 for a Falcon 9 launch of Northrop Grumman’s Cygnus XL commercial resupply mission (NG-25) to the International Space Station from Space Launch Complex 40 at Cape Canaveral Space Force Station, with liftoff targeted for 10:47 a.m. ET and a backup at 10:24 a.m. ET on Monday, 30 November. It says this will be the ninth flight for the first-stage booster, which previously launched KF-01, IMAP, NROL-77, GPS III-9, CRS-34, NROL-95, CRS-35 and one Starlink mission, that after stage separation the first stage will land on Landing Zone 40 at Cape Canaveral Space Force Station, and that a live webcast will begin about 20 minutes prior to liftoff on the site and on X @SpaceX.",
+      "summary": "SpaceX’s official NG-25 mission page now confirms that Falcon 9 launched Northrop Grumman’s Cygnus XL commercial resupply mission (NG-25) to the International Space Station at 10:47 a.m. ET on Sunday, 29 November 2026 from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. It says this was the ninth flight of the first-stage booster, which previously launched KF-01, IMAP, NROL-77, GPS III-9, CRS-34, NROL-95, CRS-35 and one Starlink mission, that after stage separation the first stage landed on Landing Zone 40 at Cape Canaveral Space Force Station, and that Cygnus XL deployed at about 14 minutes 39 seconds after liftoff.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/launches/ng25",
       "topics": [
         "Launch"
       ],
-      "datetime": "2026-10-14T16:49:14Z",
-      "timeSource": "Google News first listing of the official SpaceX mission page"
+      "datetime": "2026-11-29T15:47:00Z",
+      "timeSource": "Official SpaceX NG-25 mission page liftoff time (10:47 a.m. ET)"
     },
     {
       "id": "pr-cursor",

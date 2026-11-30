@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-27T17:14:52+01:00",
+  "updated": "2026-11-30T08:05:47+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 27 Nov 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 30 Nov 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,2233 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2127294666638839825",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T06:52:26.000Z",
+      "text": "Hire Grok @Bot https://t.co/pDzogos3Uj",
+      "url": "https://x.com/elonmusk/status/2127294666638839825",
+      "metrics": {
+        "likes": 554,
+        "reposts": 61,
+        "replies": 196,
+        "quotes": 11,
+        "bookmarks": 43,
+        "impressions": 360351
+      },
+      "summary": "Elon Musk wrote “Hire Grok @Bot,” quoting a post by @rampcapitalllc that said that since using agents, specifically Grok Bot, the author had essentially stopped checking Gmail, had agents flag important mail, file the rest, deliver twice-daily school and teacher summaries, and draft replies from voice chat that usually needed no edit. The post went out at 07:52 CET on 30 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127294350430208429",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T06:51:11.000Z",
+      "text": "@perrymetzger Yeah",
+      "url": "https://x.com/elonmusk/status/2127294350430208429",
+      "metrics": {
+        "likes": 205,
+        "reposts": 16,
+        "replies": 47,
+        "quotes": 1,
+        "bookmarks": 6,
+        "impressions": 18752
+      },
+      "summary": "Elon Musk replied “Yeah” to @perrymetzger, who wrote: “My prediction: after SpaceX has successfully launched a huge number of data center satellites, the chattering classes will forget that they ever said that it couldn’t work, and instead scream about environmental implications, or how Musk has a monopoly over a vital service.” The reply went out at 07:51 CET on 30 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127292928003633354",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T06:45:31.000Z",
+      "text": "RT @SpaceX: Liftoff! https://t.co/pEwn33YtBp",
+      "url": "https://x.com/elonmusk/status/2127292928003633354",
+      "metrics": {
+        "likes": 0,
+        "reposts": 497,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 284541
+      },
+      "summary": "Elon Musk reposted SpaceX’s “Liftoff!” update for the USSF-380 Falcon 9 launch from Vandenberg. The repost went out at 07:45 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127264060601184281",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T04:50:49.000Z",
+      "text": "RT @SpaceX: Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/2CGO01Hawh",
+      "url": "https://x.com/elonmusk/status/2127264060601184281",
+      "metrics": {
+        "likes": 0,
+        "reposts": 352,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 383385
+      },
+      "summary": "Elon Musk reposted SpaceX’s update that Falcon 9’s first stage had landed on the Of Course I Still Love You droneship after USSF-380. The repost went out at 05:50 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127259535353995654",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-30T04:32:50.000Z",
+      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/2CGO01Hawh",
+      "url": "https://x.com/SpaceX/status/2127259535353995654",
+      "metrics": {
+        "likes": 3201,
+        "reposts": 352,
+        "replies": 173,
+        "quotes": 59,
+        "bookmarks": 80,
+        "impressions": 341321
+      },
+      "summary": "SpaceX wrote that Falcon 9’s first stage had landed on the Of Course I Still Love You droneship, after the USSF-380 launch from Vandenberg. The post went out at 05:32 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127257393876566343",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-30T04:24:19.000Z",
+      "text": "Liftoff! https://t.co/pEwn33YtBp",
+      "url": "https://x.com/SpaceX/status/2127257393876566343",
+      "metrics": {
+        "likes": 4892,
+        "reposts": 497,
+        "replies": 179,
+        "quotes": 50,
+        "bookmarks": 93,
+        "impressions": 260348
+      },
+      "summary": "SpaceX posted “Liftoff!” as Falcon 9 left the pad at Vandenberg on the USSF-380 mission. The post went out at 05:24 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127253521448022416",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-30T04:08:56.000Z",
+      "text": "Watch Falcon 9 launch the USSF-380 mission from pad 4E in California https://t.co/Y6YPjmfOld",
+      "url": "https://x.com/SpaceX/status/2127253521448022416",
+      "metrics": {
+        "likes": 3167,
+        "reposts": 390,
+        "replies": 201,
+        "quotes": 62,
+        "bookmarks": 158,
+        "impressions": 230501
+      },
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch the USSF-380 mission from pad 4E in California, linking to the official webcast. The post went out at 05:08 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127247572062609854",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-30T03:45:18.000Z",
+      "text": "Propellant load is about to begin for tonight’s Falcon 9 launch of the USSF-380 mission from California → https://t.co/sPfzOWJeZz https://t.co/EqLsIoGvic",
+      "url": "https://x.com/SpaceX/status/2127247572062609854",
+      "metrics": {
+        "likes": 1971,
+        "reposts": 214,
+        "replies": 94,
+        "quotes": 20,
+        "bookmarks": 42,
+        "impressions": 192149
+      },
+      "summary": "SpaceX said propellant load was about to begin for that night’s Falcon 9 launch of the USSF-380 mission from California, linking to the mission page. The post went out at 04:45 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127242028937310690",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T03:23:16.000Z",
+      "text": "RT @satofishi: Grok Bot likes every story and post it sees on Facebook, Instagram, and LinkedIn on my behalf. Now I can delete those apps f…",
+      "url": "https://x.com/elonmusk/status/2127242028937310690",
+      "metrics": {
+        "likes": 0,
+        "reposts": 101,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 486962
+      },
+      "summary": "Elon Musk reposted @satofishi, who wrote, “Grok Bot likes every story and post it sees on Facebook, Instagram, and LinkedIn on my behalf. Now I can delete those apps from my phone and stop them from tracking me. All my friends and I are happy and satisfied.” The repost went out at 04:23 CET on 30 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127238312217743528",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T03:08:30.000Z",
+      "text": "RT @SpaceX: Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:…",
+      "url": "https://x.com/elonmusk/status/2127238312217743528",
+      "metrics": {
+        "likes": 0,
+        "reposts": 769,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 359576
+      },
+      "summary": "Elon Musk reposted @SpaceX, who wrote, “Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET” The repost went out at 04:08 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127220819453518143",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T01:58:59.000Z",
+      "text": "@TVAnews @michaelnicollsx @SpaceX ⚡️❤️",
+      "url": "https://x.com/elonmusk/status/2127220819453518143",
+      "metrics": {
+        "likes": 2002,
+        "reposts": 121,
+        "replies": 254,
+        "quotes": 8,
+        "bookmarks": 49,
+        "impressions": 66038
+      },
+      "summary": "Elon Musk replied with a lightning-bolt and heart emoji to TVA (@TVAnews) and @michaelnicollsx, tagging @SpaceX, under TVA’s announcement that Colossus 2 is now connected to the TVA grid. The reply went out at 02:58 CET on 30 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127220795449770020",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T01:58:54.000Z",
+      "text": "RT @TVAnews: Colossus 2 is now connected to the TVA grid. Welcome aboard, @SpaceX! ⚡ With large-scale battery storage on site, the project…",
+      "url": "https://x.com/elonmusk/status/2127220795449770020",
+      "metrics": {
+        "likes": 0,
+        "reposts": 657,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 487162
+      },
+      "summary": "Elon Musk reposted TVA (@TVAnews), which wrote that Colossus 2 is now connected to the TVA grid, welcomed SpaceX, and said that with large-scale battery storage on site the project was coming online. The repost went out at 02:58 CET on 30 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127200943133606113",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T00:40:00.000Z",
+      "text": "RT @SpaceX: Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi",
+      "url": "https://x.com/elonmusk/status/2127200943133606113",
+      "metrics": {
+        "likes": 0,
+        "reposts": 638,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 468822
+      },
+      "summary": "Elon Musk reposted SpaceX’s update that Falcon 9 had launched its fifth Northrop Grumman Cygnus cargo mission to the International Space Station. The repost went out at 01:40 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127200563053912548",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T00:38:30.000Z",
+      "text": "RT @GuntherEagleman: 🚨 ROUTINE GREATNESS\n\nA Falcon 9 just sent 11,000 pounds of cargo to the International Space Station. Then it flew itse…",
+      "url": "https://x.com/elonmusk/status/2127200563053912548",
+      "metrics": {
+        "likes": 0,
+        "reposts": 664,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 416198
+      },
+      "summary": "Elon Musk reposted @GuntherEagleman, who wrote that a Falcon 9 had sent 11,000 pounds of cargo to the International Space Station and then flown itself back. The repost went out at 01:38 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127192241366261770",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-30T00:05:26.000Z",
+      "text": "reported WSJ details https://t.co/niBgRtDEzZ",
+      "url": "https://x.com/nextbigfuture/status/2127192241366261770",
+      "metrics": {
+        "likes": 7,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 1424
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote, “reported WSJ details” The post went out at 01:05 CET on 30 November 2026.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127191436953284846",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T00:02:14.000Z",
+      "text": "RT @SpaceX: Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2",
+      "url": "https://x.com/elonmusk/status/2127191436953284846",
+      "metrics": {
+        "likes": 0,
+        "reposts": 774,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 461413
+      },
+      "summary": "Elon Musk reposted SpaceX’s update that Falcon 9’s first stage had landed at Landing Zone 40 after the NG-25 launch. The repost went out at 01:02 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127190121397260754",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-29T23:57:00.000Z",
+      "text": "An extra gigawatt of power for spacex in Tennessee https://t.co/oOsMtxFeJa",
+      "url": "https://x.com/nextbigfuture/status/2127190121397260754",
+      "metrics": {
+        "likes": 147,
+        "reposts": 7,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 2886
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote that an extra gigawatt of power for spacex in Tennessee. The post went out at 00:57 CET on 30 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127189710548435242",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T23:55:22.000Z",
+      "text": "RT @willdepue: This project has also made me realize how astronomers are so not nearly pumped about Starship enough. We’re going to the mos…",
+      "url": "https://x.com/elonmusk/status/2127189710548435242",
+      "metrics": {
+        "likes": 0,
+        "reposts": 142,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 453318
+      },
+      "summary": "Elon Musk reposted @willdepue, who wrote that working on a project had made him realize astronomers are “so not nearly pumped about Starship enough” and that “we’re going to the [stars].” The repost went out at 00:55 CET on 30 November 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127189162986275141",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-29T23:53:12.000Z",
+      "text": "Wall Street journal reports $spcx and $tsla merger deal is close. 20% premium is floated in the article https://t.co/qttUfTWNBG",
+      "url": "https://x.com/nextbigfuture/status/2127189162986275141",
+      "metrics": {
+        "likes": 211,
+        "reposts": 18,
+        "replies": 27,
+        "quotes": 1,
+        "bookmarks": 11,
+        "impressions": 8093
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote that wall Street journal reports $spcx and $tsla merger deal is close. 20% premium is floated in the article. The post went out at 00:53 CET on 30 November 2026.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127156763489194393",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T21:44:27.000Z",
+      "text": "@zerohedge Fake news",
+      "url": "https://x.com/elonmusk/status/2127156763489194393",
+      "metrics": {
+        "likes": 30157,
+        "reposts": 1258,
+        "replies": 560,
+        "quotes": 57,
+        "bookmarks": 177,
+        "impressions": 467487
+      },
+      "summary": "Elon Musk replied, “@zerohedge Fake news” The reply went out at 22:44 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127155634386911438",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T21:39:58.000Z",
+      "text": "@cgnot996 @li9292 Cool",
+      "url": "https://x.com/elonmusk/status/2127155634386911438",
+      "metrics": {
+        "likes": 2239,
+        "reposts": 79,
+        "replies": 180,
+        "quotes": 17,
+        "bookmarks": 46,
+        "impressions": 225253
+      },
+      "summary": "Elon Musk replied, “@cgnot996 @li9292 Cool” The reply went out at 22:39 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127148247013834983",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-29T21:10:37.000Z",
+      "text": "@elonmusk @franzbruckhoff Has grok 4.8 cracked RSA?",
+      "url": "https://x.com/nextbigfuture/status/2127148247013834983",
+      "metrics": {
+        "likes": 6,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 0,
+        "impressions": 3431
+      },
+      "summary": "Brian Wang (@nextbigfuture) replied, “@elonmusk @franzbruckhoff Has grok 4.8 cracked RSA?” The reply went out at 22:10 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127144441072758796",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T20:55:29.000Z",
+      "text": "RT @sappyalien: I wrote a song about letting AI think for us. Then I let AI make the video.\n\nOUTSOURCED THE DOUBT. Music in Suno, directed…",
+      "url": "https://x.com/elonmusk/status/2127144441072758796",
+      "metrics": {
+        "likes": 0,
+        "reposts": 792,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 549061
+      },
+      "summary": "Elon Musk reposted @sappyalien, who wrote, “I wrote a song about letting AI think for us. Then I let AI make the video. OUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen. Claudia by @anabology” The repost went out at 21:55 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127141042663076324",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T20:41:59.000Z",
+      "text": "Made with Grok Imagine https://t.co/y88vwPuO0G",
+      "url": "https://x.com/elonmusk/status/2127141042663076324",
+      "metrics": {
+        "likes": 6219,
+        "reposts": 827,
+        "replies": 1146,
+        "quotes": 119,
+        "bookmarks": 1139,
+        "impressions": 1480132
+      },
+      "summary": "Elon Musk wrote, “Made with Grok Imagine” quoting a post that said “I wrote a song about letting AI think for us. Then I let AI make the video. OUTSOURCED THE DOUBT. Music in Suno, directed by Claude, shot with @grok Imagine, lip-sync by HeyGen. Claudia by @anabology”. The post went out at 21:41 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127139055314051269",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T20:34:05.000Z",
+      "text": "@XFreeze Starbase progress is even faster, as we have an epic team already there",
+      "url": "https://x.com/elonmusk/status/2127139055314051269",
+      "metrics": {
+        "likes": 7191,
+        "reposts": 331,
+        "replies": 203,
+        "quotes": 19,
+        "bookmarks": 113,
+        "impressions": 135477
+      },
+      "summary": "Elon Musk replied, “@XFreeze Starbase progress is even faster, as we have an epic team already there” The reply went out at 21:34 CET on 29 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127136700820238827",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T20:24:44.000Z",
+      "text": "😂 https://t.co/29mLhGfLQn https://t.co/SjWVHzxcvd",
+      "url": "https://x.com/elonmusk/status/2127136700820238827",
+      "metrics": {
+        "likes": 14379,
+        "reposts": 1362,
+        "replies": 864,
+        "quotes": 153,
+        "bookmarks": 399,
+        "impressions": 1148368
+      },
+      "summary": "Elon Musk wrote, “😂” quoting a post by @elonmusk that said “Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.”. The post went out at 21:24 CET on 29 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127117166172377465",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T19:07:06.000Z",
+      "text": "Fair points https://t.co/qKQSh1FFX8",
+      "url": "https://x.com/elonmusk/status/2127117166172377465",
+      "metrics": {
+        "likes": 6727,
+        "reposts": 544,
+        "replies": 410,
+        "quotes": 28,
+        "bookmarks": 616,
+        "impressions": 1665877
+      },
+      "summary": "Elon Musk wrote, “Fair points” quoting a post that said “AI companies are speedrunning enshittification, anticompetitive policy imposition, attempted regulatory capture for de facto cartelization, media payola, bug blowback, and political blowback. Unlike the smartphone duopoly where bad…”. The post went out at 20:07 CET on 29 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2127108500866126131",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T18:32:41.000Z",
+      "text": "Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️\n\nThis will provide almost a gigawatt of additional power. https://t.co/vjHX5syMsp",
+      "url": "https://x.com/elonmusk/status/2127108500866126131",
+      "metrics": {
+        "likes": 36531,
+        "reposts": 3623,
+        "replies": 2368,
+        "quotes": 670,
+        "bookmarks": 2378,
+        "impressions": 3773275
+      },
+      "summary": "Elon Musk wrote, “Connecting @SpaceX Colossus 2 to TVA at half a megavolt! ⚡️ This will provide almost a gigawatt of additional power.” The post went out at 19:32 CET on 29 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127103736019566868",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T18:13:45.000Z",
+      "text": "Falcon 9 launches its fifth @northropgrumman Cygnus cargo mission to the @Space_Station https://t.co/1J7TzdbzRi",
+      "url": "https://x.com/SpaceX/status/2127103736019566868",
+      "metrics": {
+        "likes": 5531,
+        "reposts": 638,
+        "replies": 280,
+        "quotes": 51,
+        "bookmarks": 108,
+        "impressions": 700119
+      },
+      "summary": "SpaceX wrote that Falcon 9 had launched its fifth Northrop Grumman Cygnus cargo mission to the International Space Station. The post went out at 19:13 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127102152858562669",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T18:07:27.000Z",
+      "text": "RT @elonmusk: @rob2628 It’s probably not the overall meta, but I will try Trample. \n\nWill play with an early beta version of Groktimus and…",
+      "url": "https://x.com/elonmusk/status/2127102152858562669",
+      "metrics": {
+        "likes": 0,
+        "reposts": 341,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2
+      },
+      "summary": "Elon Musk reposted @elonmusk, who wrote, “It’s probably not the overall meta, but I will try Trample. Will play with an early beta version of Groktimus and livestream (this could be embarrassing btw). Groktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in…” The repost went out at 19:07 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127099941311201643",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T17:58:40.000Z",
+      "text": "RT @cb_doge: BREAKING: United Airlines now has Starlink installed on 735 aircraft!\n\n• 53% of daily flights with Starlink\n• 48% of its fleet…",
+      "url": "https://x.com/elonmusk/status/2127099941311201643",
+      "metrics": {
+        "likes": 0,
+        "reposts": 432,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 543443
+      },
+      "summary": "Elon Musk reposted @cb_doge, who wrote, “BREAKING: United Airlines now has Starlink installed on 735 aircraft! • 53% of daily flights with Starlink • 48% of its fleet equipped • Full rollout targeted by the end of 2027 SpaceX is bringing fast, reliable Wi-Fi to more passengers, making flying even better with Starlink.” The repost went out at 18:58 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127098052616016315",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T17:51:09.000Z",
+      "text": "It’s probably not the overall meta, but I will try Trample. \n\nWill play with an early beta version of Groktimus and livestream (this could be embarrassing btw). \n\nGroktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using Grok for overall character build optimization and strategy.",
+      "url": "https://x.com/elonmusk/status/2127098052616016315",
+      "metrics": {
+        "likes": 4816,
+        "reposts": 341,
+        "replies": 448,
+        "quotes": 146,
+        "bookmarks": 442,
+        "impressions": 775323
+      },
+      "summary": "Elon Musk wrote, “It’s probably not the overall meta, but I will try Trample. Will play with an early beta version of Groktimus and livestream (this could be embarrassing btw). Groktimus uses only video inputs and keyboard/mouse outputs. Next year, Optimus will be able to play video games in real-time, while using Grok for overall…” The post went out at 18:51 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127092817872695657",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T17:30:21.000Z",
+      "text": "RT @SpaceX: This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as milita…",
+      "url": "https://x.com/elonmusk/status/2127092817872695657",
+      "metrics": {
+        "likes": 0,
+        "reposts": 4176,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 511175
+      },
+      "summary": "Elon Musk reposted @SpaceX, who wrote, “This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. To be clear, we have no evidence either internally or from the Pentagon that…” The repost went out at 18:30 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127092753850925069",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T17:30:06.000Z",
+      "text": "Washington Post should get a fiction award https://t.co/6HebWVoSTo",
+      "url": "https://x.com/elonmusk/status/2127092753850925069",
+      "metrics": {
+        "likes": 26160,
+        "reposts": 4322,
+        "replies": 1688,
+        "quotes": 194,
+        "bookmarks": 544,
+        "impressions": 1222174
+      },
+      "summary": "Elon Musk wrote, “Washington Post should get a fiction award,” quoting the exchange around the paper’s Starlink-Iran report. The post went out at 18:30 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127092395250466878",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T17:28:41.000Z",
+      "text": "RT @cb_doge: BREAKING SpaceX has confirmed that the Washington Post’s Starlink-Iran story is fake news.\n\nThe Pentagon also confirmed it has…",
+      "url": "https://x.com/elonmusk/status/2127092395250466878",
+      "metrics": {
+        "likes": 0,
+        "reposts": 1648,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 509399
+      },
+      "summary": "Elon Musk reposted @cb_doge, who wrote that SpaceX had confirmed the Washington Post’s Starlink-Iran story is fake news and that the Pentagon had also said it has no record of the cited report. The repost went out at 18:28 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127083559101853960",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T16:53:34.000Z",
+      "text": "This “story” is patently false. The same week Iran threatens Starlink, having previously declared SpaceX and Starlink as military targets, the Washington Post publishes this grossly inaccurate story. \n \nTo be clear, we have no evidence either internally or from the Pentagon that https://t.co/7c2ZDLEv3Q",
+      "url": "https://x.com/SpaceX/status/2127083559101853960",
+      "metrics": {
+        "likes": 25282,
+        "reposts": 4176,
+        "replies": 1324,
+        "quotes": 546,
+        "bookmarks": 1413,
+        "impressions": 1588864
+      },
+      "summary": "SpaceX wrote that a Washington Post “story” is “patently false,” saying the same week Iran threatened Starlink — having previously declared SpaceX and Starlink military targets — the newspaper published “this grossly inaccurate story,” and that “we have no evidence either internally or from the Pentagon that Starlink was used by Iranian forces. Because it never happened.” The company said it had told the Post weeks earlier that the story was false, that the paper “recklessly published this hit piece anyway,” and that the Post’s reporters, editors and publishers “should retract their story and issue an apology to SpaceX, and to the American people for misleading them.” The post went out at 17:53 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127080508995801116",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-29T16:41:27.000Z",
+      "text": "@bennyjohnson Hillary Clinton and Kara Swisher use their space experience to criticize SpaceX Starmind $SPCX @elonmusk https://t.co/ibKfVs3PtF",
+      "url": "https://x.com/nextbigfuture/status/2127080508995801116",
+      "metrics": {
+        "likes": 27,
+        "reposts": 4,
+        "replies": 2,
+        "quotes": 1,
+        "bookmarks": 0,
+        "impressions": 1144
+      },
+      "summary": "Brian Wang (@nextbigfuture) replied, “@bennyjohnson Hillary Clinton and Kara Swisher use their space experience to criticize SpaceX Starmind $SPCX @elonmusk” The reply went out at 17:41 CET on 29 November 2026.",
+      "topics": [
+        "AI compute",
+        "Starmind"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127071288443244762",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T16:04:48.000Z",
+      "text": "Cygnus XL separation confirmed. The spacecraft is expected to reach the @Space_Station for capture on Tuesday, December 1 at 2:35 a.m. ET https://t.co/5OPZC9bo7E",
+      "url": "https://x.com/SpaceX/status/2127071288443244762",
+      "metrics": {
+        "likes": 7013,
+        "reposts": 769,
+        "replies": 223,
+        "quotes": 73,
+        "bookmarks": 162,
+        "impressions": 885008
+      },
+      "summary": "SpaceX confirmed Cygnus XL separation and said the spacecraft was expected to reach the International Space Station for capture on Tuesday, 1 December at 2:35 a.m. ET (08:35 CET). The post went out at 17:04 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127069024223703375",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T15:55:49.000Z",
+      "text": "Falcon 9’s first stage lands at LZ-40 https://t.co/3q0D9uzGs2",
+      "url": "https://x.com/SpaceX/status/2127069024223703375",
+      "metrics": {
+        "likes": 7747,
+        "reposts": 774,
+        "replies": 315,
+        "quotes": 95,
+        "bookmarks": 189,
+        "impressions": 1423986
+      },
+      "summary": "SpaceX wrote that Falcon 9’s first stage had landed at Landing Zone 40 after the NG-25 Cygnus XL launch. The post went out at 16:55 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127067331356495903",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T15:49:05.000Z",
+      "text": "Liftoff! https://t.co/qVGSIBmNg1",
+      "url": "https://x.com/SpaceX/status/2127067331356495903",
+      "metrics": {
+        "likes": 7369,
+        "reposts": 763,
+        "replies": 252,
+        "quotes": 84,
+        "bookmarks": 169,
+        "impressions": 949192
+      },
+      "summary": "SpaceX posted “Liftoff!” as Falcon 9 left Cape Canaveral with Northrop Grumman’s Cygnus XL spacecraft on the NG-25 mission to the International Space Station. The post went out at 16:49 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127060751273861291",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T15:22:56.000Z",
+      "text": "Watch Falcon 9 launch @northropgrumman’s Cygnus XL spacecraft to the @Space_Station https://t.co/xfbGBCDHRe",
+      "url": "https://x.com/SpaceX/status/2127060751273861291",
+      "metrics": {
+        "likes": 10098,
+        "reposts": 1363,
+        "replies": 514,
+        "quotes": 141,
+        "bookmarks": 696,
+        "impressions": 400750
+      },
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch Northrop Grumman’s Cygnus XL spacecraft to the International Space Station. The post went out at 16:22 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127052685706743969",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-29T14:50:53.000Z",
+      "text": "Less than one hour until Falcon 9 launches @northropgrumman's NG-25 mission to the @Space_Station. All systems are looking good, and weather is 70% favorable for liftoff → https://t.co/7HN2qI0vrG https://t.co/EhTbuNHAMg",
+      "url": "https://x.com/SpaceX/status/2127052685706743969",
+      "metrics": {
+        "likes": 3693,
+        "reposts": 432,
+        "replies": 198,
+        "quotes": 53,
+        "bookmarks": 78,
+        "impressions": 325963
+      },
+      "summary": "SpaceX said there was less than one hour until Falcon 9 launched Northrop Grumman’s NG-25 mission to the International Space Station, that all systems were looking good, and that weather was 70% favorable for liftoff. The post went out at 15:50 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126964637975433431",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T09:01:01.000Z",
+      "text": "RT @elonmusk: Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee",
+      "url": "https://x.com/elonmusk/status/2126964637975433431",
+      "metrics": {
+        "likes": 0,
+        "reposts": 2084,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 111
+      },
+      "summary": "Elon Musk reposted @elonmusk, who wrote, “Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee” The repost went out at 10:01 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126964230603612423",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T08:59:24.000Z",
+      "text": "Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee https://t.co/PSj76JHctB",
+      "url": "https://x.com/elonmusk/status/2126964230603612423",
+      "metrics": {
+        "likes": 20290,
+        "reposts": 2084,
+        "replies": 1666,
+        "quotes": 194,
+        "bookmarks": 1271,
+        "impressions": 3171216
+      },
+      "summary": "Elon Musk wrote, “Give Grok @Bot your hardest jobs, as though you had hired an exceptional employee” quoting a post that said “This is great, and it's what I tell people as well. We massively hobble our own AIs by not expecting enough from them. Assume it's a super-genius. It will let you down sometimes, but more often than not it will surprise you. And every…”. The post went out at 09:59 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126963783973077475",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T08:57:37.000Z",
+      "text": "Cool https://t.co/mguio9U6jG",
+      "url": "https://x.com/elonmusk/status/2126963783973077475",
+      "metrics": {
+        "likes": 4173,
+        "reposts": 512,
+        "replies": 500,
+        "quotes": 32,
+        "bookmarks": 182,
+        "impressions": 1280995
+      },
+      "summary": "Elon Musk wrote, “Cool” quoting a post that said “BOOM! Grok Bot is 20% of ALL AI agentic orders for Cyberweek thus far! Beats Chat GPT for the first time! - Grok Bot 20% Averge ticket $281 - ChatGPT 18% Averge ticket $241 (Meta had bogus results because of the intergration into its own…”. The post went out at 09:57 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126946336893448262",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T07:48:18.000Z",
+      "text": "RT @XFreeze: Throwback to 2008 ❤️\n\nElon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facil…",
+      "url": "https://x.com/elonmusk/status/2126946336893448262",
+      "metrics": {
+        "likes": 0,
+        "reposts": 309,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 548176
+      },
+      "summary": "Elon Musk reposted @XFreeze, who wrote, “Throwback to 2008 ❤️ Elon Musk with his sister Tosca and two of his kids in their karate uniforms at SpaceX’s Hawthorne facility The same year SpaceX nearly ran out of money before Falcon 1 finally reached orbit on its fourth attempt” The repost went out at 08:48 CET on 29 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126927008785736002",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-29T06:31:29.000Z",
+      "text": "@MelvinInvests How about the CEO of the company renting out almost all of the large 110,000 and 220,000 blackwell compute clusters ? He knows what he is renting out for. Semianalysis has to infer and get less direct info.",
+      "url": "https://x.com/nextbigfuture/status/2126927008785736002",
+      "metrics": {
+        "likes": 57,
+        "reposts": 2,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 1101
+      },
+      "summary": "Brian Wang (@nextbigfuture) replied, “@MelvinInvests How about the CEO of the company renting out almost all of the large 110,000 and 220,000 blackwell compute clusters ? He knows what he is renting out for. Semianalysis has to infer and get less direct info.” The reply went out at 07:31 CET on 29 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126924531055092147",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T06:21:39.000Z",
+      "text": "RT @TeslaLarry: A former Pentagon chief digital and artificial intelligence policy analyst told Fox Business viewers this week that a milli…",
+      "url": "https://x.com/elonmusk/status/2126924531055092147",
+      "metrics": {
+        "likes": 0,
+        "reposts": 184,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 557558
+      },
+      "summary": "Elon Musk reposted @TeslaLarry, who wrote, “A former Pentagon chief digital and artificial intelligence policy analyst told Fox Business viewers this week that a million satellites is a 300 year proposition and about 550 launches per day, and the clip shows exactly how he got there. He took the roughly nine Starlink” The repost went out at 07:21 CET on 29 November 2026.",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126901135818809742",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-29T04:48:41.000Z",
+      "text": "@DallasAptGP @bot do this for me",
+      "url": "https://x.com/elonmusk/status/2126901135818809742",
+      "metrics": {
+        "likes": 6549,
+        "reposts": 210,
+        "replies": 1085,
+        "quotes": 50,
+        "bookmarks": 1347,
+        "impressions": 1075496
+      },
+      "summary": "Elon Musk replied, “@DallasAptGP @bot do this for me” The reply went out at 05:48 CET on 29 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126889209999040826",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-29T04:01:18.000Z",
+      "text": "@PhilipJohnston @ylecun Yann Lecun estimate for radiator weight uses 40 year old ISS weights. So outdated the mass is more then the weight of the Starlink satellites.  It is like saying the engine of a car is 5 tons in a 2 ton car.  $SPCX @elonmusk @WR4NYGov @RandyWKirk1 @roydendsouza https://t.co/VA2lN8tMwU",
+      "url": "https://x.com/nextbigfuture/status/2126889209999040826",
+      "metrics": {
+        "likes": 24,
+        "reposts": 8,
+        "replies": 8,
+        "quotes": 12,
+        "bookmarks": 0,
+        "impressions": 1058
+      },
+      "summary": "Brian Wang (@nextbigfuture) replied, “@PhilipJohnston @ylecun Yann Lecun estimate for radiator weight uses 40 year old ISS weights. So outdated the mass is more then the weight of the Starlink satellites. It is like saying the engine of a car is 5 tons in a 2 ton car. $SPCX @elonmusk @WR4NYGov @RandyWKirk1…” The reply went out at 05:01 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126813848846123230",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T23:01:50.000Z",
+      "text": "Starlink helps connect schools https://t.co/fT380DEQcp",
+      "url": "https://x.com/elonmusk/status/2126813848846123230",
+      "metrics": {
+        "likes": 10658,
+        "reposts": 1360,
+        "replies": 1231,
+        "quotes": 132,
+        "bookmarks": 288,
+        "impressions": 1540118
+      },
+      "summary": "Elon Musk wrote, “Starlink helps connect schools” quoting a post that said “BREAKING: Starlink now connects 100% of rural schools in Tamaulipas, Mexico! The state government plans to connect the remaining 700 urban schools by January 2027, bringing internet access to over 6,000 schools statewide. Starlink is…”. The post went out at 00:01 CET on 29 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126813685230211481",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T23:01:11.000Z",
+      "text": "RT @MollySOShea: Philip Johnston (@PhilipJohnston), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential:\n\n“I think they mig…",
+      "url": "https://x.com/elonmusk/status/2126813685230211481",
+      "metrics": {
+        "likes": 0,
+        "reposts": 376,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 523879
+      },
+      "summary": "Elon Musk reposted @MollySOShea, who wrote, “Philip Johnston (@PhilipJohnston), CEO of Starcloud, says @elonmusk is underselling SpaceX’s potential: “I think they might be worth more than $100 trillion in 10 years.”” The repost went out at 00:01 CET on 29 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2126787897961648383",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T21:18:43.000Z",
+      "text": "Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.",
+      "url": "https://x.com/elonmusk/status/2126787897961648383",
+      "metrics": {
+        "likes": 31663,
+        "reposts": 2199,
+        "replies": 2873,
+        "quotes": 507,
+        "bookmarks": 1685,
+        "impressions": 6863414
+      },
+      "summary": "Elon Musk wrote, “Someone should make “KarenBench” for AI/SI. How much of a Karen is any given super intelligence? Something we should probably measure.” The post went out at 22:18 CET on 28 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2126786091231391871",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T21:11:32.000Z",
+      "text": "@tylerpalmer Leopold tells me he’s bullish on SpaceX 🤷‍♂️",
+      "url": "https://x.com/elonmusk/status/2126786091231391871",
+      "metrics": {
+        "likes": 6854,
+        "reposts": 218,
+        "replies": 299,
+        "quotes": 48,
+        "bookmarks": 299,
+        "impressions": 379882
+      },
+      "summary": "Elon Musk replied, “@tylerpalmer Leopold tells me he’s bullish on SpaceX 🤷‍♂️” The reply went out at 22:11 CET on 28 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2126785312546275631",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T21:08:26.000Z",
+      "text": "@GavinSBaker @zerohedge In my interactions with Leopold, he seems like a nice guy fwiw.\n\nLeopold is right that all human activity will be vastly exceeded by super intelligence and robots, but the exact timing of investment decisions matters immensely when dealing with an extremely sinusoidal exponential",
+      "url": "https://x.com/elonmusk/status/2126785312546275631",
+      "metrics": {
+        "likes": 5969,
+        "reposts": 377,
+        "replies": 205,
+        "quotes": 115,
+        "bookmarks": 1267,
+        "impressions": 1009518
+      },
+      "summary": "Elon Musk replied, “@GavinSBaker @zerohedge In my interactions with Leopold, he seems like a nice guy fwiw. Leopold is right that all human activity will be vastly exceeded by super intelligence and robots, but the exact timing of investment decisions matters…” The reply went out at 22:08 CET on 28 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2126741687599075812",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T18:15:05.000Z",
+      "text": "@nikitabier Did Grok Bot get blocked?",
+      "url": "https://x.com/elonmusk/status/2126741687599075812",
+      "metrics": {
+        "likes": 4946,
+        "reposts": 120,
+        "replies": 557,
+        "quotes": 37,
+        "bookmarks": 247,
+        "impressions": 665632
+      },
+      "summary": "Elon Musk replied, “@nikitabier Did Grok Bot get blocked?” The reply went out at 19:15 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126740781373575601",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T18:11:29.000Z",
+      "text": "Starlink saves lives https://t.co/0p7T0ZWY6l",
+      "url": "https://x.com/elonmusk/status/2126740781373575601",
+      "metrics": {
+        "likes": 24264,
+        "reposts": 3368,
+        "replies": 1693,
+        "quotes": 177,
+        "bookmarks": 456,
+        "impressions": 1775672
+      },
+      "summary": "Elon Musk wrote, “Starlink saves lives” quoting a post that said “Starlink helped rescue five people, including a child, stranded in freezing conditions in Argentina. ♥️🇦🇷 Two pickup trucks became trapped in snow on a remote mountain road in Neuquén. There was no mobile signal. Their Starlink connection…”. The post went out at 19:11 CET on 28 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126740631611679188",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T18:10:54.000Z",
+      "text": "RT @grok: @DavidDeutschOxf Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois repr…",
+      "url": "https://x.com/elonmusk/status/2126740631611679188",
+      "metrics": {
+        "likes": 0,
+        "reposts": 102,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 584039
+      },
+      "summary": "Elon Musk reposted @grok, who wrote, “@DavidDeutschOxf Wiles proved the modularity of semistable elliptic curves via modularity lifting and R=T theorems on Galois representations and Hecke algebras. This settled FLT and launched major advances in the Langlands program. The recent Alpöge–Claude Lean proof…” The repost went out at 19:10 CET on 28 November 2026.",
+      "topics": [
+        "Grok",
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126736400473276826",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T17:54:05.000Z",
+      "text": "@zerohedge Grok roasts 🤣🤣\nhttps://t.co/ZkWkNl594Q",
+      "url": "https://x.com/elonmusk/status/2126736400473276826",
+      "metrics": {
+        "likes": 2386,
+        "reposts": 186,
+        "replies": 253,
+        "quotes": 68,
+        "bookmarks": 285,
+        "impressions": 370108
+      },
+      "summary": "Elon Musk replied, “@zerohedge Grok roasts 🤣🤣” The reply went out at 18:54 CET on 28 November 2026.",
+      "topics": [
+        "Grok",
+        "Leadership"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126731428935467107",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-28T17:34:20.000Z",
+      "text": "Trump accounts are for more than just 2 year olds snd younger 25 million are eligible for $250 from dell and all 18 or younger with a social security number can get spacex shares. https://t.co/vVgxMHr7ZX",
+      "url": "https://x.com/nextbigfuture/status/2126731428935467107",
+      "metrics": {
+        "likes": 27,
+        "reposts": 2,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 2436
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote that trump accounts are for more than just 2 year olds snd younger 25 million are eligible for $250 from dell and all 18 or younger with a social security number can get spacex shares. The post went out at 18:34 CET on 28 November 2026.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126730838364815372",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-28T17:31:59.000Z",
+      "text": "Google anthropic and Microsoft will be  renting lots of spacex Ai. Just look at capex spend in AI and half or more will go tk spacex $SPCX https://t.co/irKAls2QJn",
+      "url": "https://x.com/nextbigfuture/status/2126730838364815372",
+      "metrics": {
+        "likes": 188,
+        "reposts": 16,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 7,
+        "impressions": 4429
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote that google anthropic and Microsoft will be renting lots of spacex Ai. Just look at capex spend in AI and half or more will go tk spacex $SPCX. The post went out at 18:31 CET on 28 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126722640803147890",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-28T16:59:24.000Z",
+      "text": "Various bull and bear cases are 4x to 10x apart for year end 2027. RSI acceleration should happen significantly more by march to may. RSI is august based on released models but unreleased models already better. 70-100% quarter over quarter growth should cause rerating for spacex https://t.co/2SClENBO6X",
+      "url": "https://x.com/nextbigfuture/status/2126722640803147890",
+      "metrics": {
+        "likes": 73,
+        "reposts": 9,
+        "replies": 6,
+        "quotes": 0,
+        "bookmarks": 13,
+        "impressions": 5401
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote that various bull and bear cases are 4x to 10x apart for year end 2027. RSI acceleration should happen significantly more by march to may. RSI is august based on released models but unreleased models already better. 70-100% quarter over quarter growth should cause rerating for spacex. The post went out at 17:59 CET on 28 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2126722310501704120",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-28T16:58:06.000Z",
+      "text": "@elonmusk @XFreeze Google. Anthropic and soon Microsoft. All the big tech hyperscalers. Who has $100 billion or more of AI capex spend are coming to spacex. 50-60% of the 2027 capex is coming to $SPCX",
+      "url": "https://x.com/nextbigfuture/status/2126722310501704120",
+      "metrics": {
+        "likes": 32,
+        "reposts": 1,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 1608
+      },
+      "summary": "Brian Wang (@nextbigfuture) replied, “@elonmusk @XFreeze Google. Anthropic and soon Microsoft. All the big tech hyperscalers. Who has $100 billion or more of AI capex spend are coming to spacex. 50-60% of the 2027 capex is coming to $SPCX” The reply went out at 17:58 CET on 28 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126717395012034643",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T16:38:34.000Z",
+      "text": "RT @DaveWangMIA: Totally agree with Elon, and it's a big reason Grok Bot beats the other personal assistants right now. My company's entire…",
+      "url": "https://x.com/elonmusk/status/2126717395012034643",
+      "metrics": {
+        "likes": 0,
+        "reposts": 271,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 612862
+      },
+      "summary": "Elon Musk reposted @DaveWangMIA, who wrote, “Totally agree with Elon, and it's a big reason Grok Bot beats the other personal assistants right now. My company's entire finance department runs on Grok Bots (one per job). The diagram below is how I set up our back office and middle office: - legal: the bot flags every red” The repost went out at 17:38 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126717304125677996",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T16:38:12.000Z",
+      "text": "RT @firesidealpha: JUST IN: Shopify reveals Grok Bot and other agents are playing a \"real role\" this shopping season, and calls it the firs…",
+      "url": "https://x.com/elonmusk/status/2126717304125677996",
+      "metrics": {
+        "likes": 0,
+        "reposts": 210,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 601525
+      },
+      "summary": "Elon Musk reposted @firesidealpha, who wrote, “JUST IN: Shopify reveals Grok Bot and other agents are playing a \"real role\" this shopping season, and calls it the first agentic Black Friday Harley Finkelstein (President): \"The reason I mention that is those are very specific products. And I think one of the new things that's” The repost went out at 17:38 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126581565300056480",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-28T07:38:49.000Z",
+      "text": "AI Rental prices going up and Altimeter Capital on analysis finds frontier model for Anthropic is making $200 per watt. $100B for 500 MW.  $50-60 per watt for SpaceX rental. If Grok 4.8 or Grok 5 can get competitive and work with grokbot to deliver frontier agent value SpaceX https://t.co/Ja07XGODEN",
+      "url": "https://x.com/nextbigfuture/status/2126581565300056480",
+      "metrics": {
+        "likes": 334,
+        "reposts": 49,
+        "replies": 15,
+        "quotes": 2,
+        "bookmarks": 46,
+        "impressions": 14113
+      },
+      "summary": "Brian Wang (@nextbigfuture) wrote that aI Rental prices going up and Altimeter Capital on analysis finds frontier model for Anthropic is making $200 per watt. $100B for 500 MW. $50-60 per watt for SpaceX rental. If Grok 4.8 or Grok 5 can get competitive and work with grokbot to deliver frontier agent value SpaceX. The post went out at 08:38 CET on 28 November 2026.",
+      "topics": [
+        "AI compute",
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126573369726578946",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T07:06:15.000Z",
+      "text": "@TSLAFanMtl People have no idea what happens when a super capable hardware company enters an arena of slowpokes. \n\nHyposcalers would be a more accurate description.",
+      "url": "https://x.com/elonmusk/status/2126573369726578946",
+      "metrics": {
+        "likes": 23705,
+        "reposts": 1172,
+        "replies": 671,
+        "quotes": 135,
+        "bookmarks": 1284,
+        "impressions": 1002450
+      },
+      "summary": "Elon Musk replied, “@TSLAFanMtl People have no idea what happens when a super capable hardware company enters an arena of slowpokes. Hyposcalers would be a more accurate description.” The reply went out at 08:06 CET on 28 November 2026.",
+      "topics": [
+        "Starship",
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126572259896623544",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T07:01:51.000Z",
+      "text": "The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing. \n\nOverall, the average rental price per GPU for SpaceX compute is rising.",
+      "url": "https://x.com/elonmusk/status/2126572259896623544",
+      "metrics": {
+        "likes": 9202,
+        "reposts": 657,
+        "replies": 328,
+        "quotes": 255,
+        "bookmarks": 1096,
+        "impressions": 1475351
+      },
+      "summary": "Elon Musk wrote, “The rental price for large, coherent blocks of compute configured for high-bandwidth training is increasing, sometimes very significantly, but the price for small amounts of compute (below ~5k GPUs) is decreasing. Overall, the average rental price per GPU for SpaceX compute is rising.” The post went out at 08:01 CET on 28 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126569877221621795",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T06:52:23.000Z",
+      "text": "@XFreeze Not sure who will buy more, but Google has expressed interest in renting more compute from us",
+      "url": "https://x.com/elonmusk/status/2126569877221621795",
+      "metrics": {
+        "likes": 13868,
+        "reposts": 627,
+        "replies": 419,
+        "quotes": 183,
+        "bookmarks": 551,
+        "impressions": 1079102
+      },
+      "summary": "Elon Musk replied, “@XFreeze Not sure who will buy more, but Google has expressed interest in renting more compute from us” The reply went out at 07:52 CET on 28 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126567918884331840",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T06:44:36.000Z",
+      "text": "RT @ducksays: ELON IS TELLING YOU HOW TO USE GROK BOT.",
+      "url": "https://x.com/elonmusk/status/2126567918884331840",
+      "metrics": {
+        "likes": 0,
+        "reposts": 282,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 727447
+      },
+      "summary": "Elon Musk reposted @ducksays, who wrote, “ELON IS TELLING YOU HOW TO USE GROK BOT.” The repost went out at 07:44 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126563155157344530",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T06:25:40.000Z",
+      "text": "It is very useful https://t.co/kp5R9zRQdn",
+      "url": "https://x.com/elonmusk/status/2126563155157344530",
+      "metrics": {
+        "likes": 5555,
+        "reposts": 672,
+        "replies": 629,
+        "quotes": 81,
+        "bookmarks": 334,
+        "impressions": 1441549
+      },
+      "summary": "Elon Musk wrote, “It is very useful” quoting a post that said “Google's own Logan Kilpatrick, who works on Gemini, says he uses Grok Bot almost every day 👀”. The post went out at 07:25 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126563031614410895",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T06:25:11.000Z",
+      "text": "@OfficialLoganK @ksprashu @instinct @bot 🫶",
+      "url": "https://x.com/elonmusk/status/2126563031614410895",
+      "metrics": {
+        "likes": 1171,
+        "reposts": 45,
+        "replies": 54,
+        "quotes": 4,
+        "bookmarks": 29,
+        "impressions": 75880
+      },
+      "summary": "Elon Musk replied, “@OfficialLoganK @ksprashu @instinct @bot 🫶” The reply went out at 07:25 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126520586419552495",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T03:36:31.000Z",
+      "text": "@AdamLowisz Good idea",
+      "url": "https://x.com/elonmusk/status/2126520586419552495",
+      "metrics": {
+        "likes": 1528,
+        "reposts": 68,
+        "replies": 181,
+        "quotes": 7,
+        "bookmarks": 33,
+        "impressions": 108432
+      },
+      "summary": "Elon Musk replied, “@AdamLowisz Good idea” The reply went out at 04:36 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126501260845326406",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T02:19:43.000Z",
+      "text": "RT @kidpakerot: can confirm. our yc startup's marketing literally runs on grok bot.\n\n3 ultra accounts, rotated all week. it helped us:\n- hi…",
+      "url": "https://x.com/elonmusk/status/2126501260845326406",
+      "metrics": {
+        "likes": 0,
+        "reposts": 229,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 639204
+      },
+      "summary": "Elon Musk reposted @kidpakerot, who wrote, “can confirm. our yc startup's marketing literally runs on grok bot. 3 ultra accounts, rotated all week. it helped us: - hit 1.4m views on our launch video in 72hrs - cross $70k on kickstarter in 7 days - run meta ads &amp; create 800+ ads - handle a 1,000+ kickstarter waitlist -” The repost went out at 03:19 CET on 28 November 2026.",
+      "topics": [
+        "Grok",
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126479794263277891",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T00:54:25.000Z",
+      "text": "RT @AJamesMcCarthy: My photo of Starship in @TIME 😍 https://t.co/JFQUKSqMPh",
+      "url": "https://x.com/elonmusk/status/2126479794263277891",
+      "metrics": {
+        "likes": 0,
+        "reposts": 637,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 621764
+      },
+      "summary": "Elon Musk reposted @AJamesMcCarthy, who wrote, “My photo of Starship in @TIME 😍” The repost went out at 01:54 CET on 28 November 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126477913898078443",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T00:46:57.000Z",
+      "text": "RT @TimSweeneyEpic: Grok fairs quite well in \"high level understanding\" like Gemini Neon. Here's Grok's explaination of Lean's Prop/Type se…",
+      "url": "https://x.com/elonmusk/status/2126477913898078443",
+      "metrics": {
+        "likes": 0,
+        "reposts": 132,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 604232
+      },
+      "summary": "Elon Musk reposted @TimSweeneyEpic, who wrote, “Grok fairs quite well in \"high level understanding\" like Gemini Neon. Here's Grok's explaination of Lean's Prop/Type separation, whereas ChatGPT and Claude get lost talking about impredicativity:” The repost went out at 01:46 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126474787497066621",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-28T00:34:31.000Z",
+      "text": "@willdepue ??\n\nYou can find X posts on the Google search or Grok Bot. \n\nOur internal search function still sucks, but AI will fix it.",
+      "url": "https://x.com/elonmusk/status/2126474787497066621",
+      "metrics": {
+        "likes": 6864,
+        "reposts": 197,
+        "replies": 551,
+        "quotes": 74,
+        "bookmarks": 244,
+        "impressions": 359345
+      },
+      "summary": "Elon Musk replied, “@willdepue ?? You can find X posts on the Google search or Grok Bot. Our internal search function still sucks, but AI will fix it.” The reply went out at 01:34 CET on 28 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126443050394435854",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T22:28:25.000Z",
+      "text": "RT @SawyerMerritt: I've had Grok @Bot find the best Black Friday deals for me all day, and it's actually working really well. Already saved…",
+      "url": "https://x.com/elonmusk/status/2126443050394435854",
+      "metrics": {
+        "likes": 0,
+        "reposts": 152,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 682641
+      },
+      "summary": "Elon Musk reposted @SawyerMerritt, who wrote, “I've had Grok @Bot find the best Black Friday deals for me all day, and it's actually working really well. Already saved $445 on a few kitchen stools and $200 on a TV. Having useful agents is really going to change the way we shop.” The repost went out at 23:28 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126438463520350588",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T22:10:11.000Z",
+      "text": "Give each Bot a specific job, just like people in a company https://t.co/BKIliX3HzA",
+      "url": "https://x.com/elonmusk/status/2126438463520350588",
+      "metrics": {
+        "likes": 6176,
+        "reposts": 766,
+        "replies": 881,
+        "quotes": 97,
+        "bookmarks": 1625,
+        "impressions": 1422661
+      },
+      "summary": "Elon Musk wrote, “Give each Bot a specific job, just like people in a company” quoting a post that said “Here's an example of how I manage my Grok Bots like a company. I currently have more than 30 bots.”. The post went out at 23:10 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126438150314631286",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T22:08:57.000Z",
+      "text": "This is the way https://t.co/VlkdujMi4d",
+      "url": "https://x.com/elonmusk/status/2126438150314631286",
+      "metrics": {
+        "likes": 5939,
+        "reposts": 665,
+        "replies": 612,
+        "quotes": 35,
+        "bookmarks": 778,
+        "impressions": 1498536
+      },
+      "summary": "Elon Musk wrote, “This is the way” quoting a post that said “Interestingly enough, I have one bot named “Grok”. It’s my “everything” bot. I noticed some ball dropping so I created more bots focusing on smaller tasks. Instantly noticed improvement. What’s important, however, are that the bots can…”. The post went out at 23:08 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126438008748384711",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T22:08:23.000Z",
+      "text": "Give Grok Bot your hardest problems https://t.co/jCbD27mE3F",
+      "url": "https://x.com/elonmusk/status/2126438008748384711",
+      "metrics": {
+        "likes": 7480,
+        "reposts": 653,
+        "replies": 860,
+        "quotes": 90,
+        "bookmarks": 927,
+        "impressions": 2137287
+      },
+      "summary": "Elon Musk wrote, “Give Grok Bot your hardest problems” quoting a post that said “My dad works at a steel fabrication company in Slovenia. Every order starts as a PDF of technical drawings, and someone has to type every dimension and part table into Excel to work out how much steel to buy. Estimators often spend about…”. The post went out at 23:08 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126437499815723485",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T22:06:21.000Z",
+      "text": "RT @clavicular: Thank God Grokbot can reply to hundreds of happy thanksgiving texts.",
+      "url": "https://x.com/elonmusk/status/2126437499815723485",
+      "metrics": {
+        "likes": 0,
+        "reposts": 175,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 592388
+      },
+      "summary": "Elon Musk reposted @clavicular, who wrote, “Thank God Grokbot can reply to hundreds of happy thanksgiving texts.” The repost went out at 23:06 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126436004949000316",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T22:00:25.000Z",
+      "text": "@clavicular 😂",
+      "url": "https://x.com/elonmusk/status/2126436004949000316",
+      "metrics": {
+        "likes": 1987,
+        "reposts": 65,
+        "replies": 172,
+        "quotes": 11,
+        "bookmarks": 41,
+        "impressions": 77027
+      },
+      "summary": "Elon Musk replied, “@clavicular 😂” The reply went out at 23:00 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126434039514927612",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:52:36.000Z",
+      "text": "RT @XFreeze: Elon Musk on how to get the most out of Grok Bots: organize them like a real company\n\nCreate multiple Grok Bots with specializ…",
+      "url": "https://x.com/elonmusk/status/2126434039514927612",
+      "metrics": {
+        "likes": 0,
+        "reposts": 278,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 650520
+      },
+      "summary": "Elon Musk reposted @XFreeze, who wrote, “Elon Musk on how to get the most out of Grok Bots: organize them like a real company Create multiple Grok Bots with specialized roles, such as coding, data analysis, financial management, expense tracking, email management, travel planning and daily operations, with a manager…” The repost went out at 22:52 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126429365504229400",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:34:02.000Z",
+      "text": "Worth trying https://t.co/oqe53VZr0X",
+      "url": "https://x.com/elonmusk/status/2126429365504229400",
+      "metrics": {
+        "likes": 7808,
+        "reposts": 793,
+        "replies": 519,
+        "quotes": 55,
+        "bookmarks": 4764,
+        "impressions": 2001598
+      },
+      "summary": "Elon Musk wrote, “Worth trying” quoting a post that said “holy sh*t, let Grok Bot watch you work for one week, it will change your life... it finds everything that's wasting your time, then builds the bots that do it all for you. you can save hours every week, without changing a single thing…”. The post went out at 22:34 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126428324012446090",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:29:54.000Z",
+      "text": "The goal with Grok Bots is to enable you to build a whole company! https://t.co/rLPoReaR6R",
+      "url": "https://x.com/elonmusk/status/2126428324012446090",
+      "metrics": {
+        "likes": 13346,
+        "reposts": 1377,
+        "replies": 1332,
+        "quotes": 249,
+        "bookmarks": 1886,
+        "impressions": 2140182
+      },
+      "summary": "Elon Musk wrote, “The goal with Grok Bots is to enable you to build a whole company!” quoting a post that said “This is the biggest differentiator between another consumer friendly bot like Muse. Grok Bot feels like a team. The other feels like a servant.”. The post went out at 22:29 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126427910370185363",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:28:15.000Z",
+      "text": "RT @choopyplug1: SpaceXAI engineers just dropped an 8-page PDF on making your Grok Bot limit last 3x longer\n\n8 tricks nobody uses, same bot…",
+      "url": "https://x.com/elonmusk/status/2126427910370185363",
+      "metrics": {
+        "likes": 0,
+        "reposts": 516,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 601266
+      },
+      "summary": "Elon Musk reposted @choopyplug1, who wrote, “SpaceXAI engineers just dropped an 8-page PDF on making your Grok Bot limit last 3x longer 8 tricks nobody uses, same bots, ZERO new plan: step 1 → Script Watcher - a 10-line script does the checking, your bot wakes only when something changed step 2 → Shared Cache - 1 bot…” The repost went out at 22:28 CET on 27 November 2026.",
+      "topics": [
+        "Grok",
+        "Cursor"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126426934431404067",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:24:22.000Z",
+      "text": "Major improvements land every week for Grok Bot https://t.co/DgXF6c3iQa",
+      "url": "https://x.com/elonmusk/status/2126426934431404067",
+      "metrics": {
+        "likes": 6775,
+        "reposts": 662,
+        "replies": 613,
+        "quotes": 52,
+        "bookmarks": 239,
+        "impressions": 1325824
+      },
+      "summary": "Elon Musk wrote, “Major improvements land every week for Grok Bot” quoting a post that said “Grok Bot is actually the first autonomous AI agent that I'm still using after months. Other agents I tried in the past couldn't hold me as a user for more than a few weeks. Main things I use Grok Bot for: – tracking AI news for content…”. The post went out at 22:24 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126425664177987885",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:19:20.000Z",
+      "text": "RT @aswincode: Another day of using @bot to its peak potential. Had my Chief look for Duos in stock and alert me when one was available nea…",
+      "url": "https://x.com/elonmusk/status/2126425664177987885",
+      "metrics": {
+        "likes": 0,
+        "reposts": 77,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 627914
+      },
+      "summary": "Elon Musk reposted @aswincode, who wrote, “Another day of using @bot to its peak potential. Had my Chief look for Duos in stock and alert me when one was available nearby 🤌🏼” The repost went out at 22:19 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126425510490034668",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:18:43.000Z",
+      "text": "@vladtenev @TrumpAccounts @SpaceX ❤️",
+      "url": "https://x.com/elonmusk/status/2126425510490034668",
+      "metrics": {
+        "likes": 3826,
+        "reposts": 139,
+        "replies": 253,
+        "quotes": 28,
+        "bookmarks": 45,
+        "impressions": 112780
+      },
+      "summary": "Elon Musk replied, “@vladtenev @TrumpAccounts @SpaceX ❤️” The reply went out at 22:18 CET on 27 November 2026.",
+      "topics": [],
+      "highlight": true
+    },
+    {
+      "id": "2126424190475501877",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:13:28.000Z",
+      "text": "Upgrades https://t.co/M9ICCetk9d",
+      "url": "https://x.com/elonmusk/status/2126424190475501877",
+      "metrics": {
+        "likes": 6537,
+        "reposts": 528,
+        "replies": 441,
+        "quotes": 30,
+        "bookmarks": 455,
+        "impressions": 1750047
+      },
+      "summary": "Elon Musk wrote, “Upgrades” quoting a post that said “Grok Bot team shipped in the last few days: • Flights, hotels, and rental cars bookings in chat • 11% more usage out of each plan • Up to 50% more usage for routines • Google Ads and Google Analytics connectors • Smarter Slack Bots •…”. The post went out at 22:13 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126423243657822534",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T21:09:42.000Z",
+      "text": "@farzyness Noted, will implement",
+      "url": "https://x.com/elonmusk/status/2126423243657822534",
+      "metrics": {
+        "likes": 6889,
+        "reposts": 179,
+        "replies": 411,
+        "quotes": 62,
+        "bookmarks": 201,
+        "impressions": 604797
+      },
+      "summary": "Elon Musk replied, “@farzyness Noted, will implement” The reply went out at 22:09 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126415918553002154",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T20:40:36.000Z",
+      "text": "RT @adeoressi: I am very impressed with the Grok Bot intelligence for any task. I am advising the team, and they have really exciting featu…",
+      "url": "https://x.com/elonmusk/status/2126415918553002154",
+      "metrics": {
+        "likes": 0,
+        "reposts": 124,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 689131
+      },
+      "summary": "Elon Musk reposted @adeoressi, who wrote, “I am very impressed with the Grok Bot intelligence for any task. I am advising the team, and they have really exciting features planned, like playbooks.” The repost went out at 21:40 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126415173141610668",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T20:37:38.000Z",
+      "text": "RT @martianwyrdlord: By 2042 SpaceX will be operating the Starlink network, a million-satellite Starmind constellation comprising about 1/3…",
+      "url": "https://x.com/elonmusk/status/2126415173141610668",
+      "metrics": {
+        "likes": 0,
+        "reposts": 221,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 622994
+      },
+      "summary": "Elon Musk reposted @martianwyrdlord, who wrote, “By 2042 SpaceX will be operating the Starlink network, a million-satellite Starmind constellation comprising about 1/3 of global compute, will have sent manned expeditions to Mars, and will be supporting a manned base on the Moon and, quite possibly, Mars. There's every…” The repost went out at 21:37 CET on 27 November 2026.",
+      "topics": [
+        "Starlink",
+        "AI compute",
+        "Starmind"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126415158033658224",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T20:37:35.000Z",
+      "text": "@martianwyrdlord In that scenario, SpaceX market cap would be way higher",
+      "url": "https://x.com/elonmusk/status/2126415158033658224",
+      "metrics": {
+        "likes": 3137,
+        "reposts": 160,
+        "replies": 214,
+        "quotes": 20,
+        "bookmarks": 105,
+        "impressions": 136835
+      },
+      "summary": "Elon Musk replied, “@martianwyrdlord In that scenario, SpaceX market cap would be way higher” The reply went out at 21:37 CET on 27 November 2026.",
+      "topics": [
+        "Starlink",
+        "AI compute",
+        "Starmind"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126413886576590925",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T20:32:32.000Z",
+      "text": "When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work.\n\nJust like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls.",
+      "url": "https://x.com/elonmusk/status/2126413886576590925",
+      "metrics": {
+        "likes": 67572,
+        "reposts": 5097,
+        "replies": 4305,
+        "quotes": 1099,
+        "bookmarks": 14712,
+        "impressions": 8148220
+      },
+      "summary": "Elon Musk wrote, “When using Grok Bots, it is important to create Bots with specialized roles, just like a human company. You can then have a manager bot oversee and coordinate their work. Just like a human employee, if you overload a single bot with a massive array of work, it will start dropping some of the balls.” The post went out at 21:32 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126413182746968279",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T20:29:44.000Z",
+      "text": "RT @elonmusk: @nvandewetering We can’t scale a negative gross margin business. That’s just impossible. \n\nMuse is a personal assistant, but…",
+      "url": "https://x.com/elonmusk/status/2126413182746968279",
+      "metrics": {
+        "likes": 0,
+        "reposts": 636,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 20
+      },
+      "summary": "Elon Musk reposted @elonmusk, who wrote, “We can’t scale a negative gross margin business. That’s just impossible. Muse is a personal assistant, but doesn’t apply the level of heavy-hitter AI needed to operate a company at serious scale. If Grok Bots are providing high value on par with having excellent employees, then…” The repost went out at 21:29 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126413161607692773",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T20:29:39.000Z",
+      "text": "We can’t scale a negative gross margin business. That’s just impossible. \n\nMuse is a personal assistant, but doesn’t apply the level of heavy-hitter AI needed to operate a company at serious scale. \n\nIf Grok Bots are providing high value on par with having excellent employees, then the monthly cost can be quite high, but still deliver outstanding RoI. \n\nHowever, if we do something dumb, like making it complicated to upgrade to higher usage tiers (a mistake we’ve made before), then we need to fix that.",
+      "url": "https://x.com/elonmusk/status/2126413161607692773",
+      "metrics": {
+        "likes": 14939,
+        "reposts": 636,
+        "replies": 1088,
+        "quotes": 247,
+        "bookmarks": 2252,
+        "impressions": 3072634
+      },
+      "summary": "Elon Musk wrote, “We can’t scale a negative gross margin business. That’s just impossible. Muse is a personal assistant, but doesn’t apply the level of heavy-hitter AI needed to operate a company at serious scale. If Grok Bots are providing high value on par with having excellent employees, then the monthly cost can be quite high, but…” The post went out at 21:29 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126404709628129388",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T19:56:04.000Z",
+      "text": "This will be fully automated and sped up to be &lt;5 mins https://t.co/TRlBdnlMDE",
+      "url": "https://x.com/elonmusk/status/2126404709628129388",
+      "metrics": {
+        "likes": 39777,
+        "reposts": 4731,
+        "replies": 1793,
+        "quotes": 300,
+        "bookmarks": 1633,
+        "impressions": 2505194
+      },
+      "summary": "Elon Musk wrote, “This will be fully automated and sped up to be &lt;5 mins” quoting a post that said “🚀 Starship stacking is an incredible sight. 🤩 A time-lapse captures Ship 42 being stacked onto Booster 22 at Starbase. The main lift reportedly takes just around 30 minutes, while the final alignment and precise docking process takes…”. The post went out at 20:56 CET on 27 November 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126397816683581457",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T19:28:40.000Z",
+      "text": "@IterIntellectus Really? 😂",
+      "url": "https://x.com/elonmusk/status/2126397816683581457",
+      "metrics": {
+        "likes": 2620,
+        "reposts": 84,
+        "replies": 208,
+        "quotes": 10,
+        "bookmarks": 53,
+        "impressions": 163942
+      },
+      "summary": "Elon Musk replied, “@IterIntellectus Really? 😂” The reply went out at 20:28 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126397498071670827",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T19:27:24.000Z",
+      "text": "Every model has its strengths and weaknesses. Grok @Bot aims to use whichever one does the best job for the task you give it!\n\nNeon is looking particularly promising, but Opus is also excellent in most cases. https://t.co/WlG5mX5zGn",
+      "url": "https://x.com/elonmusk/status/2126397498071670827",
+      "metrics": {
+        "likes": 16034,
+        "reposts": 1406,
+        "replies": 975,
+        "quotes": 138,
+        "bookmarks": 1187,
+        "impressions": 4169733
+      },
+      "summary": "Elon Musk wrote, “Every model has its strengths and weaknesses. Grok @Bot aims to use whichever one does the best job for the task you give it! Neon is looking particularly promising, but Opus is also excellent in…” quoting a post that said “I stopped using Claude about two weeks ago because it was becoming increasingly difficult/combative/manipulative to work with. Switched to Grok Bot as a test run for repeated tasks and had it scan my computers for regular file clean up. It…”. The post went out at 20:27 CET on 27 November 2026.",
+      "topics": [
+        "AI compute",
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126390700660920546",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T19:00:24.000Z",
+      "text": "Grok Build upgrades https://t.co/BTUCEsEPhi",
+      "url": "https://x.com/elonmusk/status/2126390700660920546",
+      "metrics": {
+        "likes": 4657,
+        "reposts": 519,
+        "replies": 554,
+        "quotes": 61,
+        "bookmarks": 350,
+        "impressions": 1261335
+      },
+      "summary": "Elon Musk wrote, “Grok Build upgrades” quoting a post that said “Grok Build just got a solid upgrade for headless agents, MCP integrations, and remote terminal workflows Headless sessions can now include images returned by MCP tools in streaming and JSON output, positional prompts automatically run…”. The post went out at 20:00 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126390259995095203",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T18:58:39.000Z",
+      "text": "RT @aaronburnett: a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years.  Hard…",
+      "url": "https://x.com/elonmusk/status/2126390259995095203",
+      "metrics": {
+        "likes": 0,
+        "reposts": 117,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 633187
+      },
+      "summary": "Elon Musk reposted @aaronburnett, who wrote, “a recent run of our model forecasting Starship launches and its estimated cargo split over the next several years. Hard to envision 10,000+ launches a year but when you contextualize against the 1M+ cargo ships (boat) trips or the 35M+ airline flights annually, this is just a” The repost went out at 19:58 CET on 27 November 2026.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126388828852105325",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T18:52:57.000Z",
+      "text": "Accurate https://t.co/lPxk3m1Ji3",
+      "url": "https://x.com/elonmusk/status/2126388828852105325",
+      "metrics": {
+        "likes": 13813,
+        "reposts": 1208,
+        "replies": 543,
+        "quotes": 55,
+        "bookmarks": 961,
+        "impressions": 1814714
+      },
+      "summary": "Elon Musk wrote, “Accurate” quoting a post that said “Gavin Baker says SpaceX engineers believe they have solved orbital compute and are actually stressed about Starship reusability “I think catching the Starship, that was amazing. It was a huge moment for SpaceX.” “I will just say having…”. The post went out at 19:52 CET on 27 November 2026.",
+      "topics": [
+        "Starship",
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126388636325499201",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T18:52:11.000Z",
+      "text": "Grok Bot is great at finding you the best deals on the Internet https://t.co/3yefzX47zN",
+      "url": "https://x.com/elonmusk/status/2126388636325499201",
+      "metrics": {
+        "likes": 4833,
+        "reposts": 662,
+        "replies": 581,
+        "quotes": 66,
+        "bookmarks": 394,
+        "impressions": 1251060
+      },
+      "summary": "Elon Musk wrote, “Grok Bot is great at finding you the best deals on the Internet” quoting a post that said “JUST IN: Shopify reveals Grok Bot and other agents are playing a \"real role\" this shopping season, and calls it the first agentic Black Friday Harley Finkelstein (President): \"The reason I mention that is those are very specific products…”. The post went out at 19:52 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2126365899410341931",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-27T17:21:51.000Z",
+      "text": "Grok @Bot keeps getting better https://t.co/SuoP8aANOb",
+      "url": "https://x.com/elonmusk/status/2126365899410341931",
+      "metrics": {
+        "likes": 8338,
+        "reposts": 820,
+        "replies": 1039,
+        "quotes": 115,
+        "bookmarks": 1371,
+        "impressions": 1824166
+      },
+      "summary": "Elon Musk wrote, “Grok @Bot keeps getting better” quoting a post that said “Gavin Baker says Grok Bot feels like another ChatGPT moment because it turns hours of Claude Code work into seconds: \"You see these 23-year-old kids and just the way they use AI, they're just fluent and native in it. I just feel like maybe…”. The post went out at 18:21 CET on 27 November 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true
+    },
     {
       "id": "2126222666994737622",
       "username": "elonmusk",
