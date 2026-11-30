@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-15",
+ "updated": "2026-11-30",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -25,6 +25,32 @@
    "detail": "Nasdaq closed. Hyperliquid xyz:SPCX continues to trade; oracle on internal pricing for the U.S. holiday (overnight session also shut Nov 25 per trade.xyz holiday schedule).",
    "source": "trade.xyz / Nasdaq calendar",
    "url": "https://hypeguides.com/guides/spcx-hyperliquid-guide"
+  },
+  {
+   "id": "nrol132",
+   "date": "2026-12-02",
+   "dateLabel": "2 Dec 2026 (20:30 UTC, target)",
+   "type": "launch",
+   "title": "Falcon 9 — NROL-132",
+   "detail": "Vandenberg SFB. Target date per launch listings; subject to change.",
+   "source": "NextLiftOff December 2026 schedule, checked 30 Nov 2026",
+   "url": "https://nextliftoff.com/launches/spacex/2026/december",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
+   "id": "chorus",
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026 (12:55 UTC, target)",
+   "type": "launch",
+   "title": "Falcon 9 — MDA CHORUS",
+   "detail": "Cape Canaveral SFS. Scheduled on SpaceX's launches page; subject to change.",
+   "source": "SpaceX launches page / NextLiftOff, checked 30 Nov 2026",
+   "url": "https://www.spacex.com/launches/mdachorus",
+   "topics": [
+    "Falcon 9"
+   ]
   },
   {
    "id": "lockup180",
@@ -54,21 +80,6 @@
    ]
   },
   {
-   "id": "q4earn",
-   "date": "2027-02-25",
-   "dateLabel": "~25 Feb 2027 (estimated, unconfirmed)",
-   "type": "earnings",
-   "title": "Q4 2026 / FY2026 results (estimated)",
-   "detail": "TipRanks/earnings calendars estimate around 25 Feb 2027. SpaceX has not confirmed the date. Separately, the prospectus releases up to 351.9 million extended-group shares on the second full trading day after those results — that unlock date is therefore also unset. See the Share unlock schedule.",
-   "source": "TipRanks earnings date estimate",
-   "url": "https://www.tipranks.com/stocks/spcx/earnings",
-   "tentative": true,
-   "topics": [
-    "Earnings",
-    "Lock-up"
-   ]
-  },
-  {
    "id": "mesh144",
    "date": "2027-01-06",
    "type": "lockup",
@@ -90,6 +101,21 @@
    "url": "https://floatcap.app/stocks/SPCX",
    "topics": [
     "Cursor",
+    "Lock-up"
+   ]
+  },
+  {
+   "id": "q4earn",
+   "date": "2027-02-25",
+   "dateLabel": "~25 Feb 2027 (estimated, unconfirmed)",
+   "type": "earnings",
+   "title": "Q4 2026 / FY2026 results (estimated)",
+   "detail": "TipRanks/earnings calendars estimate around 25 Feb 2027. SpaceX has not confirmed the date. Separately, the prospectus releases up to 351.9 million extended-group shares on the second full trading day after those results — that unlock date is therefore also unset. See the Share unlock schedule.",
+   "source": "TipRanks earnings date estimate",
+   "url": "https://www.tipranks.com/stocks/spcx/earnings",
+   "tentative": true,
+   "topics": [
+    "Earnings",
     "Lock-up"
    ]
   },
