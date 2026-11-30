@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30T08:05:47+01:00",
+  "updated": "2026-11-30T17:11:20+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 30 Nov 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,132 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2127428344585114036",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T15:43:37.000Z",
+      "text": "Starlink saves lives https://t.co/T0MzPUVTTP",
+      "url": "https://x.com/elonmusk/status/2127428344585114036",
+      "metrics": {
+        "likes": 2158,
+        "reposts": 292,
+        "replies": 427,
+        "quotes": 34,
+        "bookmarks": 38,
+        "impressions": 514074
+      },
+      "summary": "Elon Musk wrote “Starlink saves lives,” quoting a post by @cb_doge that said Starlink helped rescue Fred, 67, and Caroline, 65, after their yacht Mustang Sally lost engine power while drifting between Venezuela and Trinidad and Tobago with no mobile signal; the quoted post says Fred used Starlink to reach rescue coordinator Jesse James, who alerted the Coast Guard, and that both were brought safely to shore. The quote-post went out at 16:43 CET on 30 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127331223408132364",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-11-30T09:17:42.000Z",
+      "text": "Falcon 9 launches USSF-380 to orbit from pad 4E in California https://t.co/pPykF5Z6IM",
+      "url": "https://x.com/SpaceX/status/2127331223408132364",
+      "metrics": {
+        "likes": 4533,
+        "reposts": 495,
+        "replies": 222,
+        "quotes": 51,
+        "bookmarks": 93,
+        "impressions": 287396
+      },
+      "summary": "SpaceX posted that Falcon 9 launched the USSF-380 mission to orbit from pad 4E in California, with a link to imagery of the flight. The post went out at 10:17 CET on 30 November 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127314421295071664",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-11-30T08:10:56.000Z",
+      "text": "This energy would power two minihard data centers enough for about $50-60 billion per year of AI leasing",
+      "url": "https://x.com/nextbigfuture/status/2127314421295071664",
+      "metrics": {
+        "likes": 6,
+        "reposts": 1,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 808
+      },
+      "summary": "Brian Wang (@nextbigfuture) replied to his own earlier post about an extra gigawatt of power for SpaceX in Tennessee, writing that “This energy would power two minihard data centers enough for about $50-60 billion per year of AI leasing.” The reply went out at 09:10 CET on 30 November 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127305853518913735",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T07:36:53.000Z",
+      "text": "RT @cb_doge: BREAKING: Air New Zealand just posted this video to announce FREE Starlink Wi-Fi across its entire jet fleet! 🇳🇿\n\nDomestic rol…",
+      "url": "https://x.com/elonmusk/status/2127305853518913735",
+      "metrics": {
+        "likes": 0,
+        "reposts": 320,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 595908
+      },
+      "summary": "Elon Musk reposted @cb_doge’s post that Air New Zealand had announced free Starlink Wi-Fi across its entire jet fleet, with a domestic rollout starting in early 2027, international jets in mid-2027, and all jets connected by the end of 2028. The repost went out at 08:36 CET on 30 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127305785679954297",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T07:36:37.000Z",
+      "text": "RT @XFreeze: Starlink is bringing FREE high-speed Wi-Fi to Air New Zealand’s entire domestic and international jet fleet 🇳🇿\n\nThe rollout ti…",
+      "url": "https://x.com/elonmusk/status/2127305785679954297",
+      "metrics": {
+        "likes": 0,
+        "reposts": 189,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 480685
+      },
+      "summary": "Elon Musk also reposted @XFreeze’s post on the same Air New Zealand Starlink plan, including that same early-2027 / mid-2027 / end-of-2028 timeline and the claim that during trials the airline was impressed by the speed, reliability and what passengers could do online, with free connectivity at 35,000 feet. The repost went out at 08:36 CET on 30 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
+    {
+      "id": "2127298350517256286",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T07:07:04.000Z",
+      "text": "RT @XFreeze: Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state, while the ~700 schools still waiting for interne…",
+      "url": "https://x.com/elonmusk/status/2127298350517256286",
+      "metrics": {
+        "likes": 0,
+        "reposts": 159,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 579299
+      },
+      "summary": "Elon Musk reposted @XFreeze’s post that Starlink already connects 100% of rural schools in Mexico’s Tamaulipas state across all 43 municipalities, while about 700 urban schools are still waiting for internet, with a target of 100% statewide school connectivity in January 2027. The repost went out at 08:07 CET on 30 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true
+    },
     {
       "id": "2127294666638839825",
       "username": "elonmusk",
