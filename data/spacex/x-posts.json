@@ -1,7 +1,7 @@
 {
-  "updated": "2026-11-30T17:11:20+01:00",
+  "updated": "2026-12-01T08:08:08+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 30 Nov 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 1 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,197 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2127649296447418700",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T06:21:36.000Z",
+      "text": "@XFreeze Total power generation for Starbase compute probably reaches 8 to 10GW",
+      "url": "https://x.com/elonmusk/status/2127649296447418700",
+      "summary": "Elon Musk replied to @XFreeze that “Total power generation for Starbase compute probably reaches 8 to 10GW,” commenting on @XFreeze’s post about SpaceX seeking to install 4.3 gigawatts of Bloom Energy fuel cells at a Starbase super-compute facility. The post went out at 07:21 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1215,
+        "reposts": 98,
+        "replies": 125,
+        "quotes": 23,
+        "bookmarks": 45,
+        "impressions": 43773
+      }
+    },
+    {
+      "id": "2127648774445261233",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T06:19:32.000Z",
+      "text": "RT @cb_doge: BREAKING: Jason Calacanis says he moved his entire company from Claude to Grok Bot.\n\nAfter trying competing AI agents, he says…",
+      "url": "https://x.com/elonmusk/status/2127648774445261233",
+      "summary": "Elon Musk reposted @cb_doge’s post that Jason Calacanis said he had moved his entire company from Claude to Grok Bot, quoting Calacanis as saying, after trying competing AI agents, “I moved everybody in the company from Claude to Grok Bot.” The repost went out at 07:19 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 342,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 322413
+      }
+    },
+    {
+      "id": "2127648715968328164",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T06:19:18.000Z",
+      "text": "Starlink connects schools https://t.co/Fa3y33lZV3",
+      "url": "https://x.com/elonmusk/status/2127648715968328164",
+      "summary": "Elon Musk wrote “Starlink connects schools,” quoting a @cb_doge post that Honduras’ President Nasry Asfura had announced plans to connect 8,000 schools with Starlink, aiming to bring internet and digital learning tools to students in rural and remote communities. The post went out at 07:19 CET on 1 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1686,
+        "reposts": 256,
+        "replies": 331,
+        "quotes": 25,
+        "bookmarks": 48,
+        "impressions": 403783
+      }
+    },
+    {
+      "id": "2127647580305666079",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T06:14:47.000Z",
+      "text": "RT @KanekoaTheGreat: SpaceX says the Washington Post's Iran-Starlink story is \"patently false.\"\n\nThe Pentagon says it's false.\n\nThe author,…",
+      "url": "https://x.com/elonmusk/status/2127647580305666079",
+      "summary": "Elon Musk reposted @KanekoaTheGreat’s post that SpaceX had called the Washington Post’s Iran-Starlink story “patently false” and that the Pentagon said it was false. The repost went out at 07:14 CET on 1 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 516,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 308988
+      }
+    },
+    {
+      "id": "2127560209182896559",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T00:27:36.000Z",
+      "text": "RT @cb_doge: BREAKING: Jason Calacanis announced a new conference powered entirely by Grok Bot, with a $10 MILLION revenue goal.\n\n• Built t…",
+      "url": "https://x.com/elonmusk/status/2127560209182896559",
+      "summary": "Elon Musk reposted @cb_doge’s post that Jason Calacanis had announced a new conference powered entirely by Grok Bot, with a $10 million revenue goal, and that Calacanis had used the bot to design the conference website, check a signup form, and research venues for 3,000 people. The repost went out at 01:27 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 181,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 453570
+      }
+    },
+    {
+      "id": "2127549190494658865",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T23:43:49.000Z",
+      "text": "RT @build: Today, Cursor becomes Grok Build.\n\nWe also rewrote it from scratch. It’s 3-10x faster and uses less memory. https://t.co/RhEnATs…",
+      "url": "https://x.com/elonmusk/status/2127549190494658865",
+      "summary": "Elon Musk reposted @build’s announcement that “Today, Cursor becomes Grok Build,” and that the product had been rewritten from scratch, was 3–10x faster and used less memory. The repost went out at 00:43 CET on 1 December 2026.",
+      "topics": [
+        "Grok",
+        "Cursor"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 2848,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 504206
+      }
+    },
+    {
+      "id": "2127548009206669335",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-11-30T23:39:07.000Z",
+      "text": "Coding at SpaceX is united as Grok Build. \n\nThe Cursor desktop app - rewritten for 3-10x better performance - is now Grok Build Desktop, and the new Grok Build TUI runs on a new harness with third-party models across the frontier.\n\nTry both today. https://t.co/z9Nqjxu6zX",
+      "url": "https://x.com/SpaceXSI/status/2127548009206669335",
+      "summary": "SpaceX Super Intelligence wrote that “Coding at SpaceX is united as Grok Build,” saying the Cursor desktop app — rewritten for 3–10x better performance — is now Grok Build Desktop, and that the new Grok Build TUI runs on a new harness with third-party models across the frontier, inviting people to try both. The post went out at 00:39 CET on 1 December 2026, quoting @build’s announcement that “Today, Cursor becomes Grok Build” and that it had been rewritten from scratch, was 3–10x faster and used less memory.",
+      "topics": [
+        "Grok",
+        "Cursor"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2757,
+        "reposts": 206,
+        "replies": 126,
+        "quotes": 29,
+        "bookmarks": 202,
+        "impressions": 130065
+      }
+    },
+    {
+      "id": "2127468290918551566",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-11-30T18:22:21.000Z",
+      "text": "Final hours: 50% off Starlink Residential service for 6 months ends tonight in select areas\n\nGet fast, reliable home internet in time for the holidays → https://t.co/lKf2ED5enu https://t.co/ZtUquHwgnh",
+      "url": "https://x.com/Starlink/status/2127468290918551566",
+      "summary": "Starlink posted that the 50% off Starlink Residential service for six months offer was in its “final hours” and would end that night in select areas, linking to a sign-up page and quoting its earlier Black Friday post that the discount applied to customers who signed up by Cyber Monday, 30 November. The post went out at 19:22 CET on 30 November 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 904,
+        "reposts": 111,
+        "replies": 74,
+        "quotes": 13,
+        "bookmarks": 39,
+        "impressions": 182659
+      }
+    },
+    {
+      "id": "2127446558535028880",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-11-30T16:56:00.000Z",
+      "text": "True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell https://t.co/GncDqPWzGL",
+      "url": "https://x.com/elonmusk/status/2127446558535028880",
+      "summary": "Elon Musk wrote, “True, we were offered eminent domain and declined to use it or apply pressure tactics to homeowners to sell,” quoting a post about SpaceX’s buyouts in Boca Chica Village when it built the Starship launch facility in south Texas. The post went out at 17:56 CET on 30 November 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 77930,
+        "reposts": 6515,
+        "replies": 2648,
+        "quotes": 367,
+        "bookmarks": 3618,
+        "impressions": 5943123
+      }
+    },
     {
       "id": "2127428344585114036",
       "username": "elonmusk",
