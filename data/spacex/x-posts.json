@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T08:08:08+01:00",
+  "updated": "2026-12-01T17:11:02+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 1 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,130 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2127773957495595124",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T14:36:58.000Z",
+      "text": "Starlink saves lives https://t.co/Obpd74sQzV",
+      "url": "https://x.com/elonmusk/status/2127773957495595124",
+      "summary": "Elon Musk wrote “Starlink saves lives,” quoting a @XFreeze post that Starlink had helped rescuers locate two men stranded overnight in the snow in Kazakhstan, about 15 km from Bozaygyr in the Akmola region, in an area with no mobile coverage, and that a rescue team with Starlink on its own vehicle found the men, towed their car out and brought both to safety without medical treatment. The post went out at 15:36 CET on 1 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3189,
+        "reposts": 424,
+        "replies": 624,
+        "quotes": 50,
+        "bookmarks": 51,
+        "impressions": 679058
+      }
+    },
+    {
+      "id": "2127769933673091471",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T14:20:58.000Z",
+      "text": "RT @cb_doge: Elon Musk wants to back up Earth’s knowledge on the Moon and Mars in case humanity faces another dark age.\n\n“We don’t want to…",
+      "url": "https://x.com/elonmusk/status/2127769933673091471",
+      "summary": "Elon Musk reposted @cb_doge’s post that he wants to back up Earth’s knowledge on the Moon and Mars in case of another dark age, quoting Musk as saying knowledge should be encapsulated and preserved “on the Moon, on Mars and in deep space” so civilization does not spend another 500 years “floundering in mud” after forgetting how to build as the Romans did. The repost went out at 15:20 CET on 1 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 270,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 400115
+      }
+    },
+    {
+      "id": "2127769606098219479",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T14:19:40.000Z",
+      "text": "Earth is very tiny compared to space https://t.co/0IhY37GWCH",
+      "url": "https://x.com/elonmusk/status/2127769606098219479",
+      "summary": "Elon Musk wrote “Earth is very tiny compared to space,” quoting @SpaceXSI’s post that “The most economically compelling place to put compute will be space” and that SpaceX Super Intelligence is excited to partner with NVIDIA to lay the foundation for space-based compute at massive scale. The post went out at 15:19 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 7083,
+        "reposts": 728,
+        "replies": 1183,
+        "quotes": 122,
+        "bookmarks": 179,
+        "impressions": 776872
+      }
+    },
+    {
+      "id": "2127767663716040768",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T14:11:57.000Z",
+      "text": "Performance is significantly higher than a standard Vera Rubin rack.\n\nHow much higher? \n\nYou’ll see. https://t.co/vujsI1OLk8",
+      "url": "https://x.com/elonmusk/status/2127767663716040768",
+      "summary": "Elon Musk wrote that “Performance is significantly higher than a standard Vera Rubin rack,” then asked “How much higher?” and answered “You’ll see,” quoting a @XFreeze post on SpaceX and NVIDIA’s Kyber Galaxy, a space-qualified Vera Rubin NVL72 platform with 72 Rubin GPUs and 36 Vera CPUs, about one-third the size and weight of the terrestrial system, with a first launch targeted for 2027. The post went out at 15:11 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 11653,
+        "reposts": 1190,
+        "replies": 916,
+        "quotes": 186,
+        "bookmarks": 667,
+        "impressions": 934063
+      }
+    },
+    {
+      "id": "2127749329909911850",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-01T12:59:06.000Z",
+      "text": "The most economically compelling place to put compute will be space. We are excited to partner with NVIDIA to lay the foundation for space-based compute at massive scale. https://t.co/8iUn4o1vu0",
+      "url": "https://x.com/SpaceXSI/status/2127749329909911850",
+      "summary": "SpaceX Super Intelligence wrote that “The most economically compelling place to put compute will be space” and said it is excited to partner with NVIDIA “to lay the foundation for space-based compute at massive scale,” quoting NVIDIA Newsroom’s announcement of the NVIDIA Space Computing platform and Kyber Galaxy infrastructure codesigned with SpaceX. The post went out at 13:59 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 5954,
+        "reposts": 680,
+        "replies": 226,
+        "quotes": 108,
+        "bookmarks": 255,
+        "impressions": 542831
+      }
+    },
+    {
+      "id": "2127650380616266176",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T06:25:55.000Z",
+      "text": "@riley_trett43 ❤️",
+      "url": "https://x.com/elonmusk/status/2127650380616266176",
+      "summary": "Elon Musk replied with a red heart to @riley_trett43, who wrote that the teams at TVA, SpaceX and Tesla had achieved energization of the largest grid-connected battery in the USA in record time, and that the load pays a new data center rate developed with TVA to reduce power costs for existing customers. The reply went out at 07:25 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1373,
+        "reposts": 81,
+        "replies": 206,
+        "quotes": 8,
+        "bookmarks": 47,
+        "impressions": 68319
+      }
+    },
     {
       "id": "2127649296447418700",
       "username": "elonmusk",
@@ -122,6 +246,27 @@
         "quotes": 0,
         "bookmarks": 0,
         "impressions": 308988
+      }
+    },
+    {
+      "id": "2127644803215343708",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T06:03:45.000Z",
+      "text": "@lucaronin Yes",
+      "url": "https://x.com/elonmusk/status/2127644803215343708",
+      "summary": "Elon Musk replied “Yes” to @lucaronin, who wrote that he basically runs his company on Grok Bot but opens Claude or Codex for hard tasks because he cannot choose a model, and asked whether model selection was coming. The reply went out at 07:03 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3835,
+        "reposts": 114,
+        "replies": 276,
+        "quotes": 102,
+        "bookmarks": 124,
+        "impressions": 297353
       }
     },
     {

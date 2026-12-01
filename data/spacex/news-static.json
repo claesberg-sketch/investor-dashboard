@@ -1,6 +1,20 @@
 {
-  "updated": "2026-11-30T08:05:47+01:00",
+  "updated": "2026-12-01T17:11:02+01:00",
   "items": [
+    {
+      "id": "pr-nrol132",
+      "type": "press",
+      "date": "2026-12-01",
+      "title": "NROL-132 mission",
+      "summary": "SpaceX’s official NROL-132 mission page says the company is targeting Thursday, 3 December 2026 for a Falcon 9 launch of the NROL-132 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a three-hour window opening at 12:16 p.m. PT and a backup opportunity on Friday, 4 December at 12:02 p.m. PT. It says this will be the 21st flight for the first-stage booster, which previously launched NROL-126, Transporter-12, SPHEREx, NROL-57, USSF-366 and 15 Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/nrol132",
+      "topics": [
+        "Launch"
+      ],
+      "datetime": "2026-12-01T15:13:06Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX NROL-132 mission page"
+    },
     {
       "id": "pr-invest-next-generation",
       "type": "press",
