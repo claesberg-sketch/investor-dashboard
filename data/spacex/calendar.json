@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-02",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -28,13 +28,13 @@
   },
   {
    "id": "nrol132",
-   "date": "2026-12-02",
-   "dateLabel": "2 Dec 2026 (20:30 UTC, target)",
+   "date": "2026-12-04",
+   "dateLabel": "4 Dec 2026 (15:02–18:02 ET window)",
    "type": "launch",
    "title": "Falcon 9 — NROL-132",
-   "detail": "Vandenberg SFB. Target date per launch listings; subject to change.",
-   "source": "NextLiftOff December 2026 schedule, checked 30 Nov 2026",
-   "url": "https://nextliftoff.com/launches/spacex/2026/december",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing. Moved from 2 Dec; SpaceX launches page lists 4 Dec 2026, 15:02–18:02 ET. Subject to change.",
+   "source": "SpaceX launches page, checked 2 Dec 2026",
+   "url": "https://www.spacex.com/launches/nrol132",
    "topics": [
     "Falcon 9"
    ]
@@ -42,11 +42,11 @@
   {
    "id": "chorus",
    "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026 (12:55 UTC, target)",
+   "dateLabel": "4 Dec 2026 (07:55–08:24 ET window)",
    "type": "launch",
    "title": "Falcon 9 — MDA CHORUS",
    "detail": "Cape Canaveral SFS. Scheduled on SpaceX's launches page; subject to change.",
-   "source": "SpaceX launches page / NextLiftOff, checked 30 Nov 2026",
+   "source": "SpaceX launches page, checked 2 Dec 2026",
    "url": "https://www.spacex.com/launches/mdachorus",
    "topics": [
     "Falcon 9"
@@ -57,7 +57,7 @@
    "date": "2026-12-08",
    "type": "lockup",
    "title": "Next share unlock: end of the 180-day IPO lock-up",
-   "detail": "Up to 797.6 million remaining shares in the 180-day lock-up group become eligible on 8 Dec 2026 (the 180th day after the 11 Jun 2026 prospectus; a Tuesday session). This is the larger of the two remainder sizes in the 424(b)(4), used because the August $175.50 early-release test does not appear to have been met (inferred from public closing prices; SpaceX has not filed a confirmation). See the Share unlock schedule for the full calendar, sources, and later 2027 releases.",
+   "detail": "Up to 797.6 million remaining shares in the 180-day lock-up group become eligible on 8 Dec 2026 (the 180th day after the 11 Jun 2026 prospectus; a Tuesday session). This is the larger of the two remainder sizes in the 424(b)(4), used because the August $175.50 early-release test was not met (per spacex-stock.com and Tokenomist trackers, checked 2 Dec 2026; no SpaceX 8-K confirms or announces an early release). See the Share unlock schedule for the full calendar, sources, and later 2027 releases.",
    "source": "424(b)(4) lock-up table",
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
    "topics": [
@@ -71,7 +71,7 @@
    "dateLabel": "10 Dec 2026 (tentative)",
    "type": "launch",
    "title": "Starship Flight 16 — first from Florida (tentative)",
-   "detail": "Public reporting points to a mid-December target, possibly Dec 10, from LC-39A at Kennedy Space Center — the first Starship launch from Florida. Date not confirmed by SpaceX in a formal advisory as of 11 Nov.",
+   "detail": "Public reporting pointed to a mid-December target, possibly Dec 10, from LC-39A at Kennedy Space Center. As of 2 Dec 2026 SpaceX has announced no date; Dec 10 was only an FAA planning target (thespaceroad.com, t-0.space).",
    "source": "Florida spaceflight reporting / launch lists",
    "url": "https://flspaceflight.com/news/starship-new-glenn-florida-december-2026-launch-targets",
    "tentative": true,
