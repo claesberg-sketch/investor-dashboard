@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:04:31+01:00",
+  "updated": "2026-12-02T17:12:06+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 2 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,89 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2128149512556593329",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T15:29:17.000Z",
+      "text": "RT @XFreeze: “I love this partnership with SpaceX.”\n\n— Qualcomm CEO Cristiano Amon, speaking at the UBS Global Technology and AI Conference…",
+      "url": "https://x.com/elonmusk/status/2128149512556593329",
+      "summary": "Elon Musk reposted @XFreeze, who quoted Qualcomm CEO Cristiano Amon saying “I love this partnership with SpaceX,” attributing the remark to Amon’s comments at the UBS Global Technology and AI Conference on 1 December 2026. The repost went out at 16:29 CET on 2 December 2026.",
+      "topics": [
+        "Direct-to-cell",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 65,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 315363
+      }
+    },
+    {
+      "id": "2128148394707427353",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T15:24:51.000Z",
+      "text": "RT @cb_doge: BREAKING: Starlink is bringing internet to 67 locations across Indonesia’s remote Papua Highlands. \n\nHelping students learn, f…",
+      "url": "https://x.com/elonmusk/status/2128148394707427353",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that Starlink is bringing internet to 67 locations across Indonesia’s remote Papua Highlands, saying it would help students learn, families stay connected and local businesses reach more customers. The repost went out at 16:24 CET on 2 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 138,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 350091
+      }
+    },
+    {
+      "id": "2128144099165491310",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T15:07:46.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX pays $20 MILLION to support Louisiana schools and local services.\n\nVermilion Parish’s official records confir…",
+      "url": "https://x.com/elonmusk/status/2128144099165491310",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that SpaceX paid $20 million to support Louisiana schools and local services, and that Vermilion Parish official records confirm a one-time infrastructure payment was received on 24 November 2026, including about $7.81 million to the school board, $8.79 million to parish government, $1.94 million to the sheriff and smaller amounts to the harbor district, parish assessor and fresh water district. The repost went out at 16:07 CET on 2 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 375,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 427272
+      }
+    },
+    {
+      "id": "2128047806745358745",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T08:45:09.000Z",
+      "text": "RT @XFreeze: Starlink now connects 1,863 schools across Honduras 🇭🇳\n\nPresident Nasry Asfura shared the latest figures after Elon highlighte…",
+      "url": "https://x.com/elonmusk/status/2128047806745358745",
+      "summary": "Elon Musk reposted @XFreeze, who wrote that Starlink now connects 1,863 schools across Honduras, citing President Nasry Asfura’s figures of 6,137 more schools still to connect toward an 8,000-school nationwide target, plus a wider education program that includes 60,000 Google software licenses for teachers and 10 million textbooks targeted for 1 February 2027. The repost went out at 09:45 CET on 2 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 195,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 543057
+      }
+    },
     {
       "id": "2127979466379215277",
       "username": "elonmusk",
