@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-01T17:11:02+01:00",
+  "updated": "2026-12-02T08:04:31+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 1 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 2 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,280 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2127979466379215277",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T04:13:35.000Z",
+      "text": "RT @FlyAirNZ: Take your scroll to the skies ✈️ Free inflight Wi-Fi powered by @Starlink starts rolling out on selected jets from early 2027…",
+      "url": "https://x.com/elonmusk/status/2127979466379215277",
+      "summary": "Elon Musk reposted Air New Zealand, which wrote that free inflight Wi-Fi powered by Starlink starts rolling out on selected jets from early 2027, with installations progressing across its domestic and international fleets through to the end of 2028. The repost went out at 05:13 CET on 2 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 125,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 457371
+      }
+    },
+    {
+      "id": "2127979048550985888",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T04:11:55.000Z",
+      "text": "RT @Starlink: As the world's largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the…",
+      "url": "https://x.com/elonmusk/status/2127979048550985888",
+      "summary": "Elon Musk reposted @Starlink’s statement that, as the world’s largest satellite constellation operator, it is deeply committed to space safety, uses the most conservative maneuver thresholds in the industry, publicly shares high-precision ephemerides, and has introduced a space safety service to ease coordination with other operators, and that it is commanding about 1,000 satellites into a controlled deorbit so all satellites have continuous contact with the ground. The repost went out at 05:11 CET on 2 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 292,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 373238
+      }
+    },
+    {
+      "id": "2127925169654317259",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T00:37:50.000Z",
+      "text": "RT @TeslaSI: Groktimus is a real-time computer use model jointly developed by the SpaceXSI &lt;&gt; Tesla SI teams. \n\nThis model takes in real-ti…",
+      "url": "https://x.com/elonmusk/status/2127925169654317259",
+      "summary": "Elon Musk reposted @TeslaSI, which wrote that Groktimus is a real-time computer-use model jointly developed by the SpaceXSI and Tesla SI teams, taking in real-time video pixels and producing raw mouse and keyboard actions end-to-end, and that in the livestream it is playing the new season of Diablo IV. The repost went out at 01:37 CET on 2 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 776,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 482407
+      }
+    },
+    {
+      "id": "2127925086149918838",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T00:37:30.000Z",
+      "text": "RT @cb_doge: Qualcomm CEO Cristiano Amon on partnership with @SpaceX\n\n“I'm super excited about this partnership. I love this partnership wi…",
+      "url": "https://x.com/elonmusk/status/2127925086149918838",
+      "summary": "Elon Musk reposted @cb_doge’s post of Qualcomm CEO Cristiano Amon talking about the partnership with SpaceX, in which Amon said he is “super excited about this partnership,” called SpaceX “a visionary team that is going to drive a lot of innovation and connectivity,” and described it as a large-scale nationwide terrestrial network. The repost went out at 01:37 CET on 2 December 2026.",
+      "topics": [
+        "Direct-to-cell",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 131,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 394758
+      }
+    },
+    {
+      "id": "2127899959060222013",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-01T22:57:39.000Z",
+      "text": "As the world's largest satellite constellation operator, we are deeply committed to space safety. Starlink operates with the most conservative maneuver thresholds in the industry, publicly shares its high-precision ephemerides, and has introduced a space safety service to ease coordination with other satellite operators and launch service providers.\n\nThe Starlink team has also raised its safety criteria to require all satellites to have continuous contact with the ground. We are commanding ~1,000 satellites into a controlled deorbit to align to this requirement. All Starlink satellites are designed to fully demise on re-entry. All of the new deorbiting satellites will maintain active collision avoidance through descent, with reentries targeted over the open ocean and away from populated islands, in coordination with other operators and @US_SpaceCom.",
+      "url": "https://x.com/Starlink/status/2127899959060222013",
+      "summary": "Starlink wrote that as the world's largest satellite constellation operator it is deeply committed to space safety, saying it uses the most conservative maneuver thresholds in the industry, publicly shares high-precision ephemerides, has introduced a space safety service to ease coordination with other operators and launch providers, and has raised its safety criteria to require all satellites to have continuous contact with the ground — commanding about 1,000 satellites into a controlled deorbit to meet that requirement, with all of them designed to fully demise on re-entry, maintaining active collision avoidance through descent and targeting the open ocean away from populated islands, in coordination with other operators and U.S. Space Command. The post went out at 23:57 CET on 1 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2436,
+        "reposts": 292,
+        "replies": 102,
+        "quotes": 47,
+        "bookmarks": 143,
+        "impressions": 313562
+      }
+    },
+    {
+      "id": "2127884295981412595",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T21:55:24.000Z",
+      "text": "RT @FutureJurvetson: 🛰  Kyber Galaxy — when SpaceX &amp; NVIDIA engineers collaborate\n\nThe NVL72 space edition:\n• Cut size and weight 3x\n• High…",
+      "url": "https://x.com/elonmusk/status/2127884295981412595",
+      "summary": "Elon Musk reposted @FutureJurvetson’s post on Kyber Galaxy, described as a collaboration between SpaceX and NVIDIA engineers, listing an NVL72 space edition that cuts size and weight by 3x, uses the highest-performance GPUs (with specs to come), is radiation-hardened with auto recovery from soft errors, and has 72 GPUs and 36 CPUs fully connected without cables. The repost went out at 22:55 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 326,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 564059
+      }
+    },
+    {
+      "id": "2127884148371276265",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T21:54:49.000Z",
+      "text": "RT @cb_doge: BREAKING: NVIDIA VP Ian Buck unveils Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in sp…",
+      "url": "https://x.com/elonmusk/status/2127884148371276265",
+      "summary": "Elon Musk reposted @cb_doge’s post that NVIDIA vice president Ian Buck unveiled Kyber Galaxy, an AI supercomputer built in partnership with SpaceX for data centers in space, connecting 72 Rubin GPUs and 36 Vera CPUs in a system one-third the size of its Earth-based counterpart, and featuring 18 redesigned compute trays. The repost went out at 22:54 CET on 1 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 513,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 434893
+      }
+    },
+    {
+      "id": "2127884109137776855",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T21:54:40.000Z",
+      "text": "RT @bot: Grok Bot now acts as soon as an event happens.\n\nA prospect replies, an invoice gets paid, a teammate Slacks you, and Bot starts wo…",
+      "url": "https://x.com/elonmusk/status/2127884109137776855",
+      "summary": "Elon Musk reposted @bot, which wrote that Grok Bot now acts as soon as an event happens, so that when a prospect replies, an invoice gets paid or a teammate Slacks you, the bot starts work right away instead of checking apps on a schedule. The repost went out at 22:54 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 600,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 449367
+      }
+    },
+    {
+      "id": "2127881919656566968",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T21:45:58.000Z",
+      "text": "RT @anabology: 🔊 Big announcement: \n\nClaudia, the AI popstar, is now a voice on @Grok! \n\nGrok Voice is a top tier voice model, try it out o…",
+      "url": "https://x.com/elonmusk/status/2127881919656566968",
+      "summary": "Elon Musk reposted @anabology’s announcement that Claudia, the AI popstar, is now a voice on Grok, and that Grok Voice is a “top tier voice model” available to try on web or mobile. The repost went out at 22:45 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 288,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 516632
+      }
+    },
+    {
+      "id": "2127867234987221206",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-01T20:47:37.000Z",
+      "text": "Playing Diablo with Groktimus and some friends https://t.co/BiukHToTFs",
+      "url": "https://x.com/elonmusk/status/2127867234987221206",
+      "summary": "Elon Musk wrote “Playing Diablo with Groktimus and some friends,” quoting SpaceX Super Intelligence’s “Groktimus Diablo IV Livestream” post. The post went out at 21:47 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 8968,
+        "reposts": 853,
+        "replies": 1406,
+        "quotes": 173,
+        "bookmarks": 491,
+        "impressions": 1797673
+      }
+    },
+    {
+      "id": "2127833651140583860",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-01T18:34:10.000Z",
+      "text": "Groktimus playing the new season of Diablo\n\nhttps://t.co/K3j0Zkreoc",
+      "url": "https://x.com/SpaceXSI/status/2127833651140583860",
+      "summary": "SpaceX Super Intelligence posted “Groktimus playing the new season of Diablo,” linking a live X broadcast of the Groktimus Diablo IV livestream. The post went out at 19:34 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 5336,
+        "reposts": 576,
+        "replies": 416,
+        "quotes": 312,
+        "bookmarks": 696,
+        "impressions": 1258248
+      }
+    },
+    {
+      "id": "2127833017532010541",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-01T18:31:39.000Z",
+      "text": "Groktimus Diablo IV Livestream https://t.co/K3j0ZkqGyE",
+      "url": "https://x.com/SpaceXSI/status/2127833017532010541",
+      "summary": "SpaceX Super Intelligence posted “Groktimus Diablo IV Livestream,” with a link to a live X broadcast of the same name. The post went out at 19:31 CET on 1 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 5266,
+        "reposts": 538,
+        "replies": 428,
+        "quotes": 267,
+        "bookmarks": 765,
+        "impressions": 1746582
+      }
+    },
+    {
+      "id": "2127811747360956424",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-01T17:07:08.000Z",
+      "text": "Starlink will deliver fast, reliable connectivity onboard @FlyAirNZ, so passengers can stream, surf and stay connected throughout their flight 🛰️✈️ https://t.co/Z89AiWAJ27",
+      "url": "https://x.com/Starlink/status/2127811747360956424",
+      "summary": "Starlink wrote that it will deliver fast, reliable connectivity onboard Air New Zealand so passengers can stream, surf and stay connected throughout their flight, quoting Air New Zealand’s post that free inflight Wi-Fi powered by Starlink starts rolling out on selected jets from early 2027, with installations progressing across its domestic and international fleets through to the end of 2028. The post went out at 18:07 CET on 1 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 651,
+        "reposts": 80,
+        "replies": 53,
+        "quotes": 16,
+        "bookmarks": 10,
+        "impressions": 43221
+      }
+    },
     {
       "id": "2127773957495595124",
       "username": "elonmusk",
