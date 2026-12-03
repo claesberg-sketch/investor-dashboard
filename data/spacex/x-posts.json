@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-02T17:12:06+01:00",
+  "updated": "2026-12-03T08:12:41+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 2 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 3 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,383 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2128383114523123984",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T06:57:32.000Z",
+      "text": "Starlink helps rescue people in Kazakhstan https://t.co/RudLfU22QR",
+      "url": "https://x.com/elonmusk/status/2128383114523123984",
+      "summary": "Elon Musk quoted @cb_doge, writing “Starlink helps rescue people in Kazakhstan,” after @cb_doge reported that Kazakhstan’s emergency ministry said Starlink on a rescue vehicle helped crews find two men whose car was stuck in a snowdrift about 15 km from Bozaygyr village on 1 December, with no mobile coverage, and that both were brought to safety without needing medical treatment. The quote post went out at 07:57 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 741,
+        "reposts": 102,
+        "replies": 174,
+        "quotes": 7,
+        "bookmarks": 24,
+        "impressions": 358378
+      }
+    },
+    {
+      "id": "2128382293064433748",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T06:54:16.000Z",
+      "text": "RT @DimaZeniuk: This is how people in Japan show their gratitude to SpaceX and Starlink 🇯🇵🙏 https://t.co/cRFDhDc0Rw",
+      "url": "https://x.com/elonmusk/status/2128382293064433748",
+      "summary": "Elon Musk reposted @DimaZeniuk, who wrote “This is how people in Japan show their gratitude to SpaceX and Starlink,” with an attached video. The repost went out at 07:54 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 94,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 303634
+      }
+    },
+    {
+      "id": "2128382250924274053",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T06:54:06.000Z",
+      "text": "RT @SpaceX: @Hiperop @SpaceXStarlink @CastilloAlmodov @HectorinoYoutub @Robleis01 そして日本のみなさんも @LiaqN_ , @Captain_Shota , @Reyekun ありがとうございま…",
+      "url": "https://x.com/elonmusk/status/2128382250924274053",
+      "summary": "Elon Musk reposted a 5 December 2022 SpaceX post thanking named supporters, including people in Japan, written in Japanese as “ありがとうございます.” The repost went out at 07:54 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 262,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 252312
+      }
+    },
+    {
+      "id": "2128382060574179372",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T06:53:21.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX plans major Southaven upgrades with a 64-foot wall, fewer temporary turbines and permanent power infrastructu…",
+      "url": "https://x.com/elonmusk/status/2128382060574179372",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that SpaceX plans major Southaven upgrades, citing Mayor Darren Musselwhite on cutting temporary turbines to 21 by the end of this week and 12 by 31 December, a 64-foot wall with construction expected by the end of January 2027, and a planned 1.2 GW permanent power plant expected to be completed by July 2027, plus earlier noise-mitigation plans for a $12.8 million earth berm. The repost went out at 07:53 CET on 3 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 71,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 280221
+      }
+    },
+    {
+      "id": "2128372269663519108",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T06:14:26.000Z",
+      "text": "Cool https://t.co/0ulLFckOix",
+      "url": "https://x.com/elonmusk/status/2128372269663519108",
+      "summary": "Elon Musk quoted @tetsuoai with “Cool,” after @tetsuoai wrote that Grok Imagine had been upgraded, called it the best video model they had used, and said “SpaceXAI cooked.” The quote post went out at 07:14 CET on 3 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1550,
+        "reposts": 171,
+        "replies": 323,
+        "quotes": 25,
+        "bookmarks": 82,
+        "impressions": 550258
+      }
+    },
+    {
+      "id": "2128369136443236620",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T06:01:59.000Z",
+      "text": "Cool https://t.co/RiitYer7Br",
+      "url": "https://x.com/elonmusk/status/2128369136443236620",
+      "summary": "Elon Musk quoted @cb_doge with “Cool,” after @cb_doge wrote that Southwest Airlines released a video clip of a live gaming tournament at 35,000 feet powered by Starlink, with Twitch creators competing in Fortnite and livestreaming on a flight from Austin to San Diego for TwitchCon. The quote post went out at 07:01 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2270,
+        "reposts": 238,
+        "replies": 300,
+        "quotes": 22,
+        "bookmarks": 62,
+        "impressions": 582820
+      }
+    },
+    {
+      "id": "2128359354445553969",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T05:23:07.000Z",
+      "text": "@RelaxingNews I’ve been meeting triage all day and missed the request to include SpaceX",
+      "url": "https://x.com/elonmusk/status/2128359354445553969",
+      "summary": "Elon Musk replied to @RelaxingNews, who asked why SpaceX was removed from a Cloudflare announcement, saying he had been in meeting triage all day and “missed the request to include SpaceX.” The reply went out at 06:23 CET on 3 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 2453,
+        "reposts": 90,
+        "replies": 129,
+        "quotes": 23,
+        "bookmarks": 94,
+        "impressions": 141758
+      }
+    },
+    {
+      "id": "2128358567296319538",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T05:20:00.000Z",
+      "text": "RT @XFreeze: Starlink has officially passed 1 MILLION fixed-broadband connections in Brazil 🇧🇷\n\nAnatel’s October 2026 figures:\n\n• Starlink…",
+      "url": "https://x.com/elonmusk/status/2128358567296319538",
+      "summary": "Elon Musk reposted @XFreeze, who wrote that Starlink has officially passed 1 million fixed-broadband connections in Brazil, citing Anatel’s October 2026 figures of 1.037 million Starlink connections, about 43,000 net additions in October, and a lead of about 88,000 over TIM at 949,000. The repost went out at 06:20 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 80,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 352613
+      }
+    },
+    {
+      "id": "2128358421061890203",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T05:19:25.000Z",
+      "text": "Starlink saves lives https://t.co/LZYjrx5hgx",
+      "url": "https://x.com/elonmusk/status/2128358421061890203",
+      "summary": "Elon Musk quoted @cb_doge with “Starlink saves lives,” after @cb_doge wrote that Papua New Guinea’s government announced Starlink now connects 71 rural health facilities, enabling remote workers to contact specialists, arrange emergency transfers, request supplies and seek urgent advice, in a pilot targeting 88 facilities across all 22 provinces. The quote post went out at 06:19 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2803,
+        "reposts": 368,
+        "replies": 395,
+        "quotes": 30,
+        "bookmarks": 46,
+        "impressions": 562381
+      }
+    },
+    {
+      "id": "2128354515200172314",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T05:03:53.000Z",
+      "text": "RT @benln: Tip: tell your @bot to go through our newest guides and recommend best practices for your Bots\n\nhttps://t.co/SnFaTWgkGB https://…",
+      "url": "https://x.com/elonmusk/status/2128354515200172314",
+      "summary": "Elon Musk reposted @benln, who advised users to tell their Grok Bot to go through the newest guides and recommend best practices for their bots, and linked those guides. The repost went out at 06:03 CET on 3 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 237,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 425399
+      }
+    },
+    {
+      "id": "2128324117158121885",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T03:03:06.000Z",
+      "text": "RT @XFreeze: Starlink V3 satellites are so massive that just two, fully deployed and placed end-to-end, nearly match the height of the enti…",
+      "url": "https://x.com/elonmusk/status/2128324117158121885",
+      "summary": "Elon Musk reposted @XFreeze, who wrote that Starlink V3 satellites are so large that two, fully deployed and placed end-to-end, nearly match the height of Starship, putting Starship V3 at about 124 meters and each Starlink V3 at about 60 meters with solar arrays deployed, and saying only Starship can launch them. The repost went out at 04:03 CET on 3 December 2026.",
+      "topics": [
+        "Starlink",
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 249,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 497155
+      }
+    },
+    {
+      "id": "2128215950101262791",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-02T19:53:17.000Z",
+      "text": "$SPCX and $TSLA Groktimus plays Diablo 4 by watching the screen and using a mouse and keyboard. It controls like an experienced human player. Most people are not top level Diablo players. Why would teach an AI to play a video game? The same skills can handle any other software. This business ends up bigger than Robotaxi.",
+      "url": "https://x.com/nextbigfuture/status/2128215950101262791",
+      "summary": "Brian Wang (@nextbigfuture) wrote that SpaceX and Tesla’s Groktimus plays Diablo 4 by watching the screen and using a mouse and keyboard, controlling the game like an experienced human player, and argued that the same skills can handle any other software, so “this business ends up bigger than Robotaxi.” The post went out at 20:53 CET on 2 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 120,
+        "reposts": 11,
+        "replies": 9,
+        "quotes": 1,
+        "bookmarks": 14,
+        "impressions": 4504
+      }
+    },
+    {
+      "id": "2128199008296534293",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-02T18:45:58.000Z",
+      "text": "Starlink is now delivering fast, reliable connectivity onboard Jin Air, enabling seamless streaming, working, gaming, browsing and more while in-flight 🛰️✈️ https://t.co/i50XvzHrOU",
+      "url": "https://x.com/Starlink/status/2128199008296534293",
+      "summary": "Starlink said it is now delivering fast, reliable connectivity onboard Jin Air, enabling streaming, working, gaming, browsing and more while in flight. The post went out at 19:45 CET on 2 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 466,
+        "reposts": 53,
+        "replies": 52,
+        "quotes": 20,
+        "bookmarks": 17,
+        "impressions": 45902
+      }
+    },
+    {
+      "id": "2128173593163182205",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T17:04:58.000Z",
+      "text": "RT @cb_doge: BREAKING: Jensen Huang gets a close look at NVIDIA and SpaceX's supercomputer for data centers in space.\n\nAt GTC, NVIDIA VP Ia…",
+      "url": "https://x.com/elonmusk/status/2128173593163182205",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that Jensen Huang got a close look at NVIDIA and SpaceX’s supercomputer for data centers in space, and that at GTC, NVIDIA VP Ian Buck explained to Huang how Kyber Galaxy was redesigned to be just one-third the size of its Earth-based counterpart. The repost went out at 18:04 CET on 2 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1501,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 537006
+      }
+    },
+    {
+      "id": "2128173581372916065",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T17:04:56.000Z",
+      "text": "@cb_doge Dense and intense!\n\nFuture mass optimization will cut weight considerably.",
+      "url": "https://x.com/elonmusk/status/2128173581372916065",
+      "summary": "Elon Musk replied to that @cb_doge post about Kyber Galaxy, writing “Dense and intense!” and adding that “Future mass optimization will cut weight considerably.” The reply went out at 18:04 CET on 2 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 11800,
+        "reposts": 454,
+        "replies": 318,
+        "quotes": 25,
+        "bookmarks": 206,
+        "impressions": 182433
+      }
+    },
+    {
+      "id": "2128172114549014910",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-02T16:59:06.000Z",
+      "text": "We invest in the communities around us and we're proud to help support the people of Louisiana as we work together to build something truly extraordinary at Starbase Louisiana https://t.co/DEb97VOAUV",
+      "url": "https://x.com/SpaceX/status/2128172114549014910",
+      "summary": "SpaceX posted that it invests in the communities around it and is proud to help support the people of Louisiana as it works to build “something truly extraordinary at Starbase Louisiana,” quoting @SawyerMerritt, who wrote that SpaceX had paid Vermilion Parish $20 million, split among six local bodies including $8.79 million to the Police Jury and $7.81 million to the School Board, and described Starbase Louisiana as a roughly $100 billion project with construction set to begin in 2027 and a first launch targeted for 2029. The post went out at 17:59 CET on 2 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 4245,
+        "reposts": 458,
+        "replies": 185,
+        "quotes": 39,
+        "bookmarks": 102,
+        "impressions": 470871
+      }
+    },
+    {
+      "id": "2128169223956709870",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-02T16:47:37.000Z",
+      "text": "SpaceX and Tesla Groktimus TAM is ALL of White Collar Work.  They will be able to use Groktimus to generate revenue when Tesla cars are parked even if those cars are robotaxi. The Optimus Teslabots will generate White collar revenue whenever they are not doing other physical work and they could double task.  $SPCX $TSLA @elonmusk",
+      "url": "https://x.com/nextbigfuture/status/2128169223956709870",
+      "summary": "Brian Wang (@nextbigfuture) wrote that the total addressable market for SpaceX and Tesla’s Groktimus is all of white-collar work, saying parked Tesla cars could still generate Groktimus revenue even if they are robotaxis, and that Optimus Teslabots could generate white-collar revenue when not doing physical work and could double-task. The post went out at 17:47 CET on 2 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 118,
+        "reposts": 6,
+        "replies": 5,
+        "quotes": 1,
+        "bookmarks": 18,
+        "impressions": 3893
+      }
+    },
+    {
+      "id": "2128160641538220279",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-02T16:13:30.000Z",
+      "text": "RT @XFreeze: Elon Musk predicts SpaceX will be deploying more SI compute in space each year than the entire cumulative total operating on E…",
+      "url": "https://x.com/elonmusk/status/2128160641538220279",
+      "summary": "Elon Musk reposted @XFreeze, who quoted him predicting that within five years SpaceX will launch and operate more AI in space each year than the cumulative total on Earth, and that he would expect at least a few hundred gigawatts per year of AI in space, rising toward around a terawatt a year before rocket fuel-supply challenges. The repost went out at 17:13 CET on 2 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 502,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 650571
+      }
+    },
     {
       "id": "2128149512556593329",
       "username": "elonmusk",
