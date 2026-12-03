@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T08:12:41+01:00",
+  "updated": "2026-12-03T17:06:04+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 3 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,27 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2128516723011694783",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-03T15:48:27.000Z",
+      "text": "RT @XFreeze: Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan 🇯🇵\n\nAt the Kadohara Tunnel c…",
+      "url": "https://x.com/elonmusk/status/2128516723011694783",
+      "summary": "Elon Musk reposted @XFreeze, who wrote that Starlink is helping keep construction workers connected and safer deep inside a mountain in Japan, saying that at the Kadohara Tunnel construction site in Gifu, KDDI is using au Starlink Station to bring mobile connectivity where traditional networks cannot reach, in a safety trial with Kajima Corporation that includes cameras, AI and intercoms, helmet-removal detection, automatic voice alerts and automated safety checks. The repost went out at 16:48 CET on 3 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 117,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 362853
+      }
+    },
     {
       "id": "2128383114523123984",
       "username": "elonmusk",

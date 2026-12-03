@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T07:05:40Z",
+  "updated": "2026-12-03T16:06:04Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,10 +22,10 @@
   },
   "items": [
     {
-      "id": "media-14",
+      "id": "media-16",
       "type": "media",
       "date": "2026-12-03",
-      "datetime": "2026-12-03T06:23:24Z",
+      "datetime": "2026-12-03T15:28:37Z",
       "title": "NROL-132 Mission - SpaceX",
       "source": "SpaceX",
       "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1YXzVCT25VSDZmYVY5ZXY4ZWw1cXZBeW9FbExxeWhJQ1pWVVJtcllPVXVibVJzaElyQVNJUS0tLURNQXVkZ0x0dUd0U2k5VDRT?oc=5",
@@ -34,7 +34,7 @@
       "summary": "SpaceX’s official NROL-132 mission page, carried in Google News, now says the company is targeting Friday, 4 December 2026 for a Falcon 9 launch of the NROL-132 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a three-hour window opening at 12:02 p.m. PT and a backup opportunity on Saturday, 5 December at 11:48 p.m. PT. It says this will be the 21st flight for the first-stage booster, which previously launched NROL-126, Transporter-12, SPHEREx, NROL-57, USSF-366 and 15 Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean."
     },
     {
-      "id": "media-39",
+      "id": "media-33",
       "type": "media",
       "date": "2026-12-03",
       "datetime": "2026-12-03T00:04:00Z",
@@ -48,19 +48,7 @@
       "summary": "A Reuters report, listed in Google News at 01:04 CET on 3 December 2026, says OpenAI has reached a new agreement with SpaceX to keep its models available in Grok Build, formerly known as Cursor, and to expand access to its Astra models to more developers and businesses, reversing an earlier plan to end the contract with a proposed 12 November cutoff because OpenAI said it could not be confident SpaceX would use the technology in accordance with its terms of service. OpenAI said the deal includes stronger protections on how its models and outputs can be used, Grok Build said GPT-6 models including Astra and Sol 6.2 will remain available, and neither company disclosed financial terms."
     },
     {
-      "id": "media-36",
-      "type": "media",
-      "date": "2026-12-02",
-      "datetime": "2026-12-02T20:22:02Z",
-      "title": "Here's What a $1,000 Investment in SpaceX Stock Could Be Worth in 2030 - Yahoo Finance",
-      "source": "Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQRVpsSHRlUGVxVE95STlieEt6V3VaeVZzYnJlX2hRWUZaclE1VFJFX21KSFROYkdLRktET0llekZQYVU4MnFGM3lWbVJDZk9KOUxJd2tJQTZ5bm13eF8waDhZQnYydk8tZ1FlUEZjVDM3ejZsMl8xZXJYX1ZwLW51aldRUnZxOExLV3ZwQUNOZWdFalpNc1c2T0Z3?oc=5",
-      "snippet": "Here's What a $1,000 Investment in SpaceX Stock Could Be Worth in 2030 Yahoo Finance",
-      "topics": [],
-      "summary": "A Motley Fool analysis by Johnny Rice, carried on Yahoo Finance and listed in Google News at 21:22 CET on 2 December 2026, sketches bull and bear cases for what $1,000 invested in SpaceX stock could be worth by 2030, starting from a valuation of about $1.71 trillion. In the bull case — $200 billion of 2030 revenue, a 30% net margin and a 50 times earnings multiple — that $1,000 becomes $1,754; in the bear case of $88 billion of revenue, a 10% margin and 30 times earnings, it falls to $154, and Rice writes that he would not put $1,000 into the stock today."
-    },
-    {
-      "id": "media-26",
+      "id": "media-32",
       "type": "media",
       "date": "2026-12-02",
       "datetime": "2026-12-02T20:02:02Z",
@@ -72,7 +60,7 @@
       "summary": "A Motley Fool analysis by Johnny Rice, published at 3:02 p.m. EST (21:02 CET) on 2 December 2026, sketches bull and bear cases for what $1,000 invested in SpaceX stock could be worth by 2030, starting from a valuation of about $1.71 trillion. In the bull case — $200 billion of 2030 revenue, a 30% net margin and a 50 times earnings multiple — that $1,000 becomes $1,754; in the bear case of $88 billion of revenue, a 10% margin and 30 times earnings, it falls to $154, and Rice writes that he would not put $1,000 into the stock today."
     },
     {
-      "id": "media-28",
+      "id": "media-27",
       "type": "media",
       "date": "2026-12-02",
       "datetime": "2026-12-02T16:00:00Z",
@@ -86,7 +74,7 @@
       "summary": "A Scientific American article by Mary Randolph, published 2 December 2026, says astronomers are alarmed by last week’s FCC Space Bureau approval of SpaceX’s Starmind plan to launch one million AI data-center satellites — about 30 times more than all satellites launched in history — with SpaceX having until 2033 to launch its first data center and needing 100,000 satellites by 2035 and the full million by 2040 to keep the license. It quotes University of Regina astronomer Samantha Lawler calling the plan dangerous and physically impossible to operate safely, and cites an analysis by the University of Birmingham’s Hugh Lewis finding a 100% chance of at least one Starmind-sparked collision, with experts also warning about Kessler syndrome and the launch cadence required."
     },
     {
-      "id": "media-27",
+      "id": "media-30",
       "type": "media",
       "date": "2026-12-02",
       "datetime": "2026-12-02T15:05:00Z",
@@ -98,7 +86,7 @@
       "summary": "A Barron’s article by Al Root, published at 10:05 a.m. EST (16:05 CET) on 2 December 2026, says Tesla stock already appears to include about a 14% premium for a potential all-stock SpaceX deal, and that bankers measure any offer against an “unaffected” price such as Tesla’s $373.71 close on 20 October, the day Musk said the boards had formed merger committees. It cites BofA’s Alexander Perry putting a 25% premium at about $467, GLJ’s Gordon Johnson saying a 20% premium would be about three SpaceX shares, or $414 based on Tuesday’s SpaceX close, already below where Tesla was trading, and CLSA’s Christopher Richter arguing four SpaceX shares and a 35% premium, currently worth about $550, with Tesla’s annual meeting due as soon as Thursday."
     },
     {
-      "id": "media-40",
+      "id": "media-37",
       "type": "media",
       "date": "2026-12-02",
       "datetime": "2026-12-02T12:08:09Z",
@@ -108,6 +96,30 @@
       "snippet": "Musk’s SpaceX-Tesla Merger Fails the Acid Test Bloomberg.com",
       "topics": [],
       "summary": "A Bloomberg Opinion column by Liam Denning, published at 12:08 p.m. UTC (13:08 CET) on 2 December 2026, argues that an all-but-announced all-stock SpaceX–Tesla merger fails the usual earnings-accretion “acid test,” because a 20% premium (about 3.6 SpaceX shares per Tesla share) would more than double SpaceX’s share count and, on consensus GAAP forecasts, dilute existing SpaceX shareholders by almost 50% before synergies. Denning writes that just getting back to zero dilution would require about $64 billion of pre-tax synergies in the first year, versus only about $6 billion of annual cost synergies estimated by RBC, and that Tesla shareholders would get roughly half the equity at that premium while contributing only 8% of forecast GAAP net income over the next three years."
+    },
+    {
+      "id": "media-2",
+      "type": "media",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T10:05:00Z",
+      "title": "SpaceX - Britannica",
+      "source": "Britannica",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4zcHd5YjFSa1NCb3ZueFJhWXBiV2RDdU51UUpjQ2ZlVGxuTVBFV24wN1BuUTlpZ3g2TjJEVWRDVXdPcTF3eVU2WnBRaFpuU3Js?oc=5",
+      "snippet": "SpaceX Britannica",
+      "topics": [],
+      "summary": "The Google News link and the main Britannica page were blocked; Britannica’s Scholars encyclopedia entry by Alison Eldridge describes SpaceX as an American aerospace company founded by Elon Musk in 2002, now headquartered in Starbase, Texas, and covers Falcon, Dragon, Starlink and Starship plus the February 2026 xAI acquisition, a June 2026 IPO of 555.6 million shares at $135 that raised $75 billion and valued the company at about $1.77 trillion, and the August 2026 $60 billion purchase of Cursor. It says that as of June 2026 Starlink had more than 10,200 satellites in orbit and 12 million subscribers, and that after the xAI deal SpaceX made artificial intelligence one of its three main business segments alongside space and connectivity."
+    },
+    {
+      "id": "media-40",
+      "type": "media",
+      "date": "2026-12-02",
+      "datetime": "2026-12-02T07:07:00Z",
+      "title": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal. - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOeXUwNGUwblg0Qzg5MnFPSzJlVFJYcnk3TkVTakJQUmZVc3ZvZkRNb1NpUlY1amwxT2ktaVdTTGI1a2RNVGpDM0VqMFVzM0JtZktlaUVHamZNMFRaZ2V4VlctLUQ3SnAzemcwT2dOU2JxSjdvU2hodUVEaTlRT3VUT01KMEkyc25tSENDSWF5Uy1VWFFnLW5CbF9hd0pyUVMyZmVn?oc=5",
+      "snippet": "Tesla and SpaceX Are Reportedly in Merger Talks. Here's Which Stock I'd Rather Own Ahead of a Deal. Yahoo Finance",
+      "topics": [],
+      "summary": "A Motley Fool analysis by Joshua Simka, carried on Yahoo Finance at 2:07 a.m. EST (08:07 CET) on 2 December 2026, says Tesla and SpaceX are moving closer to an all-stock merger according to The Wall Street Journal, with a key hurdle being how many SpaceX shares Tesla investors would receive, and that if he were positioning for a merger he would favor Tesla. The piece cites deal advisers saying Tesla shareholders would need a premium of at least 20% to approve a deal, sketches a scenario in which Tesla holders would gain about 10% and SpaceX holders would lose about 9% if the combined company were worth the sum of today’s $1.67 trillion and $1.87 trillion values, and notes Tesla’s roughly 22% rise since 20 November versus about 8% for SpaceX may already reflect some of that upside, with no guarantee a deal will happen."
     },
     {
       "id": "pr-nrol132",
@@ -124,7 +136,7 @@
       "timeSource": "Google News RSS pubDate for the updated official SpaceX NROL-132 mission page"
     },
     {
-      "id": "media-17",
+      "id": "media-19",
       "type": "media",
       "date": "2026-12-01",
       "datetime": "2026-12-01T23:14:34Z",
@@ -139,7 +151,7 @@
       "summary": "A CNBC article by Lora Kolodny, published at 6:14 p.m. EST on 1 December 2026 (00:14 CET on 2 December) and later updated, listed in Google News at 00:14 CET on 2 December, says the Ukrainian Congress Committee of America and the Ukrainian American Bar Association, joined by Frequency Forward, petitioned the FCC to deny SpaceX permission to buy up to 14 megahertz of 800 MHz spectrum from Grain Management for Starlink Mobile in the U.S. The groups, through attorney Arthur Belendiuk, allege Musk misled the public about restrictions on Starlink and Starshield in Ukraine and should be disqualified from holding FCC licenses, and they ask the FCC at a minimum to wait until Congress finishes its investigations; SpaceX and Grain did not immediately comment."
     },
     {
-      "id": "media-34",
+      "id": "media-29",
       "type": "media",
       "date": "2026-12-01",
       "datetime": "2026-12-01T21:00:00Z",
@@ -153,7 +165,7 @@
       "summary": "A Space.com article by Mike Wall, published 1 December 2026, says NVIDIA unveiled NVIDIA Space Computing on 1 December, with Kyber Galaxy — a space-rated AI server rack co-designed with SpaceX — as the hardware SpaceX plans to integrate into its Starmind orbital-compute spacecraft. It says Kyber Galaxy links 72 NVIDIA Rubin GPUs with 36 Vera CPUs in a design about 33% the size of the terrestrial Vera Rubin NVL72, with added radiation tolerance and single-event upset recovery, and quotes Elon Musk on laying the foundation for space-based compute at massive scale, with the first Starmind craft expected to go up sometime next year."
     },
     {
-      "id": "media-15",
+      "id": "media-17",
       "type": "media",
       "date": "2026-12-01",
       "datetime": "2026-12-01T16:48:27Z",
@@ -165,7 +177,7 @@
       "summary": "A CNBC article by Michelle Fox, published at 11:48 a.m. EST (17:48 CET) on 1 December 2026 and updated at 1:37 p.m. EST, says SpaceX has turned to a special purpose vehicle to finance terrestrial GPU leases, with the SPV set to issue $40.2 billion in securities as part of a larger $44 billion package led by Apollo Global Management and Goldman Sachs to fund purchases of NVIDIA Vera Rubin chips, which Apollo called the “largest GPU financing executed to date.” It identifies the SPV as Saturn Funding Trust, which plans $27.2 billion of Class A senior secured notes and $2.4 billion of Class B secured notes (preliminary A- from KBRA; provisional A3/Baa1 from Moody’s), says the debt is expected to remain off SpaceX’s balance sheet until the equipment leases start, and pairs the deal with CoreWeave’s $4.3 billion Meta-collateralized chip loan as examples of AI financing moving beyond ordinary corporate bonds."
     },
     {
-      "id": "media-29",
+      "id": "media-12",
       "type": "media",
       "date": "2026-12-01",
       "datetime": "2026-12-01T13:00:00Z",
@@ -196,7 +208,7 @@
       "summary": "NVIDIA’s official 1 December 2026 press release, issued at GTC in Washington, D.C., announces NVIDIA Space Computing, a full-stack accelerated computing platform featuring Kyber Galaxy AI infrastructure for orbital data centers, codesigned with SpaceX. It says Kyber Galaxy uses a space-qualified Vera Rubin NVL72 design connecting 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs with NVLink, delivering the same compute density as its terrestrial counterpart in one-third the size, to be integrated with 100% solar-powered SpaceX satellites in low Earth orbit; Elon Musk is quoted saying the most economically compelling place to put compute will be space and that full Starship reuse will make it possible to deliver SpaceX’s Starmind satellites with super-compute at massive scale."
     },
     {
-      "id": "media-30",
+      "id": "media-36",
       "type": "media",
       "date": "2026-12-01",
       "datetime": "2026-12-01T10:00:01Z",
@@ -210,31 +222,7 @@
       "summary": "CNBC reported on 1 December 2026 that NVIDIA announced Kyber Galaxy, an AI system designed to launch into orbit next year with SpaceX, and described it as a compact, space-redesigned box about one-third the size of the equivalent Kyber rack on Earth, with 72 Rubin GPUs and 32 Vera CPUs. The article quotes NVIDIA vice president Ian Buck as saying new orbital data centers will add inference capacity to help meet demand on Earth, and notes SpaceX is a large NVIDIA customer that Musk has said builds computing capacity exclusively on NVIDIA; NVIDIA’s own press release the same day lists 36 Vera CPUs rather than 32."
     },
     {
-      "id": "media-37",
-      "type": "media",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T08:00:00Z",
-      "title": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence - Fortune",
-      "source": "Fortune",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1LTzQtU2NMUkEydUg3cWh0SjRKV1otTnRFdzE4Zld4bXROV2hUdmo3aUtZVWtvb1drNl9yYTlCVElucWdvQW9Kem5EQ1RtZHNDM1dWc0lDQVZoQkV6VXhDUlJEUjFDNF9ZTU12M2w4eXZxbm51RDFXcQ?oc=5",
-      "snippet": "A $4 trillion SpaceX-Tesla merger looms—with choreography to sidestep Elon Musk’s influence Fortune",
-      "topics": [],
-      "summary": "A Fortune article by Amanda Gerut, published at 3:00 a.m. ET (09:00 CET) on 1 December 2026, says independent special committees are negotiating a possible all-stock SpaceX-Tesla combination, and that a 20–25% premium for Tesla shareholders — which analysts currently expect — would create a company worth about $3.8 trillion and be worth about $327 billion or $409 billion to Tesla holders at those premiums. It explains that Tesla’s charter requires a majority of all outstanding shares, so unvoted shares count as no, and describes the process as being built around sidestepping Musk’s influence, including his description of an “odd kabuki dance” in which he cannot sit in on the talks."
-    },
-    {
-      "id": "media-2",
-      "type": "media",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T03:45:14Z",
-      "title": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History - Yahoo! Finance Canada",
-      "source": "Yahoo! Finance Canada",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5mRHFBcDFldmxyZHp2LTB2Z0hUM0R6Y0l2akcyU1NjVXN2YW9wYVVTRFUtdnRIM1JTd1llcDVKcFhobkowNUZxNVlYSE1NZ2Z6OUE?oc=5",
-      "snippet": "Space Exploration Technologies Corp. (SPCX) Stock Price, News, Quote & History Yahoo! Finance Canada",
-      "topics": [],
-      "summary": "This is a Yahoo Finance quote-and-history page for Space Exploration Technologies Corp. (SPCX), not a news article. No additional company news was reported on the page."
-    },
-    {
-      "id": "media-35",
+      "id": "media-22",
       "type": "media",
       "date": "2026-11-30",
       "datetime": "2026-11-30T19:31:59Z",
@@ -248,7 +236,7 @@
       "summary": "A Space.com article by Chelsea Gohd, published 30 November 2026, says SpaceX called a Washington Post report that Iran used Starlink to support attacks on U.S. military bases “patently false,” stating it has no internal or Pentagon evidence that Iranian forces used Starlink and demanding a retraction and apology, while Elon Musk wrote that the Post “should get a fiction award.” The Post stood by its reporting; the Pentagon said it has no evidence of the cited internal report but did not explicitly deny such use, and President Trump told reporters, “It’s possible that they would, yeah.”"
     },
     {
-      "id": "media-11",
+      "id": "media-25",
       "type": "media",
       "date": "2026-11-30",
       "datetime": "2026-11-30T14:32:00Z",
@@ -260,20 +248,6 @@
         "Starlink"
       ],
       "summary": "A CBS News article by Duarte Dias and Tucker Reals, updated at 11:46 a.m. EST (17:46 CET) on 30 November 2026 and listed in Google News at 15:32 CET that day, says Iranian Foreign Ministry spokesman Esmail Baqaei, asked about a Washington Post report that Iran used Starlink to help target U.S. forces, called seized Starlink equipment “lawful spoils of war” but did not explicitly confirm that Tehran had used the network. The piece says SpaceX on Sunday called the Post’s report “patently false” and said it had “no evidence either internally or from the Pentagon that Starlink was used by Iranian forces,” while President Trump, asked about the report on Sunday, said it was “possible that they (Iran) would” have had access to Starlink; CBS also quotes the Washington Post as saying it remained “confident in our reporting.”"
-    },
-    {
-      "id": "media-38",
-      "type": "media",
-      "date": "2026-11-30",
-      "datetime": "2026-11-30T07:26:28Z",
-      "title": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial - Forbes",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQZjJFd2VjMHAyS1R5MUVZMUt3R2xldFd5TzJ2YVFEV1FSR2s2MFpkaFRab2o5ZDhrbEZwODZvT3BGV05mdjBQLXJrRUdOWnVfRmZPUGVFWC1HUzZuMzJaZ0dKUVBSX1VNRUhPc3BkSkF1ZEVqMldoT2hGakktWjhNNE1WbjV2VFl5c3A4SEVlLWIxWU5GakxHWXc4YWtZaVpHdjA0a2M3UWdIblFaRlNFR3JMR0R2QjFjNlRWcklXaGtJVThNOU5kUlZLVEV1NkE?oc=5",
-      "snippet": "Trump Says ‘It’s Possible’ Iran Used Musk’s Starlink During War—After SpaceX’s Denial Forbes",
-      "topics": [
-        "Starlink"
-      ],
-      "summary": "A Forbes article by Siladitya Ray, updated at 2:26 a.m. EST (08:26 CET) on 30 November 2026, says President Trump told reporters outside the White House on Sunday that it was “possible” Iran used Starlink during its war with the U.S. earlier this year, hours after SpaceX denied a Washington Post report that the Iranian military had used the service to attack U.S. forces. Trump appeared to downplay the issue, saying the U.S. also had access to technologies from other countries; SpaceX said it had no internal or Pentagon evidence that Starlink was used by Iranian forces, and Pentagon spokesperson Sean Parnell said the department had “no record of any Central Command report to the Office of the Secretary of War on this subject.”"
     },
     {
       "id": "pr-ussf380",
@@ -290,7 +264,7 @@
       "timeSource": "Official SpaceX USSF-380 mission page liftoff time (8:22 p.m. PT)"
     },
     {
-      "id": "media-10",
+      "id": "media-9",
       "type": "media",
       "date": "2026-11-29",
       "datetime": "2026-11-29T21:38:00Z",
@@ -302,7 +276,7 @@
       "summary": "The Wall Street Journal article itself could not be opened here (the page timed out); this is from contemporaneous reports of that 29 November 2026 WSJ story by Investing.com/Reuters, ChosunBiz and TipRanks/The Fly, which name WSJ reporters Becky Peterson and Ben Dummett and cite people familiar with the matter. They say SpaceX and Tesla have been discussing an all-stock combination that could be agreed before year-end or shortly after, though talks could last longer; that independent special committees — Evercore advising Tesla, Goldman Sachs and Morgan Stanley advising SpaceX — are negotiating the share-exchange ratio; that investors and advisers believe a premium of about 20% or more would be needed to win Tesla shareholder approval; and that any deal would still need shareholder votes and regulatory review, including in the EU and China, where SpaceX’s military contracts could be an issue. Listed in Google News at 22:38 CET on 29 November 2026."
     },
     {
-      "id": "media-9",
+      "id": "media-10",
       "type": "media",
       "date": "2026-11-29",
       "datetime": "2026-11-29T21:21:05Z",
@@ -316,7 +290,7 @@
       "summary": "An Al Jazeera report compiled from AFP and Reuters, published on 29 November 2026 and listed in Google News at 22:21 CET that day, says SpaceX rejected a Washington Post story that Iran used Starlink in attacks against U.S. forces, calling the report “patently false,” saying it had told the paper weeks earlier that the story was false, and demanding a retraction and an apology. It quotes SpaceX’s statement that it has “no evidence either internally or from the Pentagon that Starlink was used by Iranian forces,” and says the U.S. Defense Department told Reuters it was not aware of the report to the defense secretary’s office described by the Post."
     },
     {
-      "id": "media-24",
+      "id": "media-31",
       "type": "media",
       "date": "2026-11-29",
       "datetime": "2026-11-29T20:35:43Z",
@@ -358,7 +332,7 @@
       "timeSource": "Official SpaceX NG-25 mission page liftoff time (10:47 a.m. ET)"
     },
     {
-      "id": "media-19",
+      "id": "media-20",
       "type": "media",
       "date": "2026-11-29",
       "datetime": "2026-11-29T15:40:00Z",
@@ -370,7 +344,7 @@
       "summary": "SpaceX’s official NG-25 mission page, carried in Google News, confirms that Falcon 9 launched Northrop Grumman’s Cygnus XL commercial resupply mission (NG-25) to the International Space Station at 10:47 a.m. ET on Sunday, 29 November 2026 from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. It says this was the ninth flight of the first-stage booster, which previously launched KF-01, IMAP, NROL-77, GPS III-9, CRS-34, NROL-95, CRS-35 and one Starlink mission, that after stage separation the first stage landed on Landing Zone 40 at Cape Canaveral Space Force Station, and that Cygnus XL deployed at about 14 minutes 39 seconds after liftoff."
     },
     {
-      "id": "media-5",
+      "id": "media-11",
       "type": "media",
       "date": "2026-11-29",
       "datetime": "2026-11-29T05:00:01Z",
@@ -384,35 +358,49 @@
       "summary": "A Washington Post article by Ellen Nakashima, Elizabeth Dwoskin, Tara Copp and Alex Horton, dated 4:00 p.m. EST on 28 November 2026 and listed in Google News at 06:00 CET on 29 November, says that in the early days of the Iran war Elon Musk was furious to learn of unauthorized uses of Starlink by both Tehran and the Pentagon; most of the page could not be read here because it was paywalled after the opening paragraphs. From the visible lede and headline only, the article claims Iran used Starlink to help wage attacks against the United States."
     },
     {
-      "id": "media-25",
+      "id": "media-38",
       "type": "media",
-      "date": "2026-11-28",
-      "datetime": "2026-11-28T23:30:00Z",
-      "title": "SpaceX says report Iran used Starlink to attack US forces is 'patently false' - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
-      "snippet": "SpaceX says report Iran used Starlink to attack US forces is 'patently false' Reuters",
+      "date": "2026-11-29",
+      "datetime": "2026-11-29T00:24:00Z",
+      "title": "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, report says - Fortune",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNenhycS1NS0RaQUgyVGRscDdHY0ticm00dWRXWUFuSGlDUktpbVB4SXE1MHJFTG84Y3k4OFRETWgydUl4bEM5VFB1TDZtb29uZFVrZ3RSbG9TOC1SYzhkdDZXUGVxcmp6ZDA2OUhzaGlSV050SDlCelJwUF9rXy1nZ3hLTDRROGhKZ2taVTc3cG5oRjZ0OXc?oc=5",
+      "snippet": "Iran used SpaceX’s Starlink to command its forces and oversee drone attacks, report says Fortune",
       "topics": [
         "Starlink"
       ],
-      "summary": "Reuters reported that SpaceX on Sunday, 29 November 2026, rejected a Washington Post story that Iran used Starlink in attacks on U.S. forces, calling it “patently false” and saying it had no internal or Pentagon evidence “because it never happened.” The article says the Post stood by its reporting, the U.S. Defense Department told Reuters it was not aware of a report to the defense secretary’s office on the subject, and SpaceX said the newspaper published anyway after being told weeks earlier that the story was false."
+      "summary": "A Fortune article by Jason Ma, published at 7:24 p.m. ET (01:24 CET on 29 November) on 28 November 2026, reports the Washington Post’s account that a classified Pentagon report this summer said Iran used Starlink without authorization to command its forces and oversee one-way drone attacks during the war against the U.S., and includes a Fortune statement from Pentagon press secretary Kingsley Wilson that the department is not aware of the report to the Office of the Secretary of War on this subject. The article also notes SpaceX’s Sunday X post calling the Post story “patently false” and saying it has no evidence internally or from the Pentagon that Starlink was used by Iranian forces, and separately reports the Post’s account that Musk was angry about the Pentagon using Starshield, the military version of Starlink, on a cheaper land-based subscription for the LUCAS attack drone."
     },
     {
-      "id": "media-20",
+      "id": "media-23",
       "type": "media",
       "date": "2026-11-28",
-      "datetime": "2026-11-28T14:05:09Z",
-      "title": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network - Spaceflight Now",
-      "source": "Spaceflight Now",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdkRRY0w4aXdNS1BpSm9xc2xpOHMtcVpsd3Y2Ny1kSVlxN1dIRTRQQTVrLWZ0bjFPN3FvdFVld016NnN2T3Nud0lSTnhTT3gxNEYxQ0d1bUJSSnFFRERTZ04wSFktWXh0UGJxQXY1ZkdKdkVIU1B0djB6MWs3OHppdy1rd1k0NGVZakloWnlZV1FpSnFoX0llbG5jTHBhVlA4SHhpOTVtbGZTNUlNc1JoaXNJTTk?oc=5",
-      "snippet": "SpaceX launches Falcon 9 rocket with satellites for U.S. Space Force’s data network Spaceflight Now",
+      "datetime": "2026-11-28T23:25:57Z",
+      "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1ndUdvUnhrUk1zTTdvQnZqUHdSNGhVbzNJbGdxWTRRZHFDd2FxbEg1RC1aUTNORTZTSXpjVlNxWEVfWHNoV01QSzZFWWhrc2dCSFNXeVNreVVrNTR2SmFYckZFV1FmN1V5eXJzWlJyYVRHS3NkeEHSAXtBVV95cUxOSmpSakJxN3NycFNDc0hQc2dEU2N1WGluM1NrcVc2UlU4SnE2S0htMy11QVlmYkl1WWZkVUI2eUpLMlp5dEZEZV9COFBZblcxVlM5bnZEYm5QZ1gtbGxCdmhQc3RGenpOY1pVbTU1V1doT3RMbHZWS0MyWlk?oc=5",
+      "snippet": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports CNBC",
       "topics": [
-        "Launch"
+        "Starlink"
       ],
-      "summary": "A Spaceflight Now article by Will Robinson-Smith, dated 28 November 2026 and later updated, listed in Google News at 15:05 CET that day, says SpaceX launched the USSF-380 mission from Space Launch Complex 4E at Vandenberg at 8:22 p.m. PST on 29 November (05:22 CET on 30 November) after scrubbing a Saturday-night attempt, carrying satellites for the U.S. Space Force’s Space Data Network, which the service describes as a government-owned constellation for secure, high-speed data transport for the Joint Force. It says this was the seventh mission in the series with an ‘R’ designation, that SpaceX holds a $2.29 billion contract to deliver the satellites to low Earth orbit with a goal of global capability by the end of 2027, and that booster B1082, on its 27th flight, landed on the Of Course I Still Love You droneship about 8.5 minutes after liftoff, the 237th landing on that ship and the 682nd Falcon booster landing to date."
+      "summary": "A CNBC article published at 6:25 p.m. EST (00:25 CET on 29 November) on 28 November 2026, listed in Google News at 00:25 CET on 29 November, reports the Washington Post’s account that Iran used SpaceX’s Starlink satellite internet in attacks on U.S. forces after the United States and Israel launched strikes against Iran, citing sources. The CNBC page, as opened here, says SpaceX CEO Elon Musk became enraged upon learning of two unauthorized uses of Starlink that his team concluded were related to Iran’s efforts against U.S. forces, citing two people familiar with the matter; the rest of the article was truncated in the fetch."
     },
     {
-      "id": "media-18",
+      "id": "media-39",
+      "type": "media",
+      "date": "2026-11-28",
+      "datetime": "2026-11-28T03:00:00Z",
+      "title": "How Starlink Limits Force Ukraine to Fight With the Brakes On - WSJ",
+      "source": "WSJ",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQV3ozNExRZWVIMXV6bkRTZFhxSDBOX2hfLTJDbHlzOGpUQXVtRVB5ZVZzXzBpRzVGbDd3UzhHbUROZlQ0UVNrV2VLNGFuRjVGdGVBWUNsNFZBRXFWOU1BZ2czTlJ2bWFWNVNJa3RPM29JTXREQ3pyeWhYWUlaa004RFlFeThpdWUtSERROHFUVW5yTktIUjRsY0JuRHM?oc=5",
+      "snippet": "How Starlink Limits Force Ukraine to Fight With the Brakes On WSJ",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "A Wall Street Journal article by Alistair MacDonald, Ian Lovett and Ievgeniia Sivorka, listed in Google News at 04:00 CET on 28 November 2026, is headlined that Starlink limits force Ukraine to fight with the brakes on, with the visible dek saying that if a drone flies too fast the connection might cut out, and if it flies too slow it becomes easier to intercept. The WSJ page was otherwise blocked here; a contemporaneous DroneNews.org account of that report says Starshield speed limits are restricting mid-range Ukrainian drone missions, with operators telling the paper that slower drones are easier to shoot down, that one target now often takes more drones because of link failures or fire, and that alternatives such as mesh networks, mobile networks and Israel’s HiSKY each have drawbacks."
+    },
+    {
+      "id": "media-21",
       "type": "media",
       "date": "2026-11-27",
       "datetime": "2026-11-27T04:20:00Z",
@@ -424,7 +412,7 @@
       "summary": "A CNBC article by Jenny Lee, published at 11:20 p.m. EST on 26 November 2026 (05:20 CET on 27 November) and listed in Google News at 05:20 CET on 27 November, says SpaceX shares jumped 7.47% in overnight trading on the Blue Ocean ATS alternative trading platform after CEO Elon Musk wrote on X that he would donate another SpaceX share to all kids in America every year. The article says the latest pledge follows Wednesday’s SpaceX announcement that it would donate one Class A share to every active Trump Account, with Musk personally matching the gift, and that Musk said SpaceX’s contribution would be transferred next month while his personal donation would follow when his lockup expires in June 2027."
     },
     {
-      "id": "media-6",
+      "id": "media-5",
       "type": "media",
       "date": "2026-11-26",
       "datetime": "2026-11-26T20:27:35Z",
@@ -436,7 +424,7 @@
       "summary": "A Reuters article by Gnaneshwar Rajan, Tom Westbrook and Gregor Stuart Hunter, listed in Google News at 05:15 CET on 26 November 2026 (the Reuters.com page could not be opened here; this is from the same Reuters report as carried by USA Today), says Elon Musk said on 25 November that every child in the United States will receive two SpaceX shares — one from the company and one from him personally — a gift it values at nearly $18 billion at SpaceX’s $127.44 close that day. It says SpaceX had earlier announced it would contribute one newly issued Class A share to every currently active Trump Account, with Musk matching the company’s donation, and that the White House said in October it had opened almost 70 million such accounts."
     },
     {
-      "id": "media-8",
+      "id": "media-7",
       "type": "media",
       "date": "2026-11-26",
       "datetime": "2026-11-26T09:27:44Z",
@@ -448,7 +436,7 @@
       "summary": "A BBC article by Max Matza, listed in Google News at 10:27 CET on 26 November 2026, says U.S. regulators have given SpaceX approval to launch a million satellites into Earth orbit to help build data centres in space — the first approval of its kind — under the FCC’s Starmind licence. It says deployment must begin no later than November 2033, with 10% deployed by November 2035 and 50% by November 2038, that the satellites would operate in low-Earth orbit between 500 and 2,000 km and relay data via Starlink, and that Amazon has called the plan a “lofty ambition rather than a real plan” while the American Astronomical Society said it would “significantly undermine” study of the night sky."
     },
     {
-      "id": "media-7",
+      "id": "media-8",
       "type": "media",
       "date": "2026-11-26",
       "datetime": "2026-11-26T01:27:58Z",
@@ -461,32 +449,6 @@
         "Launch"
       ],
       "summary": "A Spaceflight Now article by Will Robinson-Smith, published at 1:27 a.m. on 26 November 2026 and listed in Google News at 02:29 CET that day, says the FCC, in an order published the day before Thanksgiving, authorized SpaceX to construct and operate a constellation of up to 1 million ‘Starmind’ data-center satellites, a petition SpaceX filed on 30 January 2026. It says the order requires a first satellite by 25 November 2033, 50% of the constellation by 25 November 2038 and the full constellation by 25 November 2040, and that Musk has said he anticipates the first spacecraft launching in the third quarter of 2027, with manufacturing in partnership with Nvidia and volume ramping in 2028 and 2029."
-    },
-    {
-      "id": "media-23",
-      "type": "media",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T20:44:01Z",
-      "title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVk5uRnprd285MEw5V2prcHR6bXljVGN4cUZuOHA4eHJUZkFzOVFnS1QtYnZaal8yYUYxa0t1cW84WjVzQWpub0czSGxUblh3STB6WnZxcThWZUxNRDk2emliZ0tfTmk5U3YxY3FZRXdEYWNyb2VMTmlkZE5RNWZHOS12OWdjSkpNdzhGU0Z4NWo3VmpSZHNXWGNJZUFpZjl2T2xuUkRKRXBpOTFqVFdFLXFvV0xHd1czWDFKbFU3OWFGU21B?oc=5",
-      "snippet": "US authorizes SpaceX to deploy 1 million satellites for data centers in space Reuters",
-      "topics": [
-        "AI compute"
-      ],
-      "summary": "Reuters reported that the FCC is authorizing SpaceX to deploy a constellation of 1 million satellites for data centers in space, approving the “Starmind” constellation to help meet rapidly growing demand for AI computing, with deployment required to begin no later than November 2033, reach 100,000 satellites by November 2035 and 50% by November 2038. The report quotes SpaceX telling the FCC the satellites would harness near-constant solar power with little operating or maintenance cost, notes it is unclear whether SpaceX would actually put 1 million satellites in space, and records FCC Chair Brendan Carr rejecting criticism from Amazon’s Leo unit."
-    },
-    {
-      "id": "media-13",
-      "type": "media",
-      "date": "2026-11-25",
-      "datetime": "2026-11-25T20:07:57Z",
-      "title": "SpaceX, Musk pledge to donate a share each to active Trump Accounts - CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JR3BiQWdENkItZjIyRUU3TWVYVFB3N0dYcDlNNmU3NG1lZEVXUFZ3dl9fVUpKcWwyemZkYTYtQ25xbVNnMGZ5SUNiWjJyckxXNzVJSEg5ZWkyUnM2UEZTQVJLTllDSlFCdU9lLWU3RjRmdlZGZ0dv?oc=5",
-      "snippet": "SpaceX, Musk pledge to donate a share each to active Trump Accounts CNBC",
-      "topics": [],
-      "summary": "A CNBC article by Lora Kolodny, published at 3:07 p.m. EST (21:07 CET) on 25 November 2026 and later updated, listed in Google News at 21:07 CET that day, says SpaceX will donate one share of its Class A stock to every active Trump Account and that CEO Elon Musk would personally match the gift. It says the White House had announced in October that nearly 70 million Trump Accounts had been created, that it is unclear how many are considered active, and that Musk later said on X the SpaceX share would be transferred next month while his personal share would follow when his lockup expires in June 2027; it also notes COO Gwynne Shotwell had previously agreed to a personal gift of over 2 million SpaceX shares."
     },
     {
       "id": "pr-invest-next-generation",
@@ -503,10 +465,36 @@
       "timeSource": "Official SpaceX X post announcing the commitment (the IR page gives only the date, 25 November 2026)"
     },
     {
-      "id": "media-21",
+      "id": "media-14",
       "type": "media",
       "date": "2026-11-25",
-      "datetime": "2026-11-25T18:22:59Z",
+      "datetime": "2026-11-25T08:00:00Z",
+      "title": "SpaceX, Musk pledge to donate a share each to active Trump Accounts - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9JR3BiQWdENkItZjIyRUU3TWVYVFB3N0dYcDlNNmU3NG1lZEVXUFZ3dl9fVUpKcWwyemZkYTYtQ25xbVNnMGZ5SUNiWjJyckxXNzVJSEg5ZWkyUnM2UEZTQVJLTllDSlFCdU9lLWU3RjRmdlZGZ0dv0gF8QVVfeXFMT1p4Yzk2RWM5RVp6b2J2VEZObUpGbktpcXBFLTdHN3BadmxTeFZNdmJWV2Y4YjdVZnVTMnBEU0R3WF9fZXhWY0dNNUpQbjVwTjhYazFwMDhJRXd3VkNxLWRIVHpJZzVvRUtWbUhzQ181cUYtU29xdm9aRVBYOQ?oc=5",
+      "snippet": "SpaceX, Musk pledge to donate a share each to active Trump Accounts CNBC",
+      "topics": [],
+      "summary": "A CNBC article by Lora Kolodny, published at 3:07 p.m. EST (21:07 CET) on 25 November 2026 and later updated, listed in Google News at 21:07 CET that day, says SpaceX will donate one share of its Class A stock to every active Trump Account and that CEO Elon Musk would personally match the gift. It says the White House had announced in October that nearly 70 million Trump Accounts had been created, that it is unclear how many are considered active, and that Musk later said on X the SpaceX share would be transferred next month while his personal share would follow when his lockup expires in June 2027; it also notes COO Gwynne Shotwell had previously agreed to a personal gift of over 2 million SpaceX shares."
+    },
+    {
+      "id": "media-15",
+      "type": "media",
+      "date": "2026-11-25",
+      "datetime": "2026-11-25T08:00:00Z",
+      "title": "US authorizes SpaceX to deploy 1 million satellites for data centers in space - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNVk5uRnprd285MEw5V2prcHR6bXljVGN4cUZuOHA4eHJUZkFzOVFnS1QtYnZaal8yYUYxa0t1cW84WjVzQWpub0czSGxUblh3STB6WnZxcThWZUxNRDk2emliZ0tfTmk5U3YxY3FZRXdEYWNyb2VMTmlkZE5RNWZHOS12OWdjSkpNdzhGU0Z4NWo3VmpSZHNXWGNJZUFpZjl2T2xuUkRKRXBpOTFqVFdFLXFvV0xHd1czWDFKbFU3OWFGU21B?oc=5",
+      "snippet": "US authorizes SpaceX to deploy 1 million satellites for data centers in space Reuters",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Reuters reported that the FCC is authorizing SpaceX to deploy a constellation of 1 million satellites for data centers in space, approving the “Starmind” constellation to help meet rapidly growing demand for AI computing, with deployment required to begin no later than November 2033, reach 100,000 satellites by November 2035 and 50% by November 2038. The report quotes SpaceX telling the FCC the satellites would harness near-constant solar power with little operating or maintenance cost, notes it is unclear whether SpaceX would actually put 1 million satellites in space, and records FCC Chair Brendan Carr rejecting criticism from Amazon’s Leo unit."
+    },
+    {
+      "id": "media-24",
+      "type": "media",
+      "date": "2026-11-25",
+      "datetime": "2026-11-25T08:00:00Z",
       "title": "SpaceX wins FCC approval to deploy 1 million orbital data center satellites - CNBC",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5QVElMeVZGcjdmLW43WEF1YjZPd0JMZHNNVVRteXNfOUl6LXpRVTVGYmwyNWNVUjVvNnpzSV9WWGVjQ3lxU2NhMVoxenpRcF84R3UwRVBBYl9PM2FsWVdsck5hWTFlQ1JrWmZKT1JwMzBvTjg20gF6QVVfeXFMTUFXTTNNRUdwdThhelJBLW9uX2YzZUthSnZDYS1Ub3llY0NfLXljRWpPRmdSeFFqbWo2T1BTQS1RT0M2anRiZWNqQVVpMmRoanhWOXFTTWMxOUlwVWxfank5LU5zYkhjYkpXWDAybjlmUHJmVXRJT3I4RHc?oc=5",
@@ -517,10 +505,10 @@
       "summary": "A CNBC article by Lora Kolodny and Annie Palmer, published at 1:22 p.m. EST (19:22 CET) on 25 November 2026 and updated that evening, listed in Google News at 19:22 CET, says the FCC approved SpaceX’s proposal to put 1 million satellites into orbit for use as space-based data centers, as announced by Chairman Brendan Carr. It says the Starmind application drew petitions to deny from Amazon’s Kuiper Systems, Viasat and the American Astronomical Society, and that Musk replied to Carr, “Much appreciated. This will be a great asset to America and the world.”"
     },
     {
-      "id": "media-31",
+      "id": "media-34",
       "type": "media",
       "date": "2026-11-25",
-      "datetime": "2026-11-25T18:22:38Z",
+      "datetime": "2026-11-25T08:00:00Z",
       "title": "The FCC has authorized SpaceX to deploy 1 million satellites - Ars Technica",
       "source": "Ars Technica",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQUVA4bVlwQUcwTUx4OXZtYzdfSnc2OUdUdEpJWHBGZDI4YUxNajUxUWI2UTliVFlDSDZvcFF5QVNtc1VKNTA5M3U2QVhLdmtCTXQ4QUhmM1RLaW10ZHZXSm11eWtYemxHSEROendsZTJWRjNIZVJUb0ZCMHJQV1hwUXZQQTdGM2JzZUtvQU5YQ3ZfV0FIWm16ODQya0FmdWpp?oc=5",
@@ -543,7 +531,7 @@
       "timeSource": "Official SpaceX USSF-266 mission page liftoff time (8:08 a.m. PT)"
     },
     {
-      "id": "media-16",
+      "id": "media-18",
       "type": "media",
       "date": "2026-11-24",
       "datetime": "2026-11-24T08:00:00Z",
@@ -557,7 +545,7 @@
       "summary": "SpaceX’s official USSF-266 page targets a Falcon 9 launch on Wednesday 18 November 2026 from Space Launch Complex 4E at Vandenberg Space Force Base, with a four-hour window opening at 8:49 a.m. PT and a backup on 19 November at 8:40 a.m. PT. It says the first-stage booster is flying for the 29th time and will land on the Of Course I Still Love You droneship in the Pacific."
     },
     {
-      "id": "media-32",
+      "id": "media-28",
       "type": "media",
       "date": "2026-11-24",
       "datetime": "2026-11-24T08:00:00Z",
@@ -583,19 +571,7 @@
       "summary": "NerdWallet explains how a retail investor can buy SPCX now that SpaceX is public — and how someone who does not want the stock might still end up with exposure through funds — after the 12 Jun IPO at $135 that raised about $75 billion at a $1.75 trillion opening valuation. The guide recalls a first-day close a little above $160 and a brief spike above $225, followed by a bumpier trade often below the offer price; it is an explainer, not a recommendation."
     },
     {
-      "id": "media-22",
-      "type": "media",
-      "date": "2026-11-23",
-      "datetime": "2026-11-23T08:00:00Z",
-      "title": "Elon Musk Faces an A.I. Dilemma at SpaceX - The New York Times",
-      "source": "The New York Times",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGl5dzhJZEtScFQxVzh3VVUzM1RpcXhMd1lFd1A4WkpVbGNhNmxQMEt1cDJZbG1mX20yLTk4Rnd4UW9UX244YThfOGptdThRNjhxcklRdnNwOExyellLU3ZKYzdtbXQyN1BSajNqcEFpTjFBalhRV2ZpaF8xejYxcFp3bWQ?oc=5",
-      "snippet": "Elon Musk Faces an A.I. Dilemma at SpaceX The New York Times",
-      "topics": [],
-      "summary": "The New York Times page was blocked, so this is based on the headline only: the article is titled “Elon Musk Faces an A.I. Dilemma at SpaceX.”"
-    },
-    {
-      "id": "media-33",
+      "id": "media-6",
       "type": "media",
       "date": "2026-11-23",
       "datetime": "2026-11-23T08:00:00Z",
@@ -605,6 +581,18 @@
       "snippet": "Jay Jones Office of the Attorney General of Virginia",
       "topics": [],
       "summary": "A 23 November 2026 news release from Virginia Attorney General Jay Jones, listed in Google News at 13:17 CET that day, announces that Jones and Oregon Attorney General Dan Rayfield have filed consumer-protection suits against SpaceX — described as the parent of X, xAI (now SpaceX Super Intelligence) and Grok — alleging the company failed to stop Grok from generating non-consensual sexual images and child sexual abuse material while promoting a “spicy mode” and falsely assuring users the tools were safe. Virginia’s case was filed in the Circuit Court for the City of Richmond and Oregon’s in Multnomah County Circuit Court; the release cites a CCDH estimate that Grok posted about three million sexualized images on X between 29 December 2025 and 8 January 2026, including about 23,000 that appeared to depict children, and says the attorneys general are seeking accountability and stronger consumer protections."
+    },
+    {
+      "id": "media-26",
+      "type": "media",
+      "date": "2026-11-23",
+      "datetime": "2026-11-23T08:00:00Z",
+      "title": "Elon Musk Faces an A.I. Dilemma at SpaceX - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOMGl5dzhJZEtScFQxVzh3VVUzM1RpcXhMd1lFd1A4WkpVbGNhNmxQMEt1cDJZbG1mX20yLTk4Rnd4UW9UX244YThfOGptdThRNjhxcklRdnNwOExyellLU3ZKYzdtbXQyN1BSajNqcEFpTjFBalhRV2ZpaF8xejYxcFp3bWQ?oc=5",
+      "snippet": "Elon Musk Faces an A.I. Dilemma at SpaceX The New York Times",
+      "topics": [],
+      "summary": "The New York Times page was blocked, so this is based on the headline only: the article is titled “Elon Musk Faces an A.I. Dilemma at SpaceX.”"
     },
     {
       "id": "pr-nrol136",
@@ -621,7 +609,7 @@
       "timeSource": "Official SpaceX NROL-136 mission page liftoff time (4:23 a.m. PT)"
     },
     {
-      "id": "media-12",
+      "id": "media-13",
       "type": "media",
       "date": "2026-11-22",
       "datetime": "2026-11-22T08:00:00Z",
@@ -673,6 +661,18 @@
         "Launch"
       ],
       "summary": "This is SpaceX’s official page for the USSF-317 mission, a separate Falcon 9 national-security launch from the same period as the later USSF-432 flight. The page is a JavaScript launch listing and returned no extra article text here."
+    },
+    {
+      "id": "media-35",
+      "type": "media",
+      "date": "2026-11-20",
+      "datetime": "2026-11-20T08:00:00Z",
+      "title": "Trump intel chief warned no funding for Musk’s SpaceX without answers on Ukraine Starshield slowdown - CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1NVVhZRExTWWpGYWVac3VkQ3Bsa2dpNndVUnV3NzFmV08zbFNlTUhodUNHcFQwYU1tdDRfT3RwX2Ntd1EtU096ME80cXhHSUhyRGU3SWpVMS1lb01NRkNWNWJwcWJCVUJ5Vk8yOGE2VTZxamVNZjVMeVhCOA?oc=5",
+      "snippet": "Trump intel chief warned no funding for Musk’s SpaceX without answers on Ukraine Starshield slowdown CNN",
+      "topics": [],
+      "summary": "The CNN.com article itself could not be fetched here; this summary is from the CNN-bylined report by Zachary Cohen, Jennifer Hansler and Kylie Atwood, carried by KRDO and RNZ and listed in Google News at 19:09 CET on 20 November 2026. It says Rep. Jim Himes, who will become House Intelligence Committee chairman in January, warned in a classified message to Director of National Intelligence Jay Clayton that the committee “cannot authorize funds for the development of government systems that the government will not fully control,” seeking clarity on repeated slowdowns of Ukraine’s Starshield connection speed, and in a separate letter asked Elon Musk to explain the October 2026 Starshield service changes and whether they were made unilaterally by SpaceX or directed by a U.S. official, writing that a potentially unilateral contract modification and a lack of responsiveness to congressional oversight “calls into question every contract the US government has with SpaceX.”"
     },
     {
       "id": "pr-starship-flight-15",
