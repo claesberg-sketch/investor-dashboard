@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04T08:07:39+01:00",
+  "updated": "2026-12-04T17:07:06+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 4 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,212 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2128866409249685550",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T14:57:59.000Z",
+      "text": "Deployment of all payloads confirmed",
+      "url": "https://x.com/SpaceX/status/2128866409249685550",
+      "summary": "SpaceX said deployment of all payloads was confirmed on the MDA Space – MDA CHORUS mission. The post went out at 15:57 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2274,
+        "reposts": 161,
+        "replies": 103,
+        "quotes": 16,
+        "bookmarks": 20,
+        "impressions": 150966
+      }
+    },
+    {
+      "id": "2128848713133007236",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T13:47:39.000Z",
+      "text": "Payload deployment sequence has started",
+      "url": "https://x.com/SpaceX/status/2128848713133007236",
+      "summary": "SpaceX said the payload deployment sequence had started on the MDA Space – MDA CHORUS mission. The post went out at 14:47 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2126,
+        "reposts": 157,
+        "replies": 113,
+        "quotes": 14,
+        "bookmarks": 19,
+        "impressions": 261524
+      }
+    },
+    {
+      "id": "2128837675452862937",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T13:03:48.000Z",
+      "text": "Falcon 9’s first stage has landed on Landing Zone 40 https://t.co/mPhIp3uxhk",
+      "url": "https://x.com/SpaceX/status/2128837675452862937",
+      "summary": "SpaceX said Falcon 9’s first stage had landed on Landing Zone 40 after the MDA Space – MDA CHORUS launch, and attached video of the landing. The post went out at 14:03 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 6043,
+        "reposts": 539,
+        "replies": 215,
+        "quotes": 61,
+        "bookmarks": 116,
+        "impressions": 338580
+      }
+    },
+    {
+      "id": "2128835783201001503",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T12:56:17.000Z",
+      "text": "Liftoff! https://t.co/pGLPtod9BU",
+      "url": "https://x.com/SpaceX/status/2128835783201001503",
+      "summary": "SpaceX posted “Liftoff!” with video of Falcon 9 launching the MDA Space – MDA CHORUS mission. The post went out at 13:56 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 5236,
+        "reposts": 546,
+        "replies": 186,
+        "quotes": 60,
+        "bookmarks": 105,
+        "impressions": 351927
+      }
+    },
+    {
+      "id": "2128831916380180531",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T12:40:55.000Z",
+      "text": "Watch Falcon 9 launch the MDA Space – MDA CHORUS mission to orbit https://t.co/IFRjiZsOMP",
+      "url": "https://x.com/SpaceX/status/2128831916380180531",
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch the MDA Space – MDA CHORUS mission to orbit, linking to a live broadcast. The post went out at 13:40 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 6245,
+        "reposts": 813,
+        "replies": 361,
+        "quotes": 92,
+        "bookmarks": 361,
+        "impressions": 317380
+      }
+    },
+    {
+      "id": "2128815646725275920",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T11:36:16.000Z",
+      "text": "All systems are looking good ahead of today’s Falcon 9 launch of the @MDA_space – MDA CHORUS mission from pad 40 in Florida. Liftoff is targeted for 7:55 a.m. ET → https://t.co/pIC5ckbkfv https://t.co/gBTDqALZs7",
+      "url": "https://x.com/SpaceX/status/2128815646725275920",
+      "summary": "SpaceX said all systems were looking good ahead of Friday’s Falcon 9 launch of the MDA Space – MDA CHORUS mission from pad 40 in Florida, with liftoff targeted for 7:55 a.m. ET, and linked to the official mission page. The post went out at 12:36 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2995,
+        "reposts": 330,
+        "replies": 156,
+        "quotes": 30,
+        "bookmarks": 75,
+        "impressions": 343788
+      }
+    },
+    {
+      "id": "2128798065846817220",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T10:26:24.000Z",
+      "text": "Just ask Grok https://t.co/DlJS9FCxAZ",
+      "url": "https://x.com/elonmusk/status/2128798065846817220",
+      "summary": "Elon Musk quoted @grok at 11:26 CET on 4 December 2026, writing “Just ask Grok.” In the quoted post, Grok said P-256 is a common elliptic curve, that Schneier had reported a source saying it is “broken” — crypto jargon for weaker than its expected ~128-bit security, not necessarily practically crackable today — that an NSA advisory flags non-P-384/P-521 curves amid AI-related discoveries but officials state no immediate widespread threat, and that Bitcoin uses secp256k1 instead and is unaffected.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 4970,
+        "reposts": 613,
+        "replies": 1107,
+        "quotes": 103,
+        "bookmarks": 236,
+        "impressions": 1780838
+      }
+    },
+    {
+      "id": "2128758333796675785",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T07:48:31.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX debunks five major myths about Starlink in India.\n\n❌ MYTH 1 - Starlink rejects Indian security rules\n\n✅ Every…",
+      "url": "https://x.com/elonmusk/status/2128758333796675785",
+      "summary": "Elon Musk reposted @cb_doge at 08:48 CET on 4 December 2026, who wrote that SpaceX had debunked five major myths about Starlink in India: that Starlink rejects Indian security rules (the post says every security condition was accepted as part of its Indian licence); that it never demonstrated compliance (it cites an October 2025 audit and a 30–31 October demonstration to more than 30 Indian security and telecom representatives); that unauthorised kits can operate freely (unauthorised terminals cannot receive service in Indian territory and will require India-based accounts and KYC once commercial service begins); that satellite lasers bypass Indian gateways (all Indian traffic must reach an Indian gateway); and that Indian user information goes overseas (the post says it stays in India, with access restricted to Indian personnel and logged). The original post also said India needs Starlink and hoped the government would grant the remaining approvals soon.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 209,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 492687
+      }
+    },
+    {
+      "id": "2128747981805695322",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T07:07:23.000Z",
+      "text": "RT @cb_doge: 1 MILLION families claimed Trump accounts in just 5 days after Elon Musk’s SpaceX share announcement, says Brad Gerstner.\n\n“I…",
+      "url": "https://x.com/elonmusk/status/2128747981805695322",
+      "summary": "Elon Musk reposted @cb_doge at 08:07 CET on 4 December 2026, who quoted Brad Gerstner as saying 1 million families had claimed Trump accounts in just five days after Musk’s SpaceX share announcement. Gerstner, as quoted in the post, said he did not think most Americans knew the accounts existed until Elon and SpaceX said they were going to give two shares to every family in America, and that athletes and celebrities were now talking about it.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 522,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 464202
+      }
+    },
+    {
+      "id": "2128747811491733619",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T07:06:43.000Z",
+      "text": "RT @firesidealpha: Brad Gerstner says Elon Musk's SpaceX share offer \"melted down the government servers\" as a million Trump accounts were…",
+      "url": "https://x.com/elonmusk/status/2128747811491733619",
+      "summary": "Elon Musk reposted @firesidealpha at 08:06 CET on 4 December 2026, who said Brad Gerstner described Elon Musk’s SpaceX share offer as having “melted down the government servers” as a million Trump accounts were claimed in five days. Gerstner, as quoted, said the accounts launched five months ago, that 72 million are open and 8 million have been claimed, and that when Musk said he would give free SpaceX stock to these kids, people rushed to get the accounts, which he said are administered by the U.S. Treasury.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 190,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 492974
+      }
+    },
     {
       "id": "2128707141670498723",
       "username": "elonmusk",
