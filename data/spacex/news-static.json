@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02T08:04:31+01:00",
+  "updated": "2026-12-04T08:04:41+01:00",
   "items": [
     {
       "id": "pr-nrol132",
@@ -118,14 +118,14 @@
     {
       "id": "pr-restoring-boca-chica-beach",
       "type": "press",
-      "date": "2026-11-13",
+      "date": "2026-12-03",
       "title": "Restoring Boca Chica Beach",
-      "summary": "SpaceX’s 13 November Updates post, titled “Restoring Boca Chica Beach,” says the company has discussed buying about 1,200 acres of Texas Parks and Wildlife land surrounding the Starbase launch facility, with more than half to be permanently protected under a conservation easement, and states clearly that Boca Chica Beach is not part of the proposal and will remain public. It argues the land is largely mudflats and fragile dunes with limited recreation, that securing the perimeter would improve public safety around the launch site, and that sale proceeds would let Texas invest in new parkland in the Rio Grande Valley, while SpaceX commits to permanently conserve about 600 acres and continues beach cleanups and sea-turtle work.",
+      "summary": "In a 3 December 2026 update to its “Restoring Boca Chica Beach” post, SpaceX says it has submitted an offer to buy land managed by the Texas Parks and Wildlife Department around the Starbase launch site, at a premium price, with proceeds going toward a new Texas state park in the Rio Grande Valley and a proposed $5 million grant program for county and city parks in Cameron County and the region. It says the sale is subject to state review and approval with a public comment period, that a permanent conservation easement would protect most of the land in the proposal, and that Boca Chica Beach is not part of the transaction and would remain state-owned and open to the public.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/updates#restoring-boca-chica-beach",
       "topics": [],
-      "datetime": "2026-11-13T16:32:29Z",
-      "timeSource": "Official SpaceX post linking the 13 November Updates item"
+      "datetime": "2026-12-03T23:35:36Z",
+      "timeSource": "Official SpaceX post linking the 3 December update to the Updates item"
     },
     {
       "id": "pr-building-the-future",

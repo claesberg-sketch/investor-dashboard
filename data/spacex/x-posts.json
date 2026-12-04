@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-03T17:06:04+01:00",
+  "updated": "2026-12-04T08:07:39+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 3 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 4 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,168 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2128707141670498723",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T04:25:06.000Z",
+      "text": "RT @altcap: It’s now over 2 M last 5 days - & accelerating!  Parents realize just like social security but better for kids. Download app &…",
+      "url": "https://x.com/elonmusk/status/2128707141670498723",
+      "summary": "Elon Musk reposted @altcap, who wrote that more than 2 million Trump Accounts have been claimed in the last five days and that the pace is accelerating, urging parents to download the app and claim their kids’ accounts, get free SpaceX shares and save $10 per week, which the post said could be $50,000 by age 18, tagging the U.S. Treasury. The repost went out at 05:25 CET on 4 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 225,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 366173
+      }
+    },
+    {
+      "id": "2128704539734024665",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T04:14:46.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX confirms Boca Chica Beach would remain public under its proposed Texas land deal.\n\nSpaceX has submitted an of…",
+      "url": "https://x.com/elonmusk/status/2128704539734024665",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that SpaceX has confirmed Boca Chica Beach would remain public under its proposed Texas land deal, that SpaceX has submitted an offer to buy state-managed land surrounding its Starbase launch site, and that the proposal aims to improve safety around Starbase, permanently protect about 600 acres of sensitive coastal habitat, fund a new Texas state park in the Rio Grande Valley with the sale proceeds, and support local parks through a proposed $5 million grant program in Cameron County and the region. The repost, at 05:14 CET on 4 December 2026, also states that the beach would be excluded from the transaction, remain state-owned and stay open to the public, and that the proposed sale requires state review and approval with an opportunity for public comment.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 168,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 341011
+      }
+    },
+    {
+      "id": "2128704244324708435",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T04:13:35.000Z",
+      "text": "RT @cb_doge: BREAKING: Japan’s KDDI announces Starlink-connected drones to help find missing people in remote areas with NO mobile signal.…",
+      "url": "https://x.com/elonmusk/status/2128704244324708435",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that Japan’s KDDI has announced Starlink-connected drones to help find missing people in remote areas with no mobile signal, saying that after a successful drone-control test using au Starlink Direct, KDDI and KDDI SmartDrone plan early access to satellite-connected drone operations from spring 2027. The repost, at 05:13 CET on 4 December 2026, lists planned uses as searching for missing people in mountains, assessing damage after disasters, inspecting infrastructure in remote areas, and exploring deliveries to mountainous areas and remote islands.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 217,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 356178
+      }
+    },
+    {
+      "id": "2128700101208293507",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-04T03:57:08.000Z",
+      "text": "Starlink helps schools https://t.co/3zJ5hnBKnE",
+      "url": "https://x.com/elonmusk/status/2128700101208293507",
+      "summary": "Elon Musk wrote “Starlink helps schools,” quoting @cb_doge, who said the Bolivian government has announced a Starlink rollout for 393 schools that is set to benefit nearly 100,000 students, after Bolivia’s Ministry of Education signed agreements with 35 municipalities in Oruro to implement the Aula Conectada program. The post, at 04:57 CET on 4 December 2026, repeats that Starlink antennas will be installed at 219 educational buildings housing 393 school units, that teachers will gain access to digital resources to strengthen reading, writing and mathematics, and that the initiative will expand connectivity in rural communities, including those previously without internet.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3238,
+        "reposts": 436,
+        "replies": 477,
+        "quotes": 44,
+        "bookmarks": 75,
+        "impressions": 716308
+      }
+    },
+    {
+      "id": "2128634286739747013",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-03T23:35:36.000Z",
+      "text": "This proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities.\n\nBoca Chica Beach is not part of the proposed transaction and would remain state-owned and open to the public → https://t.co/2OuCgArsYX",
+      "url": "https://x.com/SpaceX/status/2128634286739747013",
+      "summary": "SpaceX said its land proposal is about improving public safety around an active rocket launch facility, permanently protecting sensitive coastal habitat, and providing Texas with resources to expand its state park system and create better recreational opportunities. The post, at 00:35 CET on 4 December 2026, says Boca Chica Beach is not part of the proposed transaction and would remain state-owned and open to the public, and it links to the company’s Updates page; it quotes a report that the Texas Parks and Wildlife Department posted a notice for a 11 December executive session on a potential sale of land adjacent to the beach, with no decision at that meeting and the earliest decision possibly at a 27 January meeting.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 2589,
+        "reposts": 269,
+        "replies": 93,
+        "quotes": 26,
+        "bookmarks": 95,
+        "impressions": 345781
+      }
+    },
+    {
+      "id": "2128572196725674488",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-03T19:28:53.000Z",
+      "text": "Mini 2 keeps you connected wherever you roam. And now, preorders are open for all Residential Max customers in the US, for high-speed internet at home and on the go.\n\nNew customers who sign up by December 26 in select areas get 50% off Residential Max for 6 months. Existing customers can upgrade to Residential Max for Mini 2 preorder access.\n\nEvery preorder includes a full year of Roam Unlimited → https://t.co/t2pSI1buaW",
+      "url": "https://x.com/Starlink/status/2128572196725674488",
+      "summary": "Starlink said Mini 2 keeps you connected wherever you roam, and that preorders are now open for all Residential Max customers in the US for high-speed internet at home and on the go. The post, at 20:28 CET on 3 December 2026, says new customers who sign up by 26 December in select areas get 50% off Residential Max for six months, existing customers can upgrade to Residential Max for Mini 2 preorder access, and every preorder includes a full year of Roam Unlimited, linking to starlink.com/mini-2.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1461,
+        "reposts": 183,
+        "replies": 98,
+        "quotes": 32,
+        "bookmarks": 99,
+        "impressions": 169460
+      }
+    },
+    {
+      "id": "2128547113126760570",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-03T17:49:12.000Z",
+      "text": "SpaceX $SPCX Starship Flight 16 could fly as soon as Dec. 16 (just short of 2 weeks, Wednesday after next) .  The U.S. Coast Guard posted a Pacific reentry zone for Dec. 16, from 5:17 PM to 8:44 PM ET.",
+      "url": "https://x.com/nextbigfuture/status/2128547113126760570",
+      "summary": "Brian Wang wrote that SpaceX Starship Flight 16 could fly as soon as 16 December 2026, just under two weeks away and the Wednesday after next, and that the U.S. Coast Guard had posted a Pacific reentry zone for 16 December from 5:17 p.m. to 8:44 p.m. ET. The post went out at 18:49 CET on 3 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 139,
+        "reposts": 8,
+        "replies": 1,
+        "quotes": 1,
+        "bookmarks": 2,
+        "impressions": 3550
+      }
+    },
+    {
+      "id": "2128536989247156261",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-03T17:08:59.000Z",
+      "text": "Tesla Annual meeting livestream, starting at 12:30 PST, 3:30 EST.\n\nWill there be SpaceX Tesla merger news ?\nCybercab ?\nRobotaxi? \nGroktimus?\nOptimus ?\n$TSLA \n\nJames of Investanswers\nBrian Wang nextbigfuture\nRoyden Over the horizon\n\nhttps://t.co/A8RPpsNher https://t.co/YoDKuknARV",
+      "url": "https://x.com/nextbigfuture/status/2128536989247156261",
+      "summary": "Brian Wang posted a preview of Tesla’s annual shareholder meeting livestream, which he said would start at 12:30 p.m. PST / 3:30 p.m. EST, and asked whether there would be SpaceX-Tesla merger news, as well as updates on Cybercab, Robotaxi, Groktimus and Optimus, sharing a YouTube link. The post went out at 18:08 CET on 3 December 2026, ahead of the meeting.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 99,
+        "reposts": 4,
+        "replies": 5,
+        "quotes": 2,
+        "bookmarks": 6,
+        "impressions": 4010
+      }
+    },
     {
       "id": "2128516723011694783",
       "username": "elonmusk",
