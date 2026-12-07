@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-04T17:07:06+01:00",
+  "updated": "2026-12-07T08:11:11+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 4 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 7 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,658 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2129718744012218491",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-06T23:24:51.000Z",
+      "text": "This is why rental prices for large, coherent GPU clusters with excellent networking are so valuable!\n\nThe prices we are being offered are eye-wateringly high. Feels almost wrong.",
+      "url": "https://x.com/elonmusk/status/2129718744012218491",
+      "summary": "Elon Musk wrote that rental prices for large, coherent GPU clusters with excellent networking are so valuable, and that the prices SpaceX is being offered are “eye-wateringly high” and “feel almost wrong,” quoting a post by @GavinSBaker about training-spend and experiment costs. The post went out at 00:24 CET on 7 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 8103,
+        "reposts": 930,
+        "replies": 780,
+        "quotes": 191,
+        "bookmarks": 1120,
+        "impressions": 1405599
+      }
+    },
+    {
+      "id": "2129706654359036267",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-06T22:36:49.000Z",
+      "text": "Be sure to claim your child’s account!\n\nHoping to be able to distribute the first SpaceX shares within a week or so. \n\nThen another SpaceX share from me personally as soon as my lockup expires in June next year.",
+      "url": "https://x.com/elonmusk/status/2129706654359036267",
+      "summary": "Elon Musk urged parents to claim their child’s Trump Account, saying he hoped to be able to distribute the first SpaceX shares within a week or so, and that another SpaceX share from him personally would follow as soon as his lockup expires in June next year. He was quoting a post by @altcap (Brad Gerstner) that said three million kids’ 530A Trump Accounts had been claimed in the last seven days; the post went out at 23:36 CET on 6 December 2026.",
+      "topics": [
+        "Lock-up"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 49525,
+        "reposts": 7272,
+        "replies": 3409,
+        "quotes": 615,
+        "bookmarks": 4913,
+        "impressions": 2897563
+      }
+    },
+    {
+      "id": "2129691375545303187",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-06T21:36:06.000Z",
+      "text": "Grok Bot can preheat your oven for you while you’re on your way home",
+      "url": "https://x.com/elonmusk/status/2129691375545303187",
+      "summary": "Elon Musk wrote that Grok Bot can preheat your oven for you while you’re on your way home, quoting a post by @katiemiller that said she could now control kitchen appliances from Grok Bot, including turning the oven on by text, getting an alert when it is preheated, and setting a nightly preheat routine. The post went out at 22:36 CET on 6 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5156,
+        "reposts": 550,
+        "replies": 1563,
+        "quotes": 197,
+        "bookmarks": 349,
+        "impressions": 1136575
+      }
+    },
+    {
+      "id": "2129625872361525345",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-06T17:15:49.000Z",
+      "text": "Full duration six-engine static fire with Starship 43",
+      "url": "https://x.com/SpaceX/status/2129625872361525345",
+      "summary": "SpaceX posted that it had completed a full-duration six-engine static fire with Starship 43, sharing video of the test. The post went out at 18:15 CET on 6 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 16575,
+        "reposts": 1796,
+        "replies": 530,
+        "quotes": 259,
+        "bookmarks": 788,
+        "impressions": 993819
+      }
+    },
+    {
+      "id": "2129591689228755260",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-06T14:59:59.000Z",
+      "text": "@elonmusk says gun range and spam data center will be done in 30 days with a combined  420000 GB300s GPUs. but Epoch AI says they will not complete until February and March 2027 and each with 128,000GB300 and a total of 256000 chips. Part of the difference is that SpaceX has made the systems more compact and reduce power and cooling demands by 15%.",
+      "url": "https://x.com/nextbigfuture/status/2129591689228755260",
+      "summary": "Brian Wang wrote that Elon Musk says the “gun range” and “spam” data centers will be done in 30 days with a combined 420,000 GB300 GPUs, but that Epoch AI says those sites will not complete until February and March 2027 and lists 128,000 GB300s at each, for a total of 256,000 chips. Wang said part of the difference is that SpaceX has made the systems more compact and reduced power and cooling demands by 15%; the post went out at 15:59 CET on 6 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 154,
+        "reposts": 17,
+        "replies": 5,
+        "quotes": 1,
+        "bookmarks": 12,
+        "impressions": 4553
+      }
+    },
+    {
+      "id": "2129507934644396418",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-06T09:27:10.000Z",
+      "text": "Colossus 2 will be ~double that number within ~30 days",
+      "url": "https://x.com/elonmusk/status/2129507934644396418",
+      "summary": "Elon Musk wrote that Colossus 2 will be about double “that number” within about 30 days, quoting a Tesla Owners Silicon Valley post that, citing Epoch AI, called Colossus 2 the largest AI data center in the world at 1,246 MW of IT power, ahead of Amazon’s New Carlisle campus and OpenAI’s Stargate Abilene. The post went out at 10:27 CET on 6 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 12943,
+        "reposts": 1314,
+        "replies": 1375,
+        "quotes": 298,
+        "bookmarks": 681,
+        "impressions": 2015295
+      }
+    },
+    {
+      "id": "2129475318440464467",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-06T07:17:34.000Z",
+      "text": "@firesidealpha Starlink V4 (not V3) should be able to beat undersea cable",
+      "url": "https://x.com/elonmusk/status/2129475318440464467",
+      "summary": "Elon Musk, replying to a post that said JPMorgan CEO Jamie Dimon recounted Musk telling him Starlink V3 can handle the same amount of traffic as a fiber cable, wrote “Starlink V4 (not V3) should be able to beat undersea cable.” The post went out at 08:17 CET on 6 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 16943,
+        "reposts": 916,
+        "replies": 428,
+        "quotes": 123,
+        "bookmarks": 448,
+        "impressions": 460324
+      }
+    },
+    {
+      "id": "2129428039167857120",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-06T04:09:42.000Z",
+      "text": "US, Australia and maybe Philiippines and more location to scale to tens of thousands of launches per year $SPCX",
+      "url": "https://x.com/nextbigfuture/status/2129428039167857120",
+      "summary": "Brian Wang wrote that the U.S., Australia and maybe the Philippines and more locations could be used to scale to tens of thousands of launches per year for $SPCX, quoting a post about an Australia–U.S. Space Framework Agreement and what it could unlock in Australia’s Northern Territory. The post went out at 05:09 CET on 6 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 88,
+        "reposts": 6,
+        "replies": 1,
+        "quotes": 1,
+        "bookmarks": 5,
+        "impressions": 3214
+      }
+    },
+    {
+      "id": "2129398710664823259",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-06T02:13:09.000Z",
+      "text": "Falcon 9 launches NROL-132 to orbit from pad 4E in California",
+      "url": "https://x.com/SpaceX/status/2129398710664823259",
+      "summary": "SpaceX said Falcon 9 had launched the NROL-132 mission to orbit from pad 4E in California, posting photos of the flight. The post went out at 03:13 CET on 6 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 6907,
+        "reposts": 738,
+        "replies": 320,
+        "quotes": 64,
+        "bookmarks": 178,
+        "impressions": 1312344
+      }
+    },
+    {
+      "id": "2129335012239839359",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-05T22:00:02.000Z",
+      "text": "Regular voters and residents in Cochise county Arizona want the thousands of jobs. As they have lost 1000 jobs and unemployment is 6.2% $SPCX",
+      "url": "https://x.com/nextbigfuture/status/2129335012239839359",
+      "summary": "Brian Wang wrote that regular voters and residents in Cochise County, Arizona, want the thousands of jobs, noting the county has lost 1,000 jobs and that unemployment is 6.2%, tagging $SPCX. He was quoting a post about a combat veteran telling Arizona AG Kris Mayes to “stay out” of SpaceX’s Arizona data center at a county special meeting; the post went out at 23:00 CET on 5 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 106,
+        "reposts": 14,
+        "replies": 4,
+        "quotes": 1,
+        "bookmarks": 3,
+        "impressions": 4878
+      }
+    },
+    {
+      "id": "2129322881859604679",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-05T21:11:50.000Z",
+      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship",
+      "url": "https://x.com/SpaceX/status/2129322881859604679",
+      "summary": "SpaceX said Falcon 9’s first stage had landed on the Of Course I Still Love You droneship after the NROL-132 launch, sharing video of the landing. The post went out at 22:11 CET on 5 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 9783,
+        "reposts": 856,
+        "replies": 340,
+        "quotes": 113,
+        "bookmarks": 221,
+        "impressions": 1276011
+      }
+    },
+    {
+      "id": "2129320147798397082",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-05T21:00:58.000Z",
+      "text": "Liftoff!",
+      "url": "https://x.com/SpaceX/status/2129320147798397082",
+      "summary": "SpaceX posted “Liftoff!” with video of Falcon 9 leaving pad 4E in California on the NROL-132 mission. The post went out at 22:00 CET on 5 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 11900,
+        "reposts": 1090,
+        "replies": 381,
+        "quotes": 108,
+        "bookmarks": 294,
+        "impressions": 1309838
+      }
+    },
+    {
+      "id": "2129316863784210917",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-05T20:47:55.000Z",
+      "text": "Watch Falcon 9 launch the @NRO_gov and @USSF_SSC’s NROL-132 mission from pad 4E in California",
+      "url": "https://x.com/SpaceX/status/2129316863784210917",
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch the NRO and U.S. Space Force Space Systems Command’s NROL-132 mission from pad 4E in California, linking a live broadcast. The post went out at 21:47 CET on 5 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 10611,
+        "reposts": 1428,
+        "replies": 533,
+        "quotes": 123,
+        "bookmarks": 707,
+        "impressions": 989663
+      }
+    },
+    {
+      "id": "2129314487245382086",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-05T20:38:29.000Z",
+      "text": "AI Progress will become completely training compute bound. More compute faster $4 per hour AI researchers.\n\nTraining compute prices will keep going up relative to inference.\n\n$SPCX  overcomes $ANT\n 6 month lead by having 10X the compute.\n\n$ANT wins 2027. $SPCX  wins 2028 and beyond.",
+      "url": "https://x.com/nextbigfuture/status/2129314487245382086",
+      "summary": "Brian Wang argued that AI progress will become completely training-compute bound, that training-compute prices will keep rising relative to inference, and that $SPCX can overcome $ANT’s roughly six-month lead by having 10 times the compute, with $ANT winning 2027 and $SPCX winning 2028 and beyond. The post went out at 21:38 CET on 5 December 2026, quoting Elon Musk’s comments on GPU rental prices.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 114,
+        "reposts": 15,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 10,
+        "impressions": 4587
+      }
+    },
+    {
+      "id": "2129310572743451047",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-05T20:22:55.000Z",
+      "text": "For our @Tesla friends 👇",
+      "url": "https://x.com/Starlink/status/2129310572743451047",
+      "summary": "Starlink posted “For our @Tesla friends,” quoting a description of a SpaceX holiday offer for Tesla owners in the U.S. and Canada through 31 December 2026: a Starlink Mini V1 for $99 ($149 in Canada), one free month of Roam Unlimited service, and a free Mini Car Adapter for a standard 12–24V auxiliary power outlet. The post went out at 21:22 CET on 5 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1104,
+        "reposts": 112,
+        "replies": 122,
+        "quotes": 33,
+        "bookmarks": 42,
+        "impressions": 123207
+      }
+    },
+    {
+      "id": "2129310096324956185",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-05T20:21:02.000Z",
+      "text": "All systems are looking good, and weather is favorable for liftoff. Propellant load is about to begin for Falcon 9’s launch of the @NRO_gov and @USSF_SSC's NROL-132 mission from California",
+      "url": "https://x.com/SpaceX/status/2129310096324956185",
+      "summary": "SpaceX said all systems were looking good and weather was favorable for liftoff, with propellant load about to begin for Falcon 9’s NROL-132 launch from California for the NRO and U.S. Space Force Space Systems Command. The post went out at 21:21 CET on 5 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 5170,
+        "reposts": 478,
+        "replies": 132,
+        "quotes": 33,
+        "bookmarks": 93,
+        "impressions": 394890
+      }
+    },
+    {
+      "id": "2129290161989042477",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T19:01:49.000Z",
+      "text": "Super Heavy",
+      "url": "https://x.com/elonmusk/status/2129290161989042477",
+      "summary": "Elon Musk wrote “Super Heavy,” quoting SpaceX’s post that a Super Heavy booster had been positioned horizontally in the Starbase Gigabay in preparation for transport to Florida. The post went out at 20:01 CET on 5 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 18414,
+        "reposts": 1907,
+        "replies": 2019,
+        "quotes": 150,
+        "bookmarks": 413,
+        "impressions": 1980027
+      }
+    },
+    {
+      "id": "2129282755578020014",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T18:32:23.000Z",
+      "text": "@SemiAnalysis_ @farzyness To be clear, it only matters if you have GB300s that are actually online right now, not at some point in the future, and you have good software and physical security",
+      "url": "https://x.com/elonmusk/status/2129282755578020014",
+      "summary": "Elon Musk, following up on his own post about GPU rental prices, wrote that it only matters if you have GB300s that are actually online right now, not at some point in the future, and that you have good software and physical security. The post went out at 19:32 CET on 5 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 4272,
+        "reposts": 233,
+        "replies": 244,
+        "quotes": 24,
+        "bookmarks": 239,
+        "impressions": 571920
+      }
+    },
+    {
+      "id": "2129280423226380508",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T18:23:07.000Z",
+      "text": "Did a walkthrough of SpaceX Colossus 1 & 2 last night and then our Duke powerplant & Colossus 2 again this morning. They look amazing!\n \nMassive thank you to the SpaceX team and contractors who are doing amazing work setting world speed records bringing an incredible amount of compute online!! ❤️❤️🦾🦾\n\nThank you also to Tennessee, Mississippi, and especially Memphis and Southaven for your support. \n\nWe will make sure that our supercomputer clusters are a significant long-term asset for your communities. This is both the right thing to do and the only way that we would ever deserve your support.",
+      "url": "https://x.com/elonmusk/status/2129280423226380508",
+      "summary": "Elon Musk said he did a walkthrough of SpaceX Colossus 1 and 2 the night before and then the Duke power plant and Colossus 2 again that morning, thanking the SpaceX team and contractors for setting “world speed records” bringing compute online, and thanking Tennessee, Mississippi, and especially Memphis and Southaven for their support. He added that SpaceX will make sure the supercomputer clusters are a significant long-term asset for those communities; the post went out at 19:23 CET on 5 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 53882,
+        "reposts": 4753,
+        "replies": 1855,
+        "quotes": 297,
+        "bookmarks": 1507,
+        "impressions": 5275829
+      }
+    },
+    {
+      "id": "2129272563310239873",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T17:51:53.000Z",
+      "text": "Next year will be even bigger",
+      "url": "https://x.com/elonmusk/status/2129272563310239873",
+      "summary": "Elon Musk wrote “Next year will be even bigger,” quoting a post asking what features X and xAI (SpaceXSI) added in 2026. The post went out at 18:51 CET on 5 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 16309,
+        "reposts": 2118,
+        "replies": 1598,
+        "quotes": 169,
+        "bookmarks": 1263,
+        "impressions": 2247405
+      }
+    },
+    {
+      "id": "2129254606215786692",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-05T16:40:32.000Z",
+      "text": "$spcx can rent lower priced sub5000 GPU data centers for inference for say $30 to 40 billion to rent more compute for $60b for training for themselves and the other big companies like Google and anthropic and Microsoft",
+      "url": "https://x.com/nextbigfuture/status/2129254606215786692",
+      "summary": "Brian Wang suggested $SPCX could rent lower-priced sub-5,000-GPU data centers for inference, citing a figure of say $30 to $40 billion, in order to rent more compute of about $60 billion for training for itself and for other large companies such as Google, Anthropic and Microsoft. The figures are his commentary, not a company disclosure; the post went out at 17:40 CET on 5 December 2026, quoting Musk’s post on GPU rental prices.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 147,
+        "reposts": 12,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 4595
+      }
+    },
+    {
+      "id": "2129243969599254697",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-05T15:58:16.000Z",
+      "text": "Super Heavy booster positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida",
+      "url": "https://x.com/SpaceX/status/2129243969599254697",
+      "summary": "SpaceX said a Super Heavy booster had been positioned horizontally in the Starbase Gigabay in preparation for its transport to Florida, posting photos of the booster in the bay. The post went out at 16:58 CET on 5 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 15440,
+        "reposts": 1718,
+        "replies": 575,
+        "quotes": 382,
+        "bookmarks": 848,
+        "impressions": 1874902
+      }
+    },
+    {
+      "id": "2129238004443009475",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T15:34:34.000Z",
+      "text": "SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking.\n\nPrices are decreasing for small blocks of GPUs below ~5000 and where network speed is not very important.\n\nWe ourselves desperately want to rent AI/SI compute for Grok inference, so that we can focus all unrented Colossus 2 on training! Please reach out to us if you have any available right now.",
+      "url": "https://x.com/elonmusk/status/2129238004443009475",
+      "summary": "Elon Musk said SpaceX is seeing GPU rental prices increase significantly for large blocks of GPUs with high-quality networking, while prices are decreasing for small blocks below about 5,000 GPUs where network speed is not very important. He added that SpaceX itself “desperately” wants to rent AI/SI compute for Grok inference so it can focus all unrented Colossus 2 capacity on training, and asked anyone with capacity available now to reach out; the post went out at 16:34 CET on 5 December 2026, as a reply to a SemiAnalysis thread on easing B300/GB300 rental prices.",
+      "topics": [
+        "AI compute",
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 16334,
+        "reposts": 1207,
+        "replies": 1060,
+        "quotes": 425,
+        "bookmarks": 1751,
+        "impressions": 2580398
+      }
+    },
+    {
+      "id": "2129122718717182315",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-05T07:56:27.000Z",
+      "text": "$SPCX could launch from down under",
+      "url": "https://x.com/nextbigfuture/status/2129122718717182315",
+      "summary": "Brian Wang wrote “$SPCX could launch from down under,” quoting a post that said Australia had confirmed a U.S. space treaty, the Australia–U.S. Space Framework Agreement, that could pave the way for SpaceX launches from Australia. The post went out at 08:56 CET on 5 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 275,
+        "reposts": 19,
+        "replies": 10,
+        "quotes": 0,
+        "bookmarks": 11,
+        "impressions": 6159
+      }
+    },
+    {
+      "id": "2129054886444621999",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T03:26:55.000Z",
+      "text": "Testing Starship deorbit burn",
+      "url": "https://x.com/elonmusk/status/2129054886444621999",
+      "summary": "Elon Musk wrote “Testing Starship deorbit burn,” alongside SpaceX’s posts of Starship 43 demonstrating a deorbit burn with a single-engine static fire. The post went out at 04:26 CET on 5 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 31713,
+        "reposts": 2680,
+        "replies": 1848,
+        "quotes": 300,
+        "bookmarks": 703,
+        "impressions": 3097568
+      }
+    },
+    {
+      "id": "2129052493070123304",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-05T03:17:24.000Z",
+      "text": "Starship 43 demonstrating a deorbit burn with a single engine static fire",
+      "url": "https://x.com/SpaceX/status/2129052493070123304",
+      "summary": "SpaceX said Starship 43 was demonstrating a deorbit burn with a single-engine static fire, posting photos of the test. The post went out at 04:17 CET on 5 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 10771,
+        "reposts": 1181,
+        "replies": 294,
+        "quotes": 175,
+        "bookmarks": 371,
+        "impressions": 814283
+      }
+    },
+    {
+      "id": "2129028018085810201",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-05T01:40:09.000Z",
+      "text": "Grok Build can help assess and improve your security and it costs peanuts",
+      "url": "https://x.com/elonmusk/status/2129028018085810201",
+      "summary": "Elon Musk wrote that Grok Build can help assess and improve your security and “costs peanuts,” quoting a post about a project that orchestrates agents to audit a codebase against NSA post-quantum cryptography actions and open pull requests for fixes, with $1,000 in credits. The post went out at 02:40 CET on 5 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 14037,
+        "reposts": 1359,
+        "replies": 1407,
+        "quotes": 160,
+        "bookmarks": 1487,
+        "impressions": 2354014
+      }
+    },
+    {
+      "id": "2128967126438625422",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-04T21:38:11.000Z",
+      "text": "spacex arizona, 13 conditions are easy. The 13 conditions primarily address power availability verification per phase from local co-ops, fire/emergency response plans, water caps at 15 acre-feet/year routine use with no new wells in the Willcox basin or groundwater for cooling, wildlife/habitat protection, traffic and construction impact management (noise, dust, lighting, 24/7 allowed with daytime blasting limits), building height/site coverage variances (up to 40 ft buildings, 80 ft cooling, 50% coverage), and a required development agreement before permits.\nSpaceX can meet them relatively easily as they closely align with the company's existing plans for dry closed-loop cooling, $3.6B grid upgrades, no industrial groundwater use, and community commitments; compliance involves standard engineering studies, plans, and agreements that large-scale operators routinely handle without major redesign.\nTimeline allows phase 1 construction start in April 2027 post-Dec 9 commission vote and development agreement, with full 6 GW buildout over 4 phases taking years. added compliance costs are modest relative to the $50B investment, mainly covering studies, monitoring, and minor mitigations beyond the already-planned grid and infrastructure spending",
+      "url": "https://x.com/nextbigfuture/status/2128967126438625422",
+      "summary": "Brian Wang wrote that the 13 conditions attached to SpaceX’s Arizona project are “easy,” listing staff conditions on power-availability checks, fire and emergency plans, a 15 acre-foot-per-year water cap with no new wells in the Willcox basin or groundwater for cooling, wildlife and traffic mitigations, height and coverage variances, and a development agreement before permits. He said they align with SpaceX’s existing plans for dry closed-loop cooling, $3.6 billion of grid upgrades and no industrial groundwater use, and that a timeline in the material he cited would allow phase-1 construction to start in April 2027 after a 9 December commission vote, with a full 6 GW buildout over four phases; the post, which quotes a report that Cochise County planning staff recommended approval of the Colossus 3 campus near Willcox, went out at 22:38 CET on 4 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 110,
+        "reposts": 16,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 13,
+        "impressions": 4483
+      }
+    },
+    {
+      "id": "2128913918622060933",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-04T18:06:46.000Z",
+      "text": "Proud to take part in @fmf_org’s committee advancing best practices and standards for the White House Accord on Super Intelligence.\n\nGetting superintelligence right is a shared responsibility.",
+      "url": "https://x.com/SpaceXSI/status/2128913918622060933",
+      "summary": "SpaceX Super Intelligence said it was proud to take part in the Frontier Model Forum’s committee advancing best practices and standards for the White House Accord on Super Intelligence, writing that getting superintelligence right is a shared responsibility. An FMF update dated 4 December 2026 says the committee includes Anthropic, Google, Meta, NVIDIA, OpenAI and SpaceXSI and will turn the Accord’s voluntary commitments into practical guidance; the post went out at 19:06 CET on 4 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1224,
+        "reposts": 125,
+        "replies": 66,
+        "quotes": 15,
+        "bookmarks": 65,
+        "impressions": 93805
+      }
+    },
+    {
+      "id": "2128885397987971381",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T16:13:26.000Z",
+      "text": "@MDA_space Following stage separation, Falcon 9’s first stage booster returned to Earth and landed at Landing Zone 40",
+      "url": "https://x.com/SpaceX/status/2128885397987971381",
+      "summary": "SpaceX, replying to its own launch post, said that after stage separation Falcon 9’s first-stage booster had returned to Earth and landed at Landing Zone 40 following the MDA Space – MDA CHORUS mission. The post went out at 17:13 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1797,
+        "reposts": 186,
+        "replies": 36,
+        "quotes": 18,
+        "bookmarks": 39,
+        "impressions": 140479
+      }
+    },
+    {
+      "id": "2128885257378099676",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-04T16:12:52.000Z",
+      "text": "Falcon 9 launches the @MDA_space – MDA CHORUS mission to orbit from Florida",
+      "url": "https://x.com/SpaceX/status/2128885257378099676",
+      "summary": "SpaceX said Falcon 9 had launched the MDA Space – MDA CHORUS mission to orbit from Florida, posting photos of the flight. The post went out at 17:12 CET on 4 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 7499,
+        "reposts": 841,
+        "replies": 339,
+        "quotes": 106,
+        "bookmarks": 212,
+        "impressions": 738356
+      }
+    },
     {
       "id": "2128866409249685550",
       "username": "SpaceX",

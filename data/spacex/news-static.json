@@ -1,19 +1,33 @@
 {
-  "updated": "2026-12-04T17:07:06+01:00",
+  "updated": "2026-12-07T08:11:11+01:00",
   "items": [
     {
       "id": "pr-oneweblaunch21",
       "type": "press",
-      "date": "2026-12-04",
-      "datetime": "2026-12-04T14:59:50Z",
-      "timeSource": "Google News RSS pubDate for the official SpaceX OneWeb Launch 21 mission page",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T06:59:55Z",
+      "timeSource": "Google News RSS pubDate for the updated official SpaceX OneWeb Launch 21 mission page",
       "title": "OneWeb Launch 21 mission",
-      "summary": "SpaceX’s official OneWeb Launch 21 mission page says the company is targeting Sunday, 6 December 2026 at 7:54 a.m. PT for a Falcon 9 launch of Eutelsat’s OneWeb Launch 21 mission to low-Earth orbit from Space Launch Complex 4 East at Vandenberg Space Force Base in California, with a backup opportunity on Monday, 7 December at 7:50 a.m. PT. It says this will be the ninth flight of the first-stage booster, which previously launched GPS III-8, USSF-432 and six Starlink missions, that after stage separation the first stage will land on Landing Zone 4 at Vandenberg, and that a live webcast will begin about 15 minutes before liftoff.",
+      "summary": "SpaceX’s official OneWeb Launch 21 mission page now says the company is targeting Monday, 7 December 2026 at 7:50 a.m. PT for a Falcon 9 launch of Eutelsat’s OneWeb Launch 21 mission to low-Earth orbit from Space Launch Complex 4 East at Vandenberg Space Force Base in California. It says this will be the ninth flight of the first-stage booster, which previously launched GPS III-8, USSF-432 and six Starlink missions, that after stage separation the first stage will land on Landing Zone 4 at Vandenberg, and that a live webcast will begin about 15 minutes before liftoff.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/launches/oneweblaunch21",
       "topics": [
         "Launch"
       ]
+    },
+    {
+      "id": "pr-nrol132",
+      "type": "press",
+      "date": "2026-12-05",
+      "title": "NROL-132 mission",
+      "summary": "SpaceX’s official NROL-132 mission page now confirms that Falcon 9 launched the NROL-132 mission at 1:00 p.m. PT on Saturday, 5 December 2026 from Space Launch Complex 4E at Vandenberg Space Force Base in California. It says this was the 21st flight for the first-stage booster, which previously launched NROL-126, Transporter-12, SPHEREx, NROL-57, USSF-366 and 15 Starlink missions, and that after stage separation the first stage landed on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/nrol132",
+      "topics": [
+        "Launch"
+      ],
+      "datetime": "2026-12-05T21:00:00Z",
+      "timeSource": "Official SpaceX NROL-132 mission page (1:00 p.m. PT liftoff)"
     },
     {
       "id": "pr-mdachorus",
@@ -30,6 +44,18 @@
       ]
     },
     {
+      "id": "pr-restoring-boca-chica-beach",
+      "type": "press",
+      "date": "2026-12-03",
+      "title": "Restoring Boca Chica Beach",
+      "summary": "In a 3 December 2026 update to its “Restoring Boca Chica Beach” post, SpaceX says it has submitted an offer to buy land managed by the Texas Parks and Wildlife Department around the Starbase launch site, at a premium price, with proceeds going toward a new Texas state park in the Rio Grande Valley and a proposed $5 million grant program for county and city parks in Cameron County and the region. It says the sale is subject to state review and approval with a public comment period, that a permanent conservation easement would protect most of the land in the proposal, and that Boca Chica Beach is not part of the transaction and would remain state-owned and open to the public.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#restoring-boca-chica-beach",
+      "topics": [],
+      "datetime": "2026-12-03T23:35:36Z",
+      "timeSource": "Official SpaceX post linking the 3 December update to the Updates item"
+    },
+    {
       "id": "pr-wells-fargo-tmt-summit",
       "type": "press",
       "date": "2026-12-03",
@@ -44,18 +70,62 @@
       ]
     },
     {
-      "id": "pr-nrol132",
+      "id": "pr-nrol53",
       "type": "press",
-      "date": "2026-12-02",
-      "title": "NROL-132 mission",
-      "summary": "SpaceX’s official NROL-132 mission page now says the company is targeting Friday, 4 December 2026 for a Falcon 9 launch of the NROL-132 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a three-hour window opening at 12:02 p.m. PT and a backup opportunity on Saturday, 5 December at 11:48 p.m. PT. It says this will be the 21st flight for the first-stage booster, which previously launched NROL-126, Transporter-12, SPHEREx, NROL-57, USSF-366 and 15 Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "date": "2026-12-03",
+      "datetime": "2026-12-03T17:41:22Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX NROL-53 mission page",
+      "title": "NROL-53 mission",
+      "summary": "SpaceX’s official NROL-53 mission page says the company is targeting Thursday, 10 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:01 a.m. PT and a backup opportunity on Friday, 11 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, that after stage separation the first stage will land on Landing Zone 4 at Vandenberg, and that a live webcast will begin about 10 minutes before liftoff.",
       "source": "SpaceX",
-      "url": "https://www.spacex.com/launches/nrol132",
+      "url": "https://www.spacex.com/launches/nrol53",
+      "topics": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "media-nvidia-kyber-galaxy-2026-12-01",
+      "type": "media",
+      "date": "2026-12-01",
+      "datetime": "2026-12-01T10:09:17Z",
+      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
+      "source": "NVIDIA",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "AI compute"
+      ],
+      "timeSource": "NVIDIA Newsroom X post timestamp for the press release",
+      "summary": "NVIDIA’s official 1 December 2026 press release, issued at GTC in Washington, D.C., announces NVIDIA Space Computing, a full-stack accelerated computing platform featuring Kyber Galaxy AI infrastructure for orbital data centers, codesigned with SpaceX. It says Kyber Galaxy uses a space-qualified Vera Rubin NVL72 design connecting 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs with NVLink, delivering the same compute density as its terrestrial counterpart in one-third the size, to be integrated with 100% solar-powered SpaceX satellites in low Earth orbit; Elon Musk is quoted saying the most economically compelling place to put compute will be space and that full Starship reuse will make it possible to deliver SpaceX’s Starmind satellites with super-compute at massive scale."
+    },
+    {
+      "id": "pr-ussf380",
+      "type": "press",
+      "date": "2026-11-30",
+      "title": "USSF-380 mission",
+      "summary": "SpaceX’s official USSF-380 mission page now confirms that Falcon 9 launched the USSF-380 mission at 8:22 p.m. PT on Sunday, 29 November 2026 from Space Launch Complex 4E at Vandenberg Space Force Base in California. It says this was the 27th flight for the first-stage booster, which previously launched USSF-62, OneWeb Launch 20, NROL-145, Transporter-18 and 22 Starlink missions, and that after stage separation the first stage landed on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/ussf380",
       "topics": [
         "Launch"
       ],
-      "datetime": "2026-12-02T06:07:48Z",
-      "timeSource": "Google News RSS pubDate for the updated official SpaceX NROL-132 mission page"
+      "datetime": "2026-11-30T04:22:00Z",
+      "timeSource": "Official SpaceX USSF-380 mission page liftoff time (8:22 p.m. PT)"
+    },
+    {
+      "id": "pr-ng25",
+      "type": "press",
+      "date": "2026-11-29",
+      "title": "NG-25 mission",
+      "summary": "SpaceX’s official NG-25 mission page now confirms that Falcon 9 launched Northrop Grumman’s Cygnus XL commercial resupply mission (NG-25) to the International Space Station at 10:47 a.m. ET on Sunday, 29 November 2026 from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. It says this was the ninth flight of the first-stage booster, which previously launched KF-01, IMAP, NROL-77, GPS III-9, CRS-34, NROL-95, CRS-35 and one Starlink mission, that after stage separation the first stage landed on Landing Zone 40 at Cape Canaveral Space Force Station, and that Cygnus XL deployed at about 14 minutes 39 seconds after liftoff.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/ng25",
+      "topics": [
+        "Launch"
+      ],
+      "datetime": "2026-11-29T15:47:00Z",
+      "timeSource": "Official SpaceX NG-25 mission page liftoff time (10:47 a.m. ET)"
     },
     {
       "id": "pr-invest-next-generation",
@@ -128,20 +198,6 @@
       "timeSource": "Official SpaceX “Liftoff!” post for USSF-317"
     },
     {
-      "id": "pr-ussf380",
-      "type": "press",
-      "date": "2026-11-30",
-      "title": "USSF-380 mission",
-      "summary": "SpaceX’s official USSF-380 mission page now confirms that Falcon 9 launched the USSF-380 mission at 8:22 p.m. PT on Sunday, 29 November 2026 from Space Launch Complex 4E at Vandenberg Space Force Base in California. It says this was the 27th flight for the first-stage booster, which previously launched USSF-62, OneWeb Launch 20, NROL-145, Transporter-18 and 22 Starlink missions, and that after stage separation the first stage landed on the Of Course I Still Love You droneship in the Pacific Ocean.",
-      "source": "SpaceX",
-      "url": "https://www.spacex.com/launches/ussf380",
-      "topics": [
-        "Launch"
-      ],
-      "datetime": "2026-11-30T04:22:00Z",
-      "timeSource": "Official SpaceX USSF-380 mission page liftoff time (8:22 p.m. PT)"
-    },
-    {
       "id": "pr-starship-flight-15",
       "type": "press",
       "date": "2026-11-14",
@@ -156,18 +212,6 @@
       ],
       "datetime": "2026-11-14T22:53:37Z",
       "timeSource": "Official SpaceX post linking the Flight 15 recap"
-    },
-    {
-      "id": "pr-restoring-boca-chica-beach",
-      "type": "press",
-      "date": "2026-12-03",
-      "title": "Restoring Boca Chica Beach",
-      "summary": "In a 3 December 2026 update to its “Restoring Boca Chica Beach” post, SpaceX says it has submitted an offer to buy land managed by the Texas Parks and Wildlife Department around the Starbase launch site, at a premium price, with proceeds going toward a new Texas state park in the Rio Grande Valley and a proposed $5 million grant program for county and city parks in Cameron County and the region. It says the sale is subject to state review and approval with a public comment period, that a permanent conservation easement would protect most of the land in the proposal, and that Boca Chica Beach is not part of the transaction and would remain state-owned and open to the public.",
-      "source": "SpaceX",
-      "url": "https://www.spacex.com/updates#restoring-boca-chica-beach",
-      "topics": [],
-      "datetime": "2026-12-03T23:35:36Z",
-      "timeSource": "Official SpaceX post linking the 3 December update to the Updates item"
     },
     {
       "id": "pr-building-the-future",
@@ -243,20 +287,6 @@
       "timeSource": "EDGAR acceptance of the Q3 2026 earnings 8-K (the press release is the 8-K exhibit)"
     },
     {
-      "id": "pr-ng25",
-      "type": "press",
-      "date": "2026-11-29",
-      "title": "NG-25 mission",
-      "summary": "SpaceX’s official NG-25 mission page now confirms that Falcon 9 launched Northrop Grumman’s Cygnus XL commercial resupply mission (NG-25) to the International Space Station at 10:47 a.m. ET on Sunday, 29 November 2026 from Space Launch Complex 40 at Cape Canaveral Space Force Station in Florida. It says this was the ninth flight of the first-stage booster, which previously launched KF-01, IMAP, NROL-77, GPS III-9, CRS-34, NROL-95, CRS-35 and one Starlink mission, that after stage separation the first stage landed on Landing Zone 40 at Cape Canaveral Space Force Station, and that Cygnus XL deployed at about 14 minutes 39 seconds after liftoff.",
-      "source": "SpaceX",
-      "url": "https://www.spacex.com/launches/ng25",
-      "topics": [
-        "Launch"
-      ],
-      "datetime": "2026-11-29T15:47:00Z",
-      "timeSource": "Official SpaceX NG-25 mission page liftoff time (10:47 a.m. ET)"
-    },
-    {
       "id": "pr-cursor",
       "type": "press",
       "date": "2026-08-14",
@@ -328,22 +358,6 @@
       ],
       "datetime": "2026-06-04T08:00:00Z",
       "timeSource": "datePublished on the official IR release page"
-    },
-    {
-      "id": "media-nvidia-kyber-galaxy-2026-12-01",
-      "type": "media",
-      "date": "2026-12-01",
-      "datetime": "2026-12-01T10:09:17Z",
-      "title": "NVIDIA Launches Vera Rubin NVL72 Space Computing Platform in Partnership With SpaceX",
-      "source": "NVIDIA",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex",
-      "snippet": "",
-      "topics": [
-        "Starship",
-        "AI compute"
-      ],
-      "timeSource": "NVIDIA Newsroom X post timestamp for the press release",
-      "summary": "NVIDIA’s official 1 December 2026 press release, issued at GTC in Washington, D.C., announces NVIDIA Space Computing, a full-stack accelerated computing platform featuring Kyber Galaxy AI infrastructure for orbital data centers, codesigned with SpaceX. It says Kyber Galaxy uses a space-qualified Vera Rubin NVL72 design connecting 72 NVIDIA Rubin GPUs and 36 NVIDIA Vera CPUs with NVLink, delivering the same compute density as its terrestrial counterpart in one-third the size, to be integrated with 100% solar-powered SpaceX satellites in low Earth orbit; Elon Musk is quoted saying the most economically compelling place to put compute will be space and that full Starship reuse will make it possible to deliver SpaceX’s Starmind satellites with super-compute at massive scale."
     }
   ]
 }
