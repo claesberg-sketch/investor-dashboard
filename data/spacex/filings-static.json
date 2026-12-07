@@ -1,7 +1,22 @@
 {
-  "updated": "2026-11-11T09:50:00+01:00",
+  "updated": "2026-12-07T17:13:22+01:00",
   "source": "data.sec.gov submissions CIK 0001181412, retrieved 11 Nov 2026. Re-fetched in GitHub Actions when the SEC allows the runner User-Agent.",
   "items": [
+    {
+      "id": "filing-0001628280-26-077534",
+      "type": "filing",
+      "date": "2026-12-07",
+      "title": "8-K — Item 8.01, termination of Tesla combination evaluation",
+      "source": "SEC EDGAR",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077534/spcx-20261207.htm",
+      "topics": [
+        "Filings"
+      ],
+      "datetime": "2026-12-07T12:28:24Z",
+      "timeSource": "EDGAR filing index: accepted 2026-12-07 07:28:24 ET",
+      "summary": "The 8-K reports that a special committee of SpaceX’s board had been evaluating a potential combination with Tesla, but that following discussions the parties were unable to reach agreement on price and other terms, so the special committee has discontinued that evaluation and the board has dissolved the committee. It says SpaceX will continue to focus on executing its stand-alone strategy and mission."
+    },
     {
       "id": "filing-0001628280-26-071689",
       "type": "filing",

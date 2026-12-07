@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T08:11:11+01:00",
+  "updated": "2026-12-07T17:13:22+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 7 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,336 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2129969075548016825",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T15:59:35.000Z",
+      "text": "Falcon 9’s first stage has landed on Landing Zone 4 https://t.co/73kaRgpTyC",
+      "url": "https://x.com/SpaceX/status/2129969075548016825",
+      "summary": "SpaceX said Falcon 9’s first stage has landed on Landing Zone 4 after the OneWeb Launch 21 mission, sharing video of the landing. The post went out at 16:59 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 995,
+        "reposts": 115,
+        "replies": 53,
+        "quotes": 15,
+        "bookmarks": 19,
+        "impressions": 66074
+      }
+    },
+    {
+      "id": "2129967133912342687",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T15:51:52.000Z",
+      "text": "Liftoff! https://t.co/nec5hFMyYy",
+      "url": "https://x.com/SpaceX/status/2129967133912342687",
+      "summary": "SpaceX posted “Liftoff!” with video of Falcon 9 launching the Eutelsat OneWeb Launch 21 mission from California. The post went out at 16:51 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1659,
+        "reposts": 201,
+        "replies": 92,
+        "quotes": 25,
+        "bookmarks": 33,
+        "impressions": 94702
+      }
+    },
+    {
+      "id": "2129963419834908976",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T15:37:06.000Z",
+      "text": "Watch Falcon 9 launch the @EutelsatGroup OneWeb Launch 21 mission to orbit https://t.co/eE7zSBBL9C",
+      "url": "https://x.com/SpaceX/status/2129963419834908976",
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch the Eutelsat OneWeb Launch 21 mission to orbit, linking a live webcast. The post went out at 16:37 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5036,
+        "reposts": 718,
+        "replies": 356,
+        "quotes": 106,
+        "bookmarks": 281,
+        "impressions": 139648
+      }
+    },
+    {
+      "id": "2129959710019526757",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T15:22:22.000Z",
+      "text": "Grok Bot is great https://t.co/mKgYab5tqW",
+      "url": "https://x.com/elonmusk/status/2129959710019526757",
+      "summary": "Elon Musk wrote “Grok Bot is great,” quoting a post by @adeoressi who said they had retired their former agent Hermes and moved everything over to Grok Bot in 15 minutes. The post went out at 16:22 CET on 7 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2864,
+        "reposts": 264,
+        "replies": 698,
+        "quotes": 51,
+        "bookmarks": 86,
+        "impressions": 719823
+      }
+    },
+    {
+      "id": "2129952211971240002",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T14:52:34.000Z",
+      "text": "Less than one hour until today’s launch of the @EutelsatGroup OneWeb Launch 21 mission from California. Liftoff is targeted for 7:50 a.m. PT. The live webcast will begin about 15 minutes ahead of launch → https://t.co/b7a3R8HeNr https://t.co/AhBZzdxzbZ",
+      "url": "https://x.com/SpaceX/status/2129952211971240002",
+      "summary": "SpaceX said there was less than one hour until today’s launch of the Eutelsat OneWeb Launch 21 mission from California, with liftoff targeted for 7:50 a.m. PT and the live webcast beginning about 15 minutes ahead of launch. The post went out at 15:52 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1888,
+        "reposts": 206,
+        "replies": 110,
+        "quotes": 23,
+        "bookmarks": 32,
+        "impressions": 159576
+      }
+    },
+    {
+      "id": "2129838938730996098",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T07:22:28.000Z",
+      "text": "@cb_doge Yah",
+      "url": "https://x.com/elonmusk/status/2129838938730996098",
+      "summary": "Elon Musk replied “Yah” to a post by @cb_doge that quoted him saying Tesla’s market cap is now about 1,000 times higher than when it went public, and that “if you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high.” The reply went out at 08:22 CET on 7 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 1414,
+        "reposts": 58,
+        "replies": 148,
+        "quotes": 5,
+        "bookmarks": 33,
+        "impressions": 75215
+      }
+    },
+    {
+      "id": "2129838913657454698",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T07:22:22.000Z",
+      "text": "RT @cb_doge: ELON MUSK: Tesla’s market cap is now about 1,000 times higher than when it went public.\n\n“If you put money in SpaceX and Tesla…",
+      "url": "https://x.com/elonmusk/status/2129838913657454698",
+      "summary": "Elon Musk reposted @cb_doge, who quoted him saying Tesla’s market cap is now about 1,000 times higher than when it went public and that “if you put money in SpaceX and Tesla, I think the probability of it being worth a lot in the future is very high.” The repost went out at 08:22 CET on 7 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 243,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 509297
+      }
+    },
+    {
+      "id": "2129838413721502137",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T07:20:22.000Z",
+      "text": "RT @XFreeze: Starlink has ended the need for a THREE-HOUR mountain climb just to make a phone call for remote communities in Papua New Guin…",
+      "url": "https://x.com/elonmusk/status/2129838413721502137",
+      "summary": "Elon Musk reposted @XFreeze, who wrote that Starlink has ended the need for a three-hour mountain climb just to make a phone call for remote communities in Papua New Guinea, saying Starlink was installed in May 2026 in Dorobisoro, serving about 4,000 people, and that a community health worker can now request emergency medical evacuations from inside the clinic. The repost went out at 08:20 CET on 7 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 137,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 496560
+      }
+    },
+    {
+      "id": "2129837466358038851",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T07:16:37.000Z",
+      "text": "RT @BillboardChris: Grok Bot is currently going through all my credit card accounts, bank accounts, and emails to find every expense possib…",
+      "url": "https://x.com/elonmusk/status/2129837466358038851",
+      "summary": "Elon Musk reposted @BillboardChris, who wrote that Grok Bot was going through his credit card accounts, bank accounts and emails to find every possible expense for his 2026 accounting, work that would have taken him at least two days but took two minutes with the bot and would finish while he slept. The repost went out at 08:16 CET on 7 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 86,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 473033
+      }
+    },
+    {
+      "id": "2129778811273453657",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T03:23:32.000Z",
+      "text": "RT @KanekoaTheGreat: Elon Musk says Tesla will let drivers go from driving for Uber to owning a fleet of self-driving cars:\n\n\"With Grok Bot…",
+      "url": "https://x.com/elonmusk/status/2129778811273453657",
+      "summary": "Elon Musk reposted @KanekoaTheGreat, who quoted him saying that with Grok Bot one person can start a company, and that Tesla will let people go from driving for Uber to owning a fleet of self-driving cars that work around the clock. The repost went out at 04:23 CET on 7 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 547,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 603148
+      }
+    },
+    {
+      "id": "2129778726313271540",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T03:23:12.000Z",
+      "text": "Yeah https://t.co/ilVQxfOCon",
+      "url": "https://x.com/elonmusk/status/2129778726313271540",
+      "summary": "Elon Musk replied “Yeah” to a post by @KanekoaTheGreat quoting him saying his net worth is shares in the companies he built, “almost entirely just Tesla and SpaceX,” plus Neuralink and the Boring Company, rather than a vast amount of cash, and that his wealth rises as those companies do more useful things, including cars and Starlink internet. The post went out at 04:23 CET on 7 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 14412,
+        "reposts": 1283,
+        "replies": 1228,
+        "quotes": 102,
+        "bookmarks": 772,
+        "impressions": 2347018
+      }
+    },
+    {
+      "id": "2129765921942028424",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T02:32:19.000Z",
+      "text": "RT @teslaownersSV: Stay curious. Every day I’m setting up something new with Grok @bot, and it’s helping me in ways I couldn’t imagine.\n\nTo…",
+      "url": "https://x.com/elonmusk/status/2129765921942028424",
+      "summary": "Elon Musk reposted @teslaownersSV, who wrote that they were setting up something new with Grok Bot every day and had that day set up their messages and phone number. The repost went out at 03:32 CET on 7 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 94,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 532799
+      }
+    },
+    {
+      "id": "2129759847541293482",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T02:08:11.000Z",
+      "text": "@stevenmarkryan I’m not sure anything could have stopped it",
+      "url": "https://x.com/elonmusk/status/2129759847541293482",
+      "summary": "Elon Musk replied “I’m not sure anything could have stopped it” to a post by @stevenmarkryan that said a “Supersonic Super Intelligence Tsunami cannot be stopped.” The reply went out at 03:08 CET on 7 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5805,
+        "reposts": 318,
+        "replies": 602,
+        "quotes": 71,
+        "bookmarks": 222,
+        "impressions": 376264
+      }
+    },
+    {
+      "id": "2129759724430332075",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T02:07:41.000Z",
+      "text": "RT @teslaownersSV: I’ve tried all the AIs. \n\nGrok @bot is by far the best and most truthful/ resourceful.",
+      "url": "https://x.com/elonmusk/status/2129759724430332075",
+      "summary": "Elon Musk reposted @teslaownersSV, who wrote, “I’ve tried all the AIs. Grok @bot is by far the best and most truthful/resourceful.” The repost went out at 03:07 CET on 7 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 119,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 541565
+      }
+    },
+    {
+      "id": "2129759519068573928",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T02:06:53.000Z",
+      "text": "RT @cb_doge: Starlink helped rescue three fishermen stranded for 10 days on a remote island ❤️\n\nThe men from Papua New Guinea had been stra…",
+      "url": "https://x.com/elonmusk/status/2129759519068573928",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that Starlink helped rescue three fishermen from Papua New Guinea who had been stranded for 10 days on a remote island in the Torres Strait, after a family sailing aboard Nawaks spotted their distress signals. The repost went out at 03:06 CET on 7 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 314,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 469019
+      }
+    },
+    {
+      "id": "2129750145516581283",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T01:29:38.000Z",
+      "text": "RT @SpaceX: Falcon 9 launches NROL-132 to orbit from pad 4E in California https://t.co/wXptdgMhHv",
+      "url": "https://x.com/elonmusk/status/2129750145516581283",
+      "summary": "Elon Musk reposted @SpaceX’s earlier post that Falcon 9 had launched NROL-132 to orbit from pad 4E in California. The repost went out at 02:29 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 773,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 447424
+      }
+    },
     {
       "id": "2129718744012218491",
       "username": "elonmusk",
