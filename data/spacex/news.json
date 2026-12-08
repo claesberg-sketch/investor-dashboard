@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07T16:13:35Z",
+  "updated": "2026-12-08T07:04:21Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,48 @@
     }
   },
   "items": [
+    {
+      "id": "media-nyt-spacexsi-copyright-2026-12-08",
+      "type": "media",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T06:32:19Z",
+      "title": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement - The New York Times",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOSWh0Tjc2a2tXRWpJN2ZyTTl0ZXdKVVV3MFk3cDBqa0ZqWXZNV1RITlRVcVlXVzR0M1N3M0JaTG9oM0NYdzR5bFRqREh5Qk5kMzZGOC1qR0ZaZ0ZETDdVQkROWjZtVVRBZzZNQmxLT2dzX19tNlRkdDdRNkJrOGF1VEl4d0lIQQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "The New York Times reports that it sued the artificial intelligence unit of SpaceX, SpaceX Super Intelligence (SpaceXSI), late Monday, its latest legal challenge over the unauthorized use of its news articles to develop and deploy generative AI; the NYT page itself was blocked here (403), and a Reuters report by Blake Brittain carried on Yahoo Finance says the suit was filed in San Francisco federal court and seeks billions of dollars in damages. Reuters says the Times alleges SpaceXSI misused millions of its articles without permission to train Grok and diverts its web traffic to Grok, and that the complaint appears to be the first from a US news outlet against SpaceXSI over its AI training."
+    },
+    {
+      "id": "pr-starship-to-florida",
+      "type": "press",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T21:27:25Z",
+      "timeSource": "Official SpaceX X post linking the 7 December Updates item (spacex.com/updates#starship-to-florida)",
+      "title": "Starship operations come to Florida",
+      "summary": "SpaceX’s 7 December 2026 Updates post says the Super Heavy booster for the first Starship launch from Florida is preparing to leave the Port of Brownsville, Texas, for NASA’s Kennedy Space Center on the new “You’ll Thank Me Later” roll-on/roll-off transport ship, a trip expected to take less than a week. The booster travels without its 33 Raptor 3 engines and will go through pad 39A tests before engine installation and a static fire, while the Starship upper stage finishes preflight testing at Starbase in January before being shipped to Florida to load the Starlink V3 satellites planned for the first Florida Starship launch.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#starship-to-florida",
+      "topics": [
+        "Starship"
+      ]
+    },
+    {
+      "id": "media-lockup-ends-dec-8-2026",
+      "type": "media",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T19:42:02Z",
+      "title": "SpaceX’s Last Standard Lockup Ends Tomorrow. Here’s What History Says. - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPY1Yydk9XaFBZejBFb2kzekN3dWVDNVVRMklLVnlfVWpjT0d6WlR6VEx3VkliYi1JUmZCWEJwSF9KZWdwblQxdkdqTmF4dTZPaVdEQjRqcGpRUi1XM092Tzkwb25GaDRJb1BGeVNpU1ZSaDNyV1FQZ1V2S0FRcC02YWhFOUp3cEliWlAzeGRCbTVOWWZSSnk5dXBtWFRudw?oc=5",
+      "snippet": "",
+      "topics": [
+        "Lock-up"
+      ],
+      "summary": "A Motley Fool article by Matt Frankel, carried on Yahoo Finance and dated 7 December 2026, says that after the market closes on Tuesday, 8 December, the last of SpaceX’s standard 180-day lock-up expires, making up to 797.6 million shares held by employees and early investors eligible for sale, about 6% of outstanding shares. It says SpaceX’s eight earlier share releases since August drew mixed reactions, from a roughly 6% gain to a 9.1% drop, and that the biggest remaining overhang is Elon Musk’s stake of more than 6 billion shares, which stays locked until June 2027."
+    },
     {
       "id": "media-10",
       "type": "media",
@@ -46,6 +88,18 @@
         "Launch"
       ],
       "summary": "SpaceX’s official OneWeb Launch 21 mission page now says the company is targeting Monday, 7 December 2026 at 7:50 a.m. PT for a Falcon 9 launch of Eutelsat’s OneWeb Launch 21 mission to low-Earth orbit from Space Launch Complex 4 East at Vandenberg Space Force Base in California. It says this will be the ninth flight of the first-stage booster, which previously launched GPS III-8, USSF-432 and six Starlink missions, that after stage separation the first stage will land on Landing Zone 4 at Vandenberg, and that a live webcast will begin about 15 minutes before liftoff."
+    },
+    {
+      "id": "pr-discontinues-tesla-combination",
+      "type": "press",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T14:15:00Z",
+      "timeSource": "Official SpaceX IR press release RSS pubDate (07 Dec 2026 09:15 ET)",
+      "title": "SpaceX Discontinues Evaluation of Potential Tesla Combination",
+      "summary": "In a 7 December 2026 investor update, SpaceX says a special committee of its board of directors had been evaluating a potential combination between SpaceX and Tesla, but that following discussions the parties were unable to reach agreement on price and other terms. It says the special committee has therefore discontinued its evaluation and the board has dissolved the committee, and that SpaceX will continue to focus on executing its stand-alone strategy and mission.",
+      "source": "SpaceX IR",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx",
+      "topics": []
     },
     {
       "id": "filing-0001628280-26-077534",

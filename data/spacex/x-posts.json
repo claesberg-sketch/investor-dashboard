@@ -1,7 +1,7 @@
 {
-  "updated": "2026-12-07T17:13:22+01:00",
+  "updated": "2026-12-08T08:04:21+01:00",
   "timezone": "Europe/Stockholm",
-  "source": "X API public reads (get_users_posts) on 7 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
+  "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
     {
       "username": "elonmusk",
@@ -40,6 +40,445 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2130187935836426666",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-08T06:29:15.000Z",
+      "text": "@elonmusk @SmokeAwayyy I had the growth to the higher end of the guidance. https://t.co/zYnCVaiqes",
+      "url": "https://x.com/nextbigfuture/status/2130187935836426666",
+      "summary": "Brian Wang replied to Elon Musk’s comment that “the slope of these curves will be much steeper,” saying he had modelled the growth at the higher end of the guidance. The reply went out at 07:29 CET on 8 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 256
+      }
+    },
+    {
+      "id": "2130187842894848370",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-08T06:28:53.000Z",
+      "text": "Elon says the growth of the AI data centers will be steeper than the growth to 10 GW. I have growth towards adding 15-20 GW in 2027. https://t.co/plvouIo3sD https://t.co/UiUgmJbV3T",
+      "url": "https://x.com/nextbigfuture/status/2130187842894848370",
+      "summary": "Brian Wang wrote that Elon says the growth of the AI data centers will be steeper than the growth to 10 GW, and that he himself has growth towards adding 15–20 GW in 2027, quoting Elon’s reply “The slope of these curves will be much steeper.” The post went out at 07:28 CET on 8 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 24,
+        "reposts": 5,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 812
+      }
+    },
+    {
+      "id": "2130185501546045739",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-08T06:19:35.000Z",
+      "text": "RT @build: Grok Build agents are now multiplayer by default.\n\nTag @Build in Slack, Microsoft Teams, Linear, Jira, or GitHub, and teammates…",
+      "url": "https://x.com/elonmusk/status/2130185501546045739",
+      "summary": "Elon Musk reposted @build’s announcement that Grok Build agents are now multiplayer by default: tagging @Build in Slack, Microsoft Teams, Linear, Jira or GitHub lets teammates steer the same agent while it works, and it replies right away, posts live progress and asks the right person for permission in the thread. The repost went out at 07:19 CET on 8 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 180,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 319726
+      }
+    },
+    {
+      "id": "2130178826319921157",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-08T05:53:03.000Z",
+      "text": "RT @cb_doge: SpaceX funds over $7 million in bonuses for Louisiana teachers and school staff.\n\nVermilion Parish is set to give every school…",
+      "url": "https://x.com/elonmusk/status/2130178826319921157",
+      "summary": "Elon Musk reposted @cb_doge, who wrote that SpaceX is funding over $7 million in bonuses for Louisiana teachers and school staff, with Vermilion Parish set to give every school district employee a one-time bonus equal to 12% of base salary that the board hopes to pay on 18 December. The repost went out at 06:53 CET on 8 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 148,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 371883
+      }
+    },
+    {
+      "id": "2130177165383840093",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-08T05:46:27.000Z",
+      "text": "RT @cb_doge: 🚨MLGW PRESIDENT DOUG MCGOWEN: SpaceXSI's Colossus 2 barely uses any water, Colossus 1 uses less than 1% of Memphis's supply, a…",
+      "url": "https://x.com/elonmusk/status/2130177165383840093",
+      "summary": "Elon Musk reposted @cb_doge, who quoted MLGW President Doug McGowen saying SpaceXSI’s Colossus 2 uses closed-loop cooling and barely any water, that Colossus 1 uses about 800,000 gallons a day, less than 1% of the more than 100 million gallons MLGW supplies daily, and that SpaceXSI joined the city to build a recycling plant that will take 10 million gallons a day less out of the aquifer. The repost went out at 06:46 CET on 8 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 80,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 320482
+      }
+    },
+    {
+      "id": "2130166539710050525",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-08T05:04:14.000Z",
+      "text": "@SmokeAwayyy The slope of these curves will be much steeper",
+      "url": "https://x.com/elonmusk/status/2130166539710050525",
+      "summary": "Elon Musk replied “The slope of these curves will be much steeper” to @SmokeAwayyy’s post titled “SpaceX 2029 — The Starmind Awakens.” The reply went out at 06:04 CET on 8 December 2026.",
+      "topics": [
+        "AI compute",
+        "Starmind"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1885,
+        "reposts": 130,
+        "replies": 182,
+        "quotes": 22,
+        "bookmarks": 91,
+        "impressions": 56713
+      }
+    },
+    {
+      "id": "2130138934256771189",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-08T03:14:32.000Z",
+      "text": "$SPCX should surpass the compute of other companies in 2027 and pull away in 2028 with more and more lead from space based AI contributing in 2029 and beyond https://t.co/j3OXgi5sVb https://t.co/fpfDCXLn2H",
+      "url": "https://x.com/nextbigfuture/status/2130138934256771189",
+      "summary": "Brian Wang wrote that $SPCX should surpass the compute of other companies in 2027 and pull away in 2028, with more and more of the lead coming from space-based AI in 2029 and beyond, quoting a post saying SpaceX is “quietly” becoming one of the largest operators of AI compute in the world and that its data centers pay for themselves in under a year. The post went out at 04:14 CET on 8 December 2026.",
+      "topics": [
+        "AI compute",
+        "Starmind"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 167,
+        "reposts": 24,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 25,
+        "impressions": 4532
+      }
+    },
+    {
+      "id": "2130117524499079536",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-08T01:49:28.000Z",
+      "text": "@autoretire Nvidia is making $120 billion per quarter and is growing at 70-100% per year. so targeting say $240 billion in Q4 2027.  If $SPCX gets to $240 billion in Q4 2027 or beyond with similar profit then the valuation should be at or higher than $NVDA",
+      "url": "https://x.com/nextbigfuture/status/2130117524499079536",
+      "summary": "Brian Wang replied to a question about a reasonable price target by the end of 2027, saying Nvidia is making $120 billion per quarter and growing 70–100% a year, so targeting say $240 billion in Q4 2027, and that if $SPCX reaches $240 billion in Q4 2027 or beyond with similar profit, its valuation should be at or higher than Nvidia’s. The reply went out at 02:49 CET on 8 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 149
+      }
+    },
+    {
+      "id": "2130100684318290370",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-08T00:42:33.000Z",
+      "text": "Starship launches from Cape Canaveral for the first time next month https://t.co/5vJDsjNMJW",
+      "url": "https://x.com/elonmusk/status/2130100684318290370",
+      "summary": "Elon Musk wrote that Starship launches from Cape Canaveral for the first time next month, quoting SpaceX’s post that Starship operations are coming to Florida with the first Super Heavy booster headed to the Space Coast. The post went out at 01:42 CET on 8 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 17789,
+        "reposts": 1846,
+        "replies": 1136,
+        "quotes": 219,
+        "bookmarks": 578,
+        "impressions": 1008885
+      }
+    },
+    {
+      "id": "2130100484862038276",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-08T00:41:45.000Z",
+      "text": "RT @TurkeyBeaver: It’s been a long road to get Starship to Florida, but it’s finally game time!!!",
+      "url": "https://x.com/elonmusk/status/2130100484862038276",
+      "summary": "Elon Musk reposted @TurkeyBeaver, who wrote “It’s been a long road to get Starship to Florida, but it’s finally game time!!!” The repost went out at 01:41 CET on 8 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 190,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 415412
+      }
+    },
+    {
+      "id": "2130062563861991644",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T22:11:04.000Z",
+      "text": "Falcon 9 launches the @EutelsatGroup OneWeb Launch 21 mission to orbit from California, first stage booster returns to Earth https://t.co/jzsdMl0QzU",
+      "url": "https://x.com/SpaceX/status/2130062563861991644",
+      "summary": "SpaceX posted that Falcon 9 had launched the Eutelsat OneWeb Launch 21 mission to orbit from California and that the first-stage booster had returned to Earth, sharing video of the flight. The post went out at 23:11 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3126,
+        "reposts": 335,
+        "replies": 133,
+        "quotes": 39,
+        "bookmarks": 60,
+        "impressions": 272891
+      }
+    },
+    {
+      "id": "2130051577142538496",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T21:27:25.000Z",
+      "text": "Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast → https://t.co/2ToW7x5kzk https://t.co/R18VrMHbjm",
+      "url": "https://x.com/SpaceX/status/2130051577142538496",
+      "summary": "SpaceX announced that Starship operations are coming to Florida, with the first Super Heavy booster headed to the Space Coast, linking its Updates post on the move. The post went out at 22:27 CET on 7 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 10410,
+        "reposts": 1376,
+        "replies": 388,
+        "quotes": 238,
+        "bookmarks": 652,
+        "impressions": 1120681
+      }
+    },
+    {
+      "id": "2130035127925543277",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-07T20:22:03.000Z",
+      "text": "@learntToCode yes I did mean Q4 2027",
+      "url": "https://x.com/nextbigfuture/status/2130035127925543277",
+      "summary": "Brian Wang confirmed to @learntToCode that he meant Q4 2027, not Q4 2024, for the $2–4 trillion revenue run-rate figure in his post on $SPCX riding higher AI productivity and leasing prices. The reply went out at 21:22 CET on 7 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 258
+      }
+    },
+    {
+      "id": "2130034928662540474",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-07T20:21:15.000Z",
+      "text": "Q4 2027",
+      "url": "https://x.com/nextbigfuture/status/2130034928662540474",
+      "summary": "Brian Wang replied “Q4 2027” to his own post that said $SPCX might reach a $2–4 trillion revenue run rate “by Q4 2024,” correcting the year. The reply went out at 21:21 CET on 7 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 21,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 0,
+        "impressions": 1014
+      }
+    },
+    {
+      "id": "2130018906727419936",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T19:17:35.000Z",
+      "text": "@BLKMDL3 Starlink will give Cybercab riders super high bandwidth WiFi for their devices everywhere",
+      "url": "https://x.com/elonmusk/status/2130018906727419936",
+      "summary": "Elon Musk replied to @BLKMDL3’s review of three days using Tesla Robotaxi and Cybercab in Austin, saying Starlink will give Cybercab riders super high bandwidth WiFi for their devices everywhere; the reviewer had wondered whether the integrated Starlink in Cybercab 1.5 would be accessible to riders or only used for vehicle communication. The reply went out at 20:17 CET on 7 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5245,
+        "reposts": 327,
+        "replies": 294,
+        "quotes": 54,
+        "bookmarks": 100,
+        "impressions": 206184
+      }
+    },
+    {
+      "id": "2130009958918013019",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-07T18:42:02.000Z",
+      "text": "$SPCX will ride higher AI productivity and leasing prices to huge revenue. Maybe $2 to 4 trillion revenue run rate by Q4 2024. \n\n3 GW of blackwell end of 2026. 15-20GW of  Rubin data centers in 2027.\n\n$70-90 per GW for blackwell\n$200-400 per GW for rubin https://t.co/c1RX5xdCO4",
+      "url": "https://x.com/nextbigfuture/status/2130009958918013019",
+      "summary": "Brian Wang wrote that $SPCX will ride higher AI productivity and leasing prices to huge revenue, suggesting a $2–4 trillion revenue run rate (he later corrected the date to Q4 2027), with 3 GW of Blackwell compute at the end of 2026 and 15–20 GW of Rubin data centers in 2027, citing $70–90 per GW for Blackwell and $200–400 per GW for Rubin. The post went out at 19:42 CET on 7 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 165,
+        "reposts": 15,
+        "replies": 21,
+        "quotes": 0,
+        "bookmarks": 16,
+        "impressions": 9306
+      }
+    },
+    {
+      "id": "2129992939996840188",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-07T17:34:24.000Z",
+      "text": "$SPCX addresses the concerns of counties and cities to get approvals for data centers https://t.co/Z4M2RE2Gfr",
+      "url": "https://x.com/nextbigfuture/status/2129992939996840188",
+      "summary": "Brian Wang wrote that $SPCX addresses the concerns of counties and cities to get approvals for data centers, quoting a long post on how Starbase, a legally incorporated Texas city, annexed SpaceX’s 444-acre data-center site after Cameron County rejected a tax break, and on SpaceX’s offers of zero industrial water use and lower local electric bills for its Cochise County, Arizona campus. The post went out at 18:34 CET on 7 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 61,
+        "reposts": 6,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 3932
+      }
+    },
+    {
+      "id": "2129990275615576481",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T17:23:49.000Z",
+      "text": "Deployment of OneWeb satellites complete https://t.co/zRfJFprayV",
+      "url": "https://x.com/SpaceX/status/2129990275615576481",
+      "summary": "SpaceX confirmed that deployment of the OneWeb satellites was complete on the OneWeb Launch 21 mission. The post went out at 18:23 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4350,
+        "reposts": 381,
+        "replies": 158,
+        "quotes": 42,
+        "bookmarks": 120,
+        "impressions": 1003411
+      }
+    },
+    {
+      "id": "2129984226762056089",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T16:59:47.000Z",
+      "text": "9th flight of this rocket https://t.co/Ocivbprhf2",
+      "url": "https://x.com/elonmusk/status/2129984226762056089",
+      "summary": "Elon Musk wrote “9th flight of this rocket,” quoting SpaceX’s post that Falcon 9’s first stage had landed on Landing Zone 4 after the OneWeb Launch 21 mission. The post went out at 17:59 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 19517,
+        "reposts": 1727,
+        "replies": 985,
+        "quotes": 100,
+        "bookmarks": 312,
+        "impressions": 1461314
+      }
+    },
+    {
+      "id": "2129984145547768246",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-07T16:59:28.000Z",
+      "text": "RT @SpaceX: Falcon 9’s first stage has landed on Landing Zone 4 https://t.co/73kaRgpTyC",
+      "url": "https://x.com/elonmusk/status/2129984145547768246",
+      "summary": "Elon Musk reposted SpaceX’s post that Falcon 9’s first stage had landed on Landing Zone 4 after the OneWeb Launch 21 mission. The repost went out at 17:59 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 737,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 521773
+      }
+    },
+    {
+      "id": "2129981923045101953",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-07T16:50:38.000Z",
+      "text": "Deployment of OneWeb satellites has begun https://t.co/k6mXWZgqXY",
+      "url": "https://x.com/SpaceX/status/2129981923045101953",
+      "summary": "SpaceX said deployment of the OneWeb satellites had begun on the OneWeb Launch 21 mission. The post went out at 17:50 CET on 7 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5116,
+        "reposts": 485,
+        "replies": 129,
+        "quotes": 53,
+        "bookmarks": 187,
+        "impressions": 893420
+      }
+    },
     {
       "id": "2129969075548016825",
       "username": "SpaceX",

@@ -1,6 +1,32 @@
 {
-  "updated": "2026-12-07T08:11:11+01:00",
+  "updated": "2026-12-08T08:04:21+01:00",
   "items": [
+    {
+      "id": "pr-starship-to-florida",
+      "type": "press",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T21:27:25Z",
+      "timeSource": "Official SpaceX X post linking the 7 December Updates item (spacex.com/updates#starship-to-florida)",
+      "title": "Starship operations come to Florida",
+      "summary": "SpaceX’s 7 December 2026 Updates post says the Super Heavy booster for the first Starship launch from Florida is preparing to leave the Port of Brownsville, Texas, for NASA’s Kennedy Space Center on the new “You’ll Thank Me Later” roll-on/roll-off transport ship, a trip expected to take less than a week. The booster travels without its 33 Raptor 3 engines and will go through pad 39A tests before engine installation and a static fire, while the Starship upper stage finishes preflight testing at Starbase in January before being shipped to Florida to load the Starlink V3 satellites planned for the first Florida Starship launch.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#starship-to-florida",
+      "topics": [
+        "Starship"
+      ]
+    },
+    {
+      "id": "pr-discontinues-tesla-combination",
+      "type": "press",
+      "date": "2026-12-07",
+      "datetime": "2026-12-07T14:15:00Z",
+      "timeSource": "Official SpaceX IR press release RSS pubDate (07 Dec 2026 09:15 ET)",
+      "title": "SpaceX Discontinues Evaluation of Potential Tesla Combination",
+      "summary": "In a 7 December 2026 investor update, SpaceX says a special committee of its board of directors had been evaluating a potential combination between SpaceX and Tesla, but that following discussions the parties were unable to reach agreement on price and other terms. It says the special committee has therefore discontinued its evaluation and the board has dissolved the committee, and that SpaceX will continue to focus on executing its stand-alone strategy and mission.",
+      "source": "SpaceX IR",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Discontinues-Evaluation-of-Potential-Tesla-Combination-2026-kr83nkXnmc/default.aspx",
+      "topics": []
+    },
     {
       "id": "pr-oneweblaunch21",
       "type": "press",
