@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T07:04:21Z",
+  "updated": "2026-12-08T16:09:15Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,32 @@
     }
   },
   "items": [
+    {
+      "id": "media-cathie-wood-ark-buys-spcx-2026-12-08",
+      "type": "media",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T15:07:01Z",
+      "title": "Cathie Wood Just Bought $8 Million of SpaceX - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPcGNOM241c19pR0VTektxYzhGYkI2MU1lRzNnWEtZdzdzdHBHMVA0Y0hSb1o2WG1FX09YdTEtWGVuSTVMTjBSNjZIeEhzM05YNDRVc1ZJX2lHTXVMTDFZVE5OTXBBM2ZIYWNtQWp2MU92QWVZcnRmUXNMZHhxYjIzZ2YxNGx4aWxXNHZwRDh3OTQ1Yll5?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "A TIKR article by Aditya Raghunath, carried on Yahoo Finance, says Cathie Wood’s ARK Invest bought 61,024 SpaceX (SPCX) shares on Monday, 7 December 2026, worth about $7.8 million at that day’s $128.20 close, all for the ARK Innovation ETF (ARKK). It notes ARK’s 30 September 13F showed 6.75 million SpaceX shares worth $1.02 billion, its second-largest holding, and that analysts’ average price target is $255.19, with the cost of SpaceX’s data centers named as the main risk."
+    },
+    {
+      "id": "media-space-force-sda5-93m-2026-12-08",
+      "type": "media",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T10:22:00Z",
+      "title": "SpaceX Wins $93M Space Force Task Order to Launch Rocket Lab Satellites - GovCon Wire",
+      "source": "GovCon Wire",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOVh2QXNUenVpanNyaTdrTjdIODd1YThLQ2MtRGtrUHItS01OSTJILVB4elNhbFE4REVpendrdGEtUzJuZVp3RFBjOFY3dlRHTTRXa2lsVDJNNVF6QWE5THFSY1JuYnk3RFN4Q0I3VHptM1RhbkR6bVBKVGZ3VTZUU2puWE9NRnBTNnc?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "GovCon Wire reports that the U.S. Space Force awarded SpaceX a $93 million NSSL Phase 3 Lane 1 task order, the SDA-5 mission, to launch multiple Rocket Lab-built Tranche 2 Transport Layer data-relay satellites on a Falcon 9 from Cape Canaveral in the first quarter of fiscal 2028. Space Systems Command issued the award on 30 November and announced it on Monday, 7 December 2026."
+    },
     {
       "id": "media-nyt-spacexsi-copyright-2026-12-08",
       "type": "media",
