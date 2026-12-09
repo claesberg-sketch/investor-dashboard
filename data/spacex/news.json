@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T16:09:15Z",
+  "updated": "2026-12-09T07:04:41Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,88 @@
     }
   },
   "items": [
+    {
+      "id": "media-financefeeds-first-unlocked-day-2026-12-09",
+      "type": "media",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T06:48:31Z",
+      "title": "SPCX Stock $135: SpaceX Trades Its First Unlocked Day - FinanceFeeds",
+      "source": "FinanceFeeds",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOUXF2QXJvVnhHTWRRZ3VZVW5rWmUtMVlPakNMcXpRaV9Pb0RqMFdad3V3S3Z1TXF2YTJfWDNvcGxSQzk1aFhNQXVwRFh2RnhsQ3NtOS1UWXpvS1c0X3UzOHZITThZMlpwSU1lUDctNTQ3N0czX3E3ZnhqbmFaUXd3SGt0UXNJcDJZcHItNFNCRWIzcENUZklHYTlrZDh1V0FJWDNnMWkxR2l3Sll3UFFlLXpqNHdwT2EwVnZ5VQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Lock-up"
+      ],
+      "summary": "FinanceFeeds reports that SpaceX (SPCX) closed at $135.13 on Tuesday, 8 December 2026, up 5.40% and just above its $135 IPO price, and that the standard 180-day lock-up ended after that close, making Wednesday the first session in which up to about 797.6 million more shares, roughly 6% of shares outstanding, can be sold. It says the stock rallied into the unlock rather than falling into it, notes that more than 80% of the standard lock-up pool had already been freed on earlier dates, and says Elon Musk’s roughly 6.4 billion shares remain under a separate lock-up until about June 2027."
+    },
+    {
+      "id": "media-pecan-island-hunters-bridge-2026-12-09",
+      "type": "media",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T06:41:00Z",
+      "title": "Judge sides with hunters in lawsuit against SpaceX and Louisiana - NewsChannel 10",
+      "source": "NewsChannel 10",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQZ2ZnOWZQdmpIRjZoQ0Z1cmVoazJCaXlsaUcxVTZDMkQwUlZXY1BlQXhMSHRjclpfczdYUWNnWDIxSDlybVNxX3pPSUhTWWo0RVpJbXRTYmU4cjNBY3o2ZlowcUs5OHhxSEZTa1JGUkxrTDI2Z2xOWkxhQkdVbWtYMzZrVW93aWdxbFZ2VmZqUzNXaTB1RXJ0X0JlbUtNclo1Mng5cllhS1o?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "WBRZ reports that Judge Thomas R. Duplantier of Louisiana’s 15th Judicial District Court issued a preliminary injunction blocking the state transportation department from closing the La. 3147 pontoon bridge over Humble Canal until 18 January 2027, preserving duck hunters’ only road access to Pecan Island. The lawsuit also names SpaceX and the Vermilion Parish Industrial Development Board; the court found the closure had been timed for SpaceX construction traffic and amounted to a taking prohibited by the Louisiana Constitution, and set the hunters’ bond at $1,000 instead of the $1.5 million the state requested."
+    },
+    {
+      "id": "media-basenor-cfo-orbital-compute-2026-12-09",
+      "type": "media",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T01:04:00Z",
+      "title": "SpaceX CFO Lays Out the Case for Orbital Compute at Wells Fargo Summit - BASENOR",
+      "source": "BASENOR",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOTGZlc3dEZHpTN1FKVnhlc3UybmRLd184V2ZUbUticVVtN1ZMUmZrTkRFamxwcHllWlBWeTFMbUVDbEFmVVdwQUMybXJKcXdBTlBQb21UOFM4NXJCOVBfajJZTllxRVlLYnMzOV9HdFZGYUJmU3pvOUlqclkzYmx0SFUzVlljR254d3I3N3luTGFBMU9ZcS12SXBuWlFMOXF2ME1kWk1nVVg?oc=5",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "BASENOR reports that SpaceX CFO Bret Johnsen used the Wells Fargo TMT Summit to argue that fully reusable rockets will make orbital compute cheaper than terrestrial data centers, because space offers solar power and avoids land, cooling and permitting bottlenecks. In the summit transcript he also said compute pricing has recently been above SpaceX’s previously stated $30–$50 per watt range, that the company is monetizing compute at significantly better than a one-year payback, and that demand shows no sign of slowing."
+    },
+    {
+      "id": "media-broadband-breakfast-bead-coops-2026-12-08",
+      "type": "media",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T23:08:40Z",
+      "title": "Electric Co-ops to Lutnick: Reverse SpaceX BEAD Deal - Broadband Breakfast",
+      "source": "Broadband Breakfast",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPaG9hVjZBWFdIWTRLd0xhOGIweXE2V2JqZ2s2dGROR1FtYWVSdVY1S05XSktZbks3NUxsX3BReFA5NHpma0ZKSEhZb005YU9nc3pWejFVX2tnb2h2bTdHRFFHc3JUUmVRTjFLNjZxMXFQb2R5aHdQUzlfUlRnUmVJOWh2WDgyQmFGck5z?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Broadband Breakfast reports that the National Rural Electric Cooperative Association, in a Monday letter to Commerce Secretary Howard Lutnick, objected to a Commerce Department plan that lets SpaceX take part in the BEAD broadband program without accepting government funding. NRECA CEO Jim Matheson said the plan lets the satellite company limit subsidized rural competitors while avoiding real consequences if it misses service standards, and the co-ops want state broadband offices to be able to rebid SpaceX’s locations."
+    },
+    {
+      "id": "media-reuters-anthropic-index-spacex-volatility-2026-12-08",
+      "type": "media",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T22:40:08Z",
+      "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "IPO"
+      ],
+      "summary": "Reuters reports that financial leaders from Massachusetts, Maryland, New Mexico, Illinois and Washington urged Nasdaq and FTSE Russell to delay adding Anthropic to their indexes this month, citing volatile trading after SpaceX was fast-tracked into indexes following its IPO. The officials wrote that accelerated entry can force index-tracking funds to buy highly volatile, insufficiently seasoned securities; FTSE Russell plans to add Anthropic after the close on 11 December and Nasdaq before the open on 21 December."
+    },
+    {
+      "id": "media-sciam-colossus2-nox-2026-12-08",
+      "type": "media",
+      "date": "2026-12-08",
+      "datetime": "2026-12-08T19:30:00Z",
+      "title": "SpaceX’s Tennessee data center emits far more pollutants than reported, satellite readings show - Scientific American",
+      "source": "Scientific American",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMmpRX2pKcjlnZl9jWjh2OF9VM2NxVjlRa0U2OGV3cVRRcDU4MGxVMlpQXzNubDkzRVltVWU5dF9wN29Sak15VGo0N1lHdFBMR1phV3cwMGROQUhnbmQtdGdMV2hXeTJUY0FOb1hLOXhhM1EwQjRxNTdUMVdHWUx0ZWt2Z3ZxdFdqeHBPRnBFcUI2YW5iS1hodFVCQ01leGthWlFKUm42NzJWRFE2X1cyOVNldWhjV3JOZDk2QjZNN1FkS2xZbThsVHJHS1plLUJKak53?oc=5",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Scientific American reports that MIT and Carbon Mapper researchers, using NASA’s TEMPO satellite, found the Mississippi gas-turbine plant serving SpaceX’s Colossus 2 data center in Memphis emits about 19 times as much nitrogen oxide as its permits would imply. The study, published in the Proceedings of the National Academy of Sciences, notes caveats about satellite resolution and says Colossus 2 connected to Tennessee’s power grid in late November, which spreads emissions and makes them harder to trace from space."
+    },
     {
       "id": "media-cathie-wood-ark-buys-spcx-2026-12-08",
       "type": "media",
