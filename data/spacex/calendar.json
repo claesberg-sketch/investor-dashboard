@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-09",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -27,27 +27,40 @@
    "url": "https://hypeguides.com/guides/spcx-hyperliquid-guide"
   },
   {
-   "id": "nrol132",
+   "id": "chorus",
    "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026 (15:02–18:02 ET window)",
+   "dateLabel": "4 Dec 2026 (launched 07:55 ET)",
+   "type": "launch",
+   "title": "Falcon 9 — MDA CHORUS",
+   "detail": "Cape Canaveral SFS (SLC-40). SpaceX’s MDA CHORUS mission page says Falcon 9 launched at 7:55 a.m. ET on Friday, 4 Dec 2026, with ICEYE-1, ICEYE-2 and Rose also on board; the first stage landed on Landing Zone 40.",
+   "source": "SpaceX MDA CHORUS mission page, checked 9 Dec 2026",
+   "url": "https://www.spacex.com/launches/mdachorus",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
+   "id": "nrol132",
+   "date": "2026-12-05",
+   "dateLabel": "5 Dec 2026 (launched)",
    "type": "launch",
    "title": "Falcon 9 — NROL-132",
-   "detail": "Vandenberg SFB (SLC-4E), droneship landing. Moved from 2 Dec; SpaceX launches page lists 4 Dec 2026, 15:02–18:02 ET. Subject to change.",
-   "source": "SpaceX launches page, checked 2 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E). Slipped from the 4 Dec window; SpaceX’s NROL-132 mission page confirms Falcon 9 launched the mission at 1:00 p.m. PT (16:00 ET) on Saturday, 5 Dec 2026, with the first stage landing on the Of Course I Still Love You droneship.",
+   "source": "SpaceX NROL-132 mission page, checked 9 Dec 2026",
    "url": "https://www.spacex.com/launches/nrol132",
    "topics": [
     "Falcon 9"
    ]
   },
   {
-   "id": "chorus",
-   "date": "2026-12-04",
-   "dateLabel": "4 Dec 2026 (07:55–08:24 ET window)",
+   "id": "oneweb21",
+   "date": "2026-12-07",
+   "dateLabel": "7 Dec 2026 (launched)",
    "type": "launch",
-   "title": "Falcon 9 — MDA CHORUS",
-   "detail": "Cape Canaveral SFS. Scheduled on SpaceX's launches page; subject to change.",
-   "source": "SpaceX launches page, checked 2 Dec 2026",
-   "url": "https://www.spacex.com/launches/mdachorus",
+   "title": "Falcon 9 — OneWeb Launch 21",
+   "detail": "Vandenberg SFB (SLC-4E). SpaceX posted that Falcon 9 launched Eutelsat’s OneWeb Launch 21 mission to orbit on 7 Dec 2026 and that OneWeb satellite deployment was complete; the first stage returned to Landing Zone 4.",
+   "source": "SpaceX on X, 7 Dec 2026",
+   "url": "https://x.com/SpaceX/status/2130062563861991644",
    "topics": [
     "Falcon 9"
    ]
@@ -56,14 +69,39 @@
    "id": "lockup180",
    "date": "2026-12-08",
    "type": "lockup",
-   "title": "Next share unlock: end of the 180-day IPO lock-up",
-   "detail": "Up to 797.6 million remaining shares in the 180-day lock-up group become eligible on 8 Dec 2026 (the 180th day after the 11 Jun 2026 prospectus; a Tuesday session). This is the larger of the two remainder sizes in the 424(b)(4), used because the August $175.50 early-release test was not met (per spacex-stock.com and Tokenomist trackers, checked 2 Dec 2026; no SpaceX 8-K confirms or announces an early release). See the Share unlock schedule for the full calendar, sources, and later 2027 releases.",
+   "title": "End of the 180-day IPO lock-up (after the close)",
+   "detail": "Up to 797.6 million remaining shares in the 180-day lock-up group became eligible after the close on Tuesday 8 Dec 2026 (the 180th day after the 11 Jun 2026 prospectus), so 9 Dec 2026 is the first full session without that restriction. This is the larger of the two remainder sizes in the 424(b)(4), used because the August $175.50 early-release test was not met (per spacex-stock.com and Tokenomist trackers, checked 2 Dec 2026; no SpaceX 8-K confirms or announces an early release, and no lock-up waiver has been reported as of 9 Dec 2026). The next dated unlock is the Mesh Optical Rule 144 date on 6 Jan 2027; the extended-group release of up to 351.9 million comes on the second full trading day after Q4 2026 results (date not set). See the Share unlock schedule.",
    "source": "424(b)(4) lock-up table",
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
    "topics": [
     "Lock-up"
-   ],
-   "highlight": true
+   ]
+  },
+  {
+   "id": "nrol53",
+   "date": "2026-12-10",
+   "dateLabel": "10 Dec 2026 (08:50–10:10 ET window)",
+   "type": "launch",
+   "title": "Falcon 9 — NROL-53",
+   "detail": "Vandenberg SFB (SLC-4E), LZ-4 landing. SpaceX is targeting Thursday, 10 Dec 2026, with an 80-minute window opening at 6:00 a.m. PT (08:50 ET); backup Friday, 11 Dec at the same time. Subject to change.",
+   "source": "SpaceX NROL-53 mission page, checked 9 Dec 2026",
+   "url": "https://www.spacex.com/launches/nrol53",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
+   "id": "ussf321",
+   "date": "2026-12-12",
+   "dateLabel": "12 Dec 2026 (19:20–23:20 ET window)",
+   "type": "launch",
+   "title": "Falcon 9 — USSF-321",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing. SpaceX is targeting Saturday, 12 Dec 2026, with a four-hour window opening at 4:20 p.m. PT (19:20 ET); backup Sunday, 13 Dec at 4:11 p.m. PT. Subject to change.",
+   "source": "SpaceX USSF-321 mission page, checked 9 Dec 2026",
+   "url": "https://www.spacex.com/launches/ussf321",
+   "topics": [
+    "Falcon 9"
+   ]
   },
   {
    "id": "f16",
@@ -71,9 +109,23 @@
    "dateLabel": "NET 16 Dec 2026 (tentative)",
    "type": "launch",
    "title": "Starship Flight 16 — NET 16 Dec (tentative)",
-   "detail": "A regional air-traffic planning slide dated 3 Dec 2026 lists 16 Dec as the earliest (NET) target, replacing the earlier 10 Dec planning figure. SpaceX has announced no date or window; it could slip.",
-   "source": "Tesla North, 3 Dec 2026 (CADENA planning slide); unconfirmed",
+   "detail": "A regional air-traffic planning slide dated 3 Dec 2026 lists 16 Dec as the earliest (NET) target, replacing the earlier 10 Dec planning figure. An FAA NOTAM issued 8 Dec 2026 (Havana FIR A4529/26) sets danger zones for a space launch from Boca Chica daily from 16 to 22 Dec 2026, which supports that target. Reporting now expects Flight 16 from Starbase, Texas, not Florida. SpaceX has announced no date or window; it could slip.",
+   "source": "Tesla North, 3 Dec 2026 (CADENA planning slide); Starship Desk, citing FAA NOTAM A4529/26 of 8 Dec 2026; unconfirmed",
    "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/",
+   "tentative": true,
+   "topics": [
+    "Starship"
+   ]
+  },
+  {
+   "id": "starship-florida",
+   "date": "2027-01-01",
+   "dateLabel": "January 2027 (month only, tentative)",
+   "type": "launch",
+   "title": "First Starship launch from Florida (tentative)",
+   "detail": "On 8 Dec 2026 Elon Musk wrote that Starship launches from Cape Canaveral for the first time “next month”, i.e. January 2027. SpaceX’s 7 Dec 2026 update says the Florida booster is being shipped from Texas to Kennedy Space Center for pad 39A tests, and the upper stage finishes testing at Starbase in January before going to Florida. No day has been announced.",
+   "source": "Elon Musk on X, 8 Dec 2026; SpaceX Updates, 7 Dec 2026",
+   "url": "https://x.com/elonmusk/status/2130100684318290370",
    "tentative": true,
    "topics": [
     "Starship"

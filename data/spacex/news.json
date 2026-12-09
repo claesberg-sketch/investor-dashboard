@@ -245,6 +245,21 @@
       "summary": "A Motley Fool article by Thomas Niel, carried on Yahoo Finance and dated 5 December 2026, says SpaceX’s growth potential in Starlink and Super Intelligence remains large — citing Q3 revenue up 161%, Starlink subscribers rising from 7.2 million to 13.6 million, and Super Intelligence revenue up 830% — but argues that at a $1.9 trillion valuation a $10,000 investment would need a 100-fold gain, implying a $190 trillion market cap, to reach $1 million. He says that is a tough hurdle, and instead sketches a slower path of $10,000 plus $833.33 a month at a 10% annualized return reaching more than $1 million in 25 years."
     },
     {
+      "id": "filing-0001628280-26-077444",
+      "type": "filing",
+      "date": "2026-12-04",
+      "title": "8-K — Item 2.03, definitive Apollo master equipment lease (GPU pods)",
+      "source": "SEC EDGAR",
+      "form": "8-K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026077444/spcx-20261201.htm",
+      "topics": [
+        "Filings"
+      ],
+      "datetime": "2026-12-04T21:13:00Z",
+      "timeSource": "EDGAR filing index: accepted 2026-12-04 16:13:00 ET",
+      "summary": "The 8-K (Item 2.03) reports that on 1 Dec 2026 SpaceX signed the definitive Master Equipment Lease Agreement with an Apollo-managed lessor, following the binding commitment announced on 26 Oct 2026. The lessor will buy GPU pods and related equipment for up to about $51.3 billion, delivered in tranches under roughly five-year schedules; rent is paid quarterly at a weighted-average rate of about 8.28%, the financed-cost portion is expected to total about $43.6 billion, and SpaceX pays 15% of each tranche upfront (about $7.7 billion in total if all the equipment is acquired)."
+    },
+    {
       "id": "media-37",
       "type": "media",
       "date": "2026-12-04",
