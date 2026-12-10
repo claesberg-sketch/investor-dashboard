@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:08:23+01:00",
+  "updated": "2026-12-10T08:04:18+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,216 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2130920123527843900",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T06:58:42.000Z",
+      "text": "If this is for one year of construction committee guy says he would be ok with it but worried about 8 years.\n\nSPACEX - at our current construction rate we could do this in under 12 months but less than 2 years is the commitment.  I think just in case outside forces delay it. https://t.co/GRIBFJmkUw",
+      "url": "https://x.com/nextbigfuture/status/2130920123527843900",
+      "summary": "Brian Wang wrote that a committee member said he would be OK with one year of construction but was worried about eight years, and that SpaceX said at its current construction rate it could build the Arizona campus in under 12 months, while less than two years is the commitment in case outside forces delay it. The post went out at 07:58 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 174
+      }
+    },
+    {
+      "id": "2130918946274787620",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T06:54:02.000Z",
+      "text": "$SPCX could build all four phases in 1-2 years and if things go right all in 1 year for the 6 GW in Arizona https://t.co/GRIBFJmkUw",
+      "url": "https://x.com/nextbigfuture/status/2130918946274787620",
+      "summary": "Brian Wang wrote that $SPCX could build all four phases of the 6 GW Arizona campus in one to two years, and in one year if things go right, quoting Sawyer Merritt’s account of SpaceX’s Riley Trett telling the Cochise County Planning and Zoning Commission that scaling the current infrastructure-deployment rate could build it in under 12 months. The post went out at 07:54 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 295
+      }
+    },
+    {
+      "id": "2130918001205800960",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T06:50:16.000Z",
+      "text": "Arizona has approved the $SPCX Colossus 3 data center with 6 GW and 9 minihard data centers. https://t.co/pcxG6tOfUs",
+      "url": "https://x.com/nextbigfuture/status/2130918001205800960",
+      "summary": "Brian Wang wrote that Arizona has approved the $SPCX Colossus 3 data center with 6 GW and 9 minihard data centers, quoting Sawyer Merritt’s post that the Cochise County Planning and Zoning Commission voted to approve SpaceX’s proposed $50+ billion, 6 GW data center. The post went out at 07:50 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 23,
+        "reposts": 1,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 520
+      }
+    },
+    {
+      "id": "2130916077756457356",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-10T06:42:38.000Z",
+      "text": "We build the world’s largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity.\n\nWe’re committed to delivering long-lasting value for the communities where we build our supercomputer campuses. Today, we're sharing our commitments to every community where we build → https://t.co/Jz4AdI8slp",
+      "url": "https://x.com/SpaceX/status/2130916077756457356",
+      "summary": "SpaceX said it builds the world’s largest supercomputers to better understand the universe, advance scientific discovery, and create a more exciting and abundant future for humanity, and that it is committed to delivering long-lasting value for the communities where it builds those campuses, linking the 10 December Updates post on those commitments. The post went out at 07:42 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 901,
+        "reposts": 138,
+        "replies": 83,
+        "quotes": 13,
+        "bookmarks": 48,
+        "impressions": 72998
+      }
+    },
+    {
+      "id": "2130894202922045811",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T05:15:42.000Z",
+      "text": "Starbase Texas approves $spcx agreement https://t.co/h2sFaadExo",
+      "url": "https://x.com/nextbigfuture/status/2130894202922045811",
+      "summary": "Brian Wang wrote “Starbase Texas approves $spcx agreement,” quoting the City of Starbase post that the Starbase City Commission approved a tax abatement agreement and an economic development agreement with SpaceX for a gas-fired power plant and super-compute facility on land that was previously an unpermitted landfill. The post went out at 06:15 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 66,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 1873
+      }
+    },
+    {
+      "id": "2130848892938031198",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-10T02:15:39.000Z",
+      "text": "In anticipation of Cyclone Kaani, Starlink is providing free service through January 10 to existing Residential customers across the Maldives and coordinating with response agencies supporting relief efforts.",
+      "url": "https://x.com/Starlink/status/2130848892938031198",
+      "summary": "Starlink said that, in anticipation of Cyclone Kaani, it is providing free service through 10 January to existing Residential customers across the Maldives and is coordinating with response agencies supporting relief efforts. The post went out at 03:15 CET on 10 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 821,
+        "reposts": 194,
+        "replies": 63,
+        "quotes": 37,
+        "bookmarks": 30,
+        "impressions": 62451
+      }
+    },
+    {
+      "id": "2130825627448344931",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T00:43:13.000Z",
+      "text": "They have a recess and will continue the meeting. Those for like Wilcox mayor and city councilman and union electricians were pro-jobs, pro-economic development. Wilcox has over 11% unemployment and 15% of the population left because of lack of work. Other counties also support more jobs and a major development. Those who oppose hate Elon, hate SpaceX, hate AI, hate development, hate AI data centers and love Sandhill Cranes. Local news reports that they expect the vote will be approved. $SPCX",
+      "url": "https://x.com/nextbigfuture/status/2130825627448344931",
+      "summary": "Brian Wang said the Cochise County meeting on SpaceX’s Colossus 3 data center had recessed and would continue, describing supporters including the Wilcox mayor, a city councilman and union electricians as pro-jobs, and opponents as hostile to Elon, SpaceX, AI and development, and said local news expected the vote to be approved. The post went out at 01:43 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 136,
+        "reposts": 8,
+        "replies": 12,
+        "quotes": 0,
+        "bookmarks": 5,
+        "impressions": 5639
+      }
+    },
+    {
+      "id": "2130802059855450322",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-09T23:09:34.000Z",
+      "text": "$SPCX Arizona meeting for possible approval of the Colossus 3 data center complex for 9 minihard data centers https://t.co/aomkmFmvIi",
+      "url": "https://x.com/nextbigfuture/status/2130802059855450322",
+      "summary": "Brian Wang posted about the $SPCX Arizona meeting on possible approval of the Colossus 3 data center complex for 9 minihard data centers, quoting a post that hundreds had shown up for the Cochise County meeting over SpaceX’s proposed Colossus 3 campus. The post went out at 00:09 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 158,
+        "reposts": 14,
+        "replies": 3,
+        "quotes": 2,
+        "bookmarks": 6,
+        "impressions": 10503
+      }
+    },
+    {
+      "id": "2130784153197293840",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-09T21:58:24.000Z",
+      "text": "SpaceX Grok 4.8 is releasing to early testers today $SPCX https://t.co/oSGlmmLF58",
+      "url": "https://x.com/nextbigfuture/status/2130784153197293840",
+      "summary": "Brian Wang wrote that SpaceX Grok 4.8 is releasing to early testers today, quoting a post that says Grok 4.8 is rolling out to early testers and that xAI rewrote its reinforcement learning and inference stack in C and C++. The post went out at 22:58 CET on 9 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 256,
+        "reposts": 13,
+        "replies": 5,
+        "quotes": 8,
+        "bookmarks": 8,
+        "impressions": 9345
+      }
+    },
+    {
+      "id": "2130779503739985970",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-09T21:39:56.000Z",
+      "text": "Companies deploying agentic coding approaches across the entire software development lifecycle see the highest gains.\n\nNew Forrester Consulting TEI research commissioned by SpaceXSI shows a 405% ROI over three years, a payback period under 6 months, and a 30% productivity improvement for coding and implementation.\n\nRead the study: https://t.co/MLnTXR37YW",
+      "url": "https://x.com/SpaceXSI/status/2130779503739985970",
+      "summary": "SpaceX Super Intelligence said new Forrester Consulting TEI research it commissioned found that companies deploying agentic coding across the software development lifecycle see the highest gains, with a 405% ROI over three years, a payback period under six months, and a 30% productivity improvement for coding and implementation. The post went out at 22:39 CET on 9 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1096,
+        "reposts": 100,
+        "replies": 67,
+        "quotes": 11,
+        "bookmarks": 165,
+        "impressions": 1320304
+      }
+    },
     {
       "id": "2130589922134544720",
       "username": "elonmusk",

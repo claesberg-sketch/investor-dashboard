@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-08T08:04:21+01:00",
+  "updated": "2026-12-10T08:04:18+01:00",
   "items": [
+    {
+      "id": "pr-supercomputer-principles",
+      "type": "press",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T06:42:38Z",
+      "timeSource": "Official SpaceX X post linking the 10 December Updates item (spacex.com/updates#supercomputer-principles)",
+      "title": "Building the World’s Largest Supercomputer Campuses and Delivering Long-Lasting Value for the Communities Where We Operate",
+      "summary": "SpaceX’s 10 December 2026 Updates post says Cochise County approved the special use authorization for its planned supercomputer campus in Arizona, bringing the company one step closer to breaking ground, and that including Cochise County, its current campuses in Memphis and Southaven, and the proposed Starbase campus, projected community investment reaches $164 billion. It says SpaceX commits, wherever it builds these campuses, to pay for the power it uses without raising residential electric bills, to create jobs and add to local tax bases, to work to protect the local environment, and to communicate its plans publicly.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#supercomputer-principles",
+      "topics": [
+        "AI compute"
+      ]
+    },
     {
       "id": "pr-starship-to-florida",
       "type": "press",
