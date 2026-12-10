@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-10T08:04:18+01:00",
+  "updated": "2026-12-10T17:00:40+01:00",
   "items": [
+    {
+      "id": "pr-ussf321",
+      "type": "press",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T14:03:42Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX USSF-321 mission page",
+      "title": "USSF-321 mission",
+      "summary": "SpaceX’s official USSF-321 mission page says the company is targeting Saturday, 12 December 2026 for a Falcon 9 launch of the USSF-321 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 4:20 p.m. PT and a backup opportunity on Sunday, 13 December at 4:11 p.m. PT. It says this will be the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/ussf321",
+      "topics": [
+        "Launch"
+      ]
+    },
     {
       "id": "pr-supercomputer-principles",
       "type": "press",

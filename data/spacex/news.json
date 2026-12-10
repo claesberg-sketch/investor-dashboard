@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T07:04:18Z",
+  "updated": "2026-12-10T16:00:40Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,34 @@
     }
   },
   "items": [
+    {
+      "id": "pr-ussf321",
+      "type": "press",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T14:03:42Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX USSF-321 mission page",
+      "title": "USSF-321 mission",
+      "summary": "SpaceX’s official USSF-321 mission page says the company is targeting Saturday, 12 December 2026 for a Falcon 9 launch of the USSF-321 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 4:20 p.m. PT and a backup opportunity on Sunday, 13 December at 4:11 p.m. PT. It says this will be the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/ussf321",
+      "topics": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "media-reuters-arizona-county-approves-supercomputer-2026-12-10",
+      "type": "media",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T07:58:57Z",
+      "title": "SpaceX says Arizona county approves supercomputer campus - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxORUtwZ1ZlQTBMNXlmX2Joc2VVX0JWcnhjUkdfNHpzOGllYlMxWlhndHRHLUxCemp1ZldzdmIwanM1U25tc1IzTmdjMm9VaHUzc3RveEpVSU4wZTVhczZtcVdZVzNuX0dibURJbnc5QUR6VHk0emlLekdQVWN0SFRUUllqWGZJbHVUdTZwbEx6cnBLc3JwVlBwU1NuT2JzcXZwRGlqaU5nTmZGNGJ3RnFWRFYwbVZpQQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Reuters reports that SpaceX said on Thursday, 10 December 2026, that Cochise County has approved its planned roughly $50 billion supercomputing campus in Arizona, a campus the company expects to create about 5,500 construction jobs and 1,000 permanent jobs, and notes the approval came despite earlier opposition that included a petition with 2,400 signatures asking officials to deny the permit. It says SpaceX stated the Arizona campus will use dry cooling, with no planned industrial groundwater consumption or new wells, and will include protections for local wildlife and dark skies, and that the facility will train advanced AI systems for medical research, emergency response, manufacturing and national security while supporting space-based computing technologies."
+    },
     {
       "id": "pr-supercomputer-principles",
       "type": "press",

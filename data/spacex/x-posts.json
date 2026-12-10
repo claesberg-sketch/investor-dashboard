@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T08:04:18+01:00",
+  "updated": "2026-12-10T17:00:40+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,216 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2131050536346505375",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-10T15:36:55.000Z",
+      "text": "Our commitments to every community where we build:\n\n1. We pay for the power we use and don’t raise residential electric bills\n\n2. We create jobs, add to the local tax base and invest in the economic development of communities\n\n3. We work to protect the local environment and preserve wildlife\n\n4. We strive to be as transparent as possible and publicly communicate our plans",
+      "url": "https://x.com/SpaceXSI/status/2131050536346505375",
+      "summary": "SpaceX Super Intelligence, in a reply to its own post on community investment, listed its commitments to every community where it builds: paying for the power it uses without raising residential electric bills, creating jobs and adding to the local tax base, working to protect the local environment and preserve wildlife, and striving to be transparent and publicly communicate its plans. The post went out at 16:36 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 171,
+        "reposts": 19,
+        "replies": 3,
+        "quotes": 2,
+        "bookmarks": 8,
+        "impressions": 7195
+      }
+    },
+    {
+      "id": "2131050534261887128",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-10T15:36:55.000Z",
+      "text": "We’re building superintelligence to create a more exciting and abundant future for humanity. It starts with the communities where we build.\n\nAcross our campuses, our projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion. https://t.co/kLhWM6yvsX",
+      "url": "https://x.com/SpaceXSI/status/2131050534261887128",
+      "summary": "SpaceX Super Intelligence said it is building superintelligence to create a more exciting and abundant future for humanity, starting with the communities where it builds, and that across its campuses its projected community investment is $164 billion, with estimated tax contributions totaling $1.6 billion. The post quoted SpaceX’s 10 December post sharing its commitments to every community where it builds supercomputer campuses, and went out at 16:36 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 740,
+        "reposts": 98,
+        "replies": 40,
+        "quotes": 9,
+        "bookmarks": 42,
+        "impressions": 35194
+      }
+    },
+    {
+      "id": "2131031101661683831",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-10T14:19:41.000Z",
+      "text": "@NRO_gov Standing down from today's launch due to a vessel in the keep out zone. Now targeting tomorrow, Friday December 11 for Falcon 9 to launch NROL-53 to orbit",
+      "url": "https://x.com/SpaceX/status/2131031101661683831",
+      "summary": "SpaceX, replying to its own NROL-53 launch post, said it was standing down from today’s launch because of a vessel in the keep-out zone and is now targeting tomorrow, Friday, 11 December, for Falcon 9 to launch the National Reconnaissance Office’s NROL-53 mission to orbit. The post went out at 15:19 CET on 10 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 877,
+        "reposts": 91,
+        "replies": 48,
+        "quotes": 28,
+        "bookmarks": 16,
+        "impressions": 81006
+      }
+    },
+    {
+      "id": "2131022853718024298",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-10T13:46:55.000Z",
+      "text": "Watch Falcon 9 launch the @NRO_gov’s NROL-53 mission from pad 4E in California https://t.co/A5mxTD2IqZ",
+      "url": "https://x.com/SpaceX/status/2131022853718024298",
+      "summary": "SpaceX posted a link to watch Falcon 9 launch the National Reconnaissance Office’s NROL-53 mission from pad 4E in California. The post went out at 14:46 CET on 10 December 2026, before the company later said it was standing down from the day’s attempt and retargeting Friday, 11 December.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5335,
+        "reposts": 691,
+        "replies": 315,
+        "quotes": 94,
+        "bookmarks": 346,
+        "impressions": 261427
+      }
+    },
+    {
+      "id": "2131019534345937254",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-10T13:33:44.000Z",
+      "text": "@NRO_gov About eight minutes after liftoff, Falcon 9’s first stage will return to Landing Zone 4 at Vandenberg Space Force Base, announcing its arrival with a sonic boom",
+      "url": "https://x.com/SpaceX/status/2131019534345937254",
+      "summary": "SpaceX, in a follow-up to its NROL-53 propellant-load update, said that about eight minutes after liftoff Falcon 9’s first stage will return to Landing Zone 4 at Vandenberg Space Force Base, announcing its arrival with a sonic boom. The post went out at 14:33 CET on 10 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 616,
+        "reposts": 44,
+        "replies": 11,
+        "quotes": 0,
+        "bookmarks": 6,
+        "impressions": 78726
+      }
+    },
+    {
+      "id": "2131017437088977223",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-10T13:25:24.000Z",
+      "text": "All systems are looking good, and weather is favorable for liftoff. Propellant load is about to begin for Falcon 9’s launch of the @NRO_gov's NROL-53 mission from California → https://t.co/iNVAS1MhHM https://t.co/byZN6Yf7Yj",
+      "url": "https://x.com/SpaceX/status/2131017437088977223",
+      "summary": "SpaceX said all systems were looking good and weather was favorable for liftoff, and that propellant load was about to begin for Falcon 9’s launch of the National Reconnaissance Office’s NROL-53 mission from California. The post went out at 14:25 CET on 10 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2711,
+        "reposts": 295,
+        "replies": 130,
+        "quotes": 27,
+        "bookmarks": 60,
+        "impressions": 248153
+      }
+    },
+    {
+      "id": "2130934873502425586",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-10T07:57:19.000Z",
+      "text": "RT @SpaceXMidSouth: A recent study cited by The New York Times was co-authored by a researcher in Massachusetts who is retained by trial la…",
+      "url": "https://x.com/elonmusk/status/2130934873502425586",
+      "summary": "Elon Musk reposted @SpaceXMidSouth, which said a recent study cited by The New York Times was co-authored by a Massachusetts researcher retained by trial lawyers suing SpaceXSI and that its conclusions rest on estimation techniques using NASA’s TEMPO satellite data, not direct measurements. The reposted post added that current monitoring shows local air quality continues to meet or exceed EPA standards, and the repost went out at 08:57 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 304,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 519323
+      }
+    },
+    {
+      "id": "2130932695723311325",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-10T07:48:40.000Z",
+      "text": "RT @SawyerMerritt: BREAKING: The Cochise County Planning and Zoning Commission has just voted and approved @SpaceX’s proposed $50+ billion,…",
+      "url": "https://x.com/elonmusk/status/2130932695723311325",
+      "summary": "Elon Musk reposted @SawyerMerritt, who wrote that the Cochise County Planning and Zoning Commission had voted to approve SpaceX’s proposed $50+ billion, 6 GW data center in Arizona, listing 9 supercomputing buildings, $3.6 billion in SpaceX-funded grid upgrades, up to 5,500 construction workers and 1,000 permanent jobs. The reposted post said SpaceX still needs additional permits and regulatory approvals but is targeting 2027 to begin Phase 1 construction, and the repost went out at 08:48 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 852,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 533106
+      }
+    },
+    {
+      "id": "2130923569702216092",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T07:12:24.000Z",
+      "text": "6 GW of Rubin mini hard. 9 data centers is about 2 million GPUs. This could be leased for about $1.2 trillion per year. This could be 10 to 12 times the inference of the current 3 GW $SPCX will have at the end of 2026.",
+      "url": "https://x.com/nextbigfuture/status/2130923569702216092",
+      "summary": "Brian Wang wrote that 6 GW of Rubin “mini hard” across 9 data centers is about 2 million GPUs, which could be leased for about $1.2 trillion per year and could deliver 10 to 12 times the inference of the 3 GW $SPCX will have at the end of 2026. The post replied to his own post saying $SPCX’s 6 GW of Colossus 3 would come from spring 2027 to spring 2028 or the end of 2028, and went out at 08:12 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 23,
+        "reposts": 1,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 1094
+      }
+    },
+    {
+      "id": "2130922794108231800",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-10T07:09:19.000Z",
+      "text": "$SPCX 6 GW of Colossus 3 from Spring 2027 to spring 2028 or end of 2028. https://t.co/clw7Wk2YV8",
+      "url": "https://x.com/nextbigfuture/status/2130922794108231800",
+      "summary": "Brian Wang wrote that $SPCX’s 6 GW of Colossus 3 would come from spring 2027 to spring 2028 or the end of 2028. The post went out at 08:09 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 86,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 7,
+        "impressions": 3217
+      }
+    },
     {
       "id": "2130920123527843900",
       "username": "nextbigfuture",
