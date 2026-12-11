@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T08:02:27+01:00",
+  "updated": "2026-12-11T17:06:55+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,256 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2131416110457389448",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T15:49:35.000Z",
+      "text": "Grok Build https://t.co/NG7htmsuIY",
+      "url": "https://x.com/elonmusk/status/2131416110457389448",
+      "summary": "Elon Musk wrote “Grok Build” while quoting a post saying AMD cut GPU diagnostic tool development from a month to about a week with Grok Build, with agents writing most of the code in 2–3 days and reading logs and building dashboards to monitor GPU performance. The post went out at 16:49 CET on 11 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1218,
+        "reposts": 159,
+        "replies": 348,
+        "quotes": 17,
+        "bookmarks": 44,
+        "impressions": 453033
+      }
+    },
+    {
+      "id": "2131392515043459334",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T14:15:49.000Z",
+      "text": "RT @Gwynne_Shotwell: Robert’s and my SpaceX shares are finally flowing !    Yay!  If you haven’t already — please sign your children up for…",
+      "url": "https://x.com/elonmusk/status/2131392515043459334",
+      "summary": "Elon Musk reposted Gwynne Shotwell’s post saying Robert’s and her SpaceX shares are finally flowing and urging parents to sign their children up for their Accounts, because she wants every share in a child’s control rather than sitting in a black hole. The repost went out at 15:15 CET on 11 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 858,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 398667
+      }
+    },
+    {
+      "id": "2131392391772778851",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T14:15:20.000Z",
+      "text": "RT @SpaceX: Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ",
+      "url": "https://x.com/elonmusk/status/2131392391772778851",
+      "summary": "Elon Musk reposted SpaceX’s post that Falcon 9’s first stage had landed on LZ-4 after the NROL-53 launch from California. The repost went out at 15:15 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 323,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 381935
+      }
+    },
+    {
+      "id": "2131390713023897991",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-11T14:08:39.000Z",
+      "text": "Falcon 9’s first stage lands on LZ-4 https://t.co/G1mFEr60UQ",
+      "url": "https://x.com/SpaceX/status/2131390713023897991",
+      "summary": "SpaceX posted that Falcon 9’s first stage had landed on Landing Zone 4 (LZ-4), with video of the touchdown after the NROL-53 launch from Vandenberg. The post went out at 15:08 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2574,
+        "reposts": 323,
+        "replies": 168,
+        "quotes": 44,
+        "bookmarks": 43,
+        "impressions": 292549
+      }
+    },
+    {
+      "id": "2131388801524371564",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-11T14:01:04.000Z",
+      "text": "Liftoff! https://t.co/oE1gh20ysX",
+      "url": "https://x.com/SpaceX/status/2131388801524371564",
+      "summary": "SpaceX posted “Liftoff!” with video as Falcon 9 launched the National Reconnaissance Office’s NROL-53 mission from California at about 6:00 a.m. PT. The post went out at 15:01 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4759,
+        "reposts": 511,
+        "replies": 201,
+        "quotes": 63,
+        "bookmarks": 95,
+        "impressions": 231064
+      }
+    },
+    {
+      "id": "2131385246289731992",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-11T13:46:56.000Z",
+      "text": "Watch Falcon 9 launch the @NRO_gov’s NROL-53 mission from pad 4E in California https://t.co/UpiLF2pnkM",
+      "url": "https://x.com/SpaceX/status/2131385246289731992",
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch the National Reconnaissance Office’s (@NRO_gov) NROL-53 mission from pad 4E in California, linking the live webcast. The post went out at 14:46 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6088,
+        "reposts": 863,
+        "replies": 346,
+        "quotes": 88,
+        "bookmarks": 375,
+        "impressions": 225636
+      }
+    },
+    {
+      "id": "2131376364137636235",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T13:11:38.000Z",
+      "text": "RT @niccruzpatane: Absolutely unreal United Airlines @Starlink ad at Chicago Airport. \n\n“Flights with Starlink this way” 🔥🔥 https://t.co/ST…",
+      "url": "https://x.com/elonmusk/status/2131376364137636235",
+      "summary": "Elon Musk reposted @niccruzpatane, who called a United Airlines Starlink ad at Chicago’s airport “absolutely unreal” and quoted its sign, “Flights with Starlink this way.” The repost went out at 14:11 CET on 11 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 441,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 410061
+      }
+    },
+    {
+      "id": "2131375976403685536",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T13:10:06.000Z",
+      "text": "RT @cb_doge: People of Arizona, THANK YOU for supporting SpaceX. 🚀♥️\n\nHere's the compilation of locals from Arizona taking a stand for Spac…",
+      "url": "https://x.com/elonmusk/status/2131375976403685536",
+      "summary": "Elon Musk reposted @cb_doge, which thanked the people of Arizona for supporting SpaceX and shared a compilation of Arizona locals backing SpaceX and Elon Musk, including one calling SpaceX a major global economic driver and a responsible environmental steward. The repost went out at 14:10 CET on 11 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 466,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 426217
+      }
+    },
+    {
+      "id": "2131375921688891418",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T13:09:53.000Z",
+      "text": "RT @SpaceX: Less than one hour until Falcon 9’s launch of the @NRO_gov’s NROL-53 mission from California. All systems are looking good, wea…",
+      "url": "https://x.com/elonmusk/status/2131375921688891418",
+      "summary": "Elon Musk reposted SpaceX’s post saying there was less than one hour until Falcon 9’s launch of the NROL-53 mission for the National Reconnaissance Office from California, with all systems looking good and weather favorable. The repost went out at 14:09 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 287,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 392734
+      }
+    },
+    {
+      "id": "2131375043464794133",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-11T13:06:24.000Z",
+      "text": "Less than one hour until Falcon 9’s launch of the @NRO_gov’s NROL-53 mission from California. All systems are looking good, weather is favorable, and propellant load will begin shortly → https://t.co/iNVAS1MhHM https://t.co/EsHgyz2U7x",
+      "url": "https://x.com/SpaceX/status/2131375043464794133",
+      "summary": "SpaceX said there was less than one hour until Falcon 9’s launch of the National Reconnaissance Office’s (@NRO_gov) NROL-53 mission from California, adding that all systems were looking good, weather was favorable and propellant load would begin shortly. The post went out at 14:06 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2348,
+        "reposts": 287,
+        "replies": 138,
+        "quotes": 24,
+        "bookmarks": 64,
+        "impressions": 303390
+      }
+    },
+    {
+      "id": "2131375015480438973",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T13:06:17.000Z",
+      "text": "RT @ShanaDiez: I spent some time at the Cape this week and I have to admit it feels a bit like coming home. The first time I visited launch…",
+      "url": "https://x.com/elonmusk/status/2131375015480438973",
+      "summary": "Elon Musk reposted Shana Diez, who wrote that visiting the Cape felt like coming home, recalling working shuttle for NASA at launch complex 39, later seeing SpaceX rebuild 39A for Falcon, and now seeing it ready to accept the first Starship booster for Florida. She said to get ready because Starship is coming to bring humanity on its next adventures to the Moon and Mars, and the repost went out at 14:06 CET on 11 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 120,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 430134
+      }
+    },
+    {
+      "id": "2131303272505872854",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T08:21:12.000Z",
+      "text": "RT @cb_doge: BREAKING: United’s Starlink rollout just reached 766 aircraft.\n\n• 353 regional jets\n• 401 narrowbody aircraft\n• 12 widebody ai…",
+      "url": "https://x.com/elonmusk/status/2131303272505872854",
+      "summary": "Elon Musk reposted @cb_doge, which said United’s Starlink rollout had reached 766 aircraft — 353 regional jets, 401 narrowbody aircraft and 12 widebody aircraft — covering 50% of its fleet and 55% of daily flights, with full installation targeted by the end of 2027. The repost went out at 09:21 CET on 11 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 232,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 552046
+      }
+    },
     {
       "id": "2131276282193489977",
       "username": "elonmusk",

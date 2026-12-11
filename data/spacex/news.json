@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T07:02:27Z",
+  "updated": "2026-12-11T16:06:55Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,98 @@
     }
   },
   "items": [
+    {
+      "id": "media-mlq-nrol53-retrograde-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T16:02:31Z",
+      "title": "SpaceX launches NROL-53 spy satellite into a rare retrograde orbit - MLQ.ai",
+      "source": "MLQ.ai",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPcll4b1lYY0tTZmNmTlVSZm9JaUt2SlUxMnQxWFlabnlxTlVTVTZyY1R1Z2pSVUl6emxpcDdZQ0c2VV9ZZFE1MFpRLURmN1Rrd2VsbFFVYUMtLUtZYldxc2lWUWYxMmFMM0ZFOTNlSE5hNmsySkp5UHB5cE1CcUdnZGFSbDNqckh4Qm0zYndBWHI?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "MLQ.ai, citing Spaceflight Now, reports that SpaceX launched a classified National Reconnaissance Office satellite on the NROL-53 mission from Space Launch Complex 4E at Vandenberg on Friday, 11 December 2026 at 6:00 a.m. PST (14:00 UTC), a day after the first attempt was called off in the final minute when a vessel entered the keep-out zone. It says the payload was headed to a rarely used retrograde orbit, flying against Earth’s rotation, and that booster B1097 landed at Landing Zone 4 on its 15th flight, the 40th landing at that site."
+    },
+    {
+      "id": "media-nro-nrol53-success-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T15:32:38Z",
+      "title": "NRO successfully launched NROL-53 December 11 > NRO > Press Release Article - NRO.gov",
+      "source": "NRO.gov",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPSmdNSnhMVFNndUxSRDdnSkdmNFdQem9jWVZtTklSTE5OLVBSZVFpMkctcE5wd3A5ZEpSYzdEMnhzRUJ3QTUyNzFLUndzMDdLZUx6aW9QNmZTZV9HLUVJSVIzb3lrYkJfZWNLaVVLNVA0U0dlM2lTUTlGTnEtdW04d0YzWmVyWmlHU2xUUGtkOHQxZlBOTUpISUJtbHNyY3gtZlB0Y3JxRURkUndzbk1CbUQ5UHZsWUU3V3RxOHdiVEZiY3VMZXNhY3FNV0tIN1MxTnIxUlRuQVNmbVh2Qzh3eHRzZGY4bWpjcGJKRHI5YTlvLVBsY0VhcG8ydElzQUY1VjRZN3RTWFFoR2w5djJB?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "The National Reconnaissance Office said that, in partnership with Space Launch Delta 30 and SpaceX, it successfully launched the NROL-53 mission on a Falcon 9 from Vandenberg Space Force Base on 11 December 2026 at 9:00 a.m. ET, and that the first-stage booster safely returned to Landing Zone 4 after delivering the national security payload to orbit. The NRO said NROL-53 was its third successful launch in three weeks, following NROL-136 on 22 November and NROL-132 on 5 December, and its eighth and final launch of 2026."
+    },
+    {
+      "id": "media-barrons-spacex-haven-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T15:05:00Z",
+      "title": "Why SpaceX Stock Is Behaving Like a Haven - Barron's",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE4zSXNlWG1xR0FTc0NkWDFFRDA4eVh3Tmo3ZzFQWEEtaGVfYTZ6NWc5YndPRUFSRGVtZ1hOVlg5cDloRjVQVVFpOFlXZktzOElSUUhXWm1oRWRKVnRfS2l4Z3lJcmhIVDgxVzlCS3BmSWlTVzVlcDJuRDl6UQ?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Barron’s says SpaceX stock has been playing the role of a haven this week, climbing 5.5% heading into Friday while the Nasdaq Composite fell 3.5% and the S&P 500 fell 3.4% as investors grappled with higher interest rates and fears about AI data-center spending. It says SpaceX was boosted by something it didn’t do, the called-off merger talks with Tesla, because a deal would likely have meant ceding about half of the combined company to Tesla, which was only expected to produce about 10% of combined profits."
+    },
+    {
+      "id": "media-usatoday-starship-booster-florida-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T14:53:00Z",
+      "title": "SpaceX Starship booster heads to Florida ahead of 2027 debut - USA Today",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSzVXTnBtck1QTXN4LWFHR1lZZTlkMDBtNGpPWm5JLTBBRnpSd3RpaURjSENkVTU0VWRQRDhqUjNETXVUYkZGb1Z5NUxWekJocmNGMmJQa2xzSGZ6QmVLaDFrdnlWQmFoVGFFSnJsNTZUd3JxM2haeFVaU0l6WXlJVTRxd3dQbl9hbXMzcmYybXMtbGl4UEJySlMzZHB2S1gwamtLODhCR3NjRUZRc1RFcTJ3?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "USA Today reports that a Super Heavy booster has begun its journey from Texas to NASA’s Kennedy Space Center, setting the stage for Starship’s first launch from Florida, which Elon Musk has indicated is targeted for January 2027. It says SpaceX is widely expected to attempt one more Starship test flight, Flight 16, from Texas before the Florida debut, and that SpaceX said the booster, carried on the drone barge “You’ll Thank Me Later,” is expected to reach the Space Coast by Sunday, 13 December."
+    },
+    {
+      "id": "media-spacecom-nrol53-launch-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T14:21:20Z",
+      "title": "SpaceX launches mysterious US spy satellite to orbit from California - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOQ3paeEIzeFdPRFc0Q3F4Zm9kbE1pVWlhVzRsODlIaVNrYVVQa3U1WU5tS2xfMW9WWHB4TU9BMDNrSENQOThwMEg1cm1GU0JQRllvWVpWZWprUmVZUE9NY000Umh3b29JU01Ndzc3aktMMzZZTkk2SEJoYnYwM2xCbk40M1VHVXU3OXNuLVRJeS1EcXBJSlZVWUdjekF1bXJ5Q1dPdGVheGJ6b0pOSl8tcjl2MHp4Zw?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Space.com reports that a SpaceX Falcon 9 lifted off from Vandenberg Space Force Base at 9 a.m. EST (14:00 GMT) on 11 December 2026 carrying a classified payload for the National Reconnaissance Office on the NROL-53 mission. It says the flight was SpaceX’s seventh national security mission in five weeks and its 129th Falcon 9 launch of 2026 so far, and that the first stage, B1097, made a vertical landing at Vandenberg about eight minutes after liftoff on its 15th mission."
+    },
+    {
+      "id": "media-bi-trump-account-spacex-share-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T11:12:00Z",
+      "title": "Check your kid's Trump Account — they might have their SpaceX share - Business Insider",
+      "source": "Business Insider",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVVdLLUQ0MDB2aDVjSVcxNWJmdTBpeHlOUHdGZDVNVGg2T0dxQUJuTm80M3Zxd1VId3MyQWoza3ZNQlEtdi1HNlQ3SHhlcElHbU43Z1BRX0lOS0NHbnI2VGpvbXhWUnlTUWZDMTBZS1FmeFNIMkJnR1Y5eUp3RmlPeG11a0pjLTFrWFdsUmVWMXItVGRtVHhRSTBn?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Business Insider reports that Gwynne Shotwell says the SpaceX shares donated by her and her husband have begun arriving in children’s Trump Accounts, after the couple pledged more than 2 million shares and urged parents to claim their children’s accounts. It says Altimeter Capital founder Brad Gerstner shared a screenshot of a SpaceX share valued at $137.98 in a child’s account, and that the Shotwells’ initial gift targets children born from 2009 through 2015 in ZIP codes with median family incomes of $57,000 or less."
+    },
+    {
+      "id": "media-npr-texas-boca-chica-land-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T09:40:05Z",
+      "title": "Texas to decide on SpaceX land purchase request - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGg5Sm84R2l5N0ptcVZCaGxpT2ZBeXRLT3lxTmhKMndaRWsxZEZUWkZzSFpVMmg3TVJpQ1p2QXplUzVKYi03Mi0yYUE0Mk96QXo5MFhqMkZETnYyOElRd0NFQng4VU43Qjh0a3Z6MHFSd2l3SmZFbmktY0VNNHVWa2lpTXlRdGpINW5fV0VaUU1jMGNRdjk4?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "NPR reports, in a short Morning Edition item by Kory Cook, that the Texas Parks and Wildlife Commission will meet on Friday, 11 December 2026, to discuss a request from SpaceX to purchase roughly 1,300 acres of Boca Chica State Park. The item announces the meeting and does not report an outcome."
+    },
     {
       "id": "media-benzinga-cleared-platform-2026-12-11",
       "type": "media",
