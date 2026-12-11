@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T17:00:40+01:00",
+  "updated": "2026-12-11T08:02:27+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,208 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2131276282193489977",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T06:33:57.000Z",
+      "text": "RT @altcap: Historic!  The amazing gift of 2 M shares to some of America’s neediest kids from @Gwynne_Shotwell &amp; Robert is landing.  2 MILL…",
+      "url": "https://x.com/elonmusk/status/2131276282193489977",
+      "summary": "Elon Musk reposted @altcap, which called it historic that the gift of 2 million shares from Gwynne Shotwell and Robert to some of America’s neediest kids is landing, creating 2 million new shareholders, and said it is separate from and on top of the share gift from the company and Elon Musk. The repost went out at 07:33 CET on 11 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 200,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 298943
+      }
+    },
+    {
+      "id": "2131275653827960843",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T06:31:27.000Z",
+      "text": "RT @cb_doge: This is what a SpaceX stock certificate looks like in Trump Accounts.\n\nSpaceX shares are now starting to roll out to American…",
+      "url": "https://x.com/elonmusk/status/2131275653827960843",
+      "summary": "Elon Musk reposted @cb_doge, which showed what a SpaceX stock certificate looks like in Trump Accounts and said SpaceX shares are now starting to roll out to American kids. The repost went out at 07:31 CET on 11 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 245,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 312231
+      }
+    },
+    {
+      "id": "2131239442853892562",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T04:07:34.000Z",
+      "text": "Bravo, Gwynne! https://t.co/n2u0Yi0aRt",
+      "url": "https://x.com/elonmusk/status/2131239442853892562",
+      "summary": "Elon Musk quoted Gwynne Shotwell’s post saying her and Robert’s SpaceX shares are finally flowing and urging parents to sign their children up for their Accounts, and wrote “Bravo, Gwynne!” The post went out at 05:07 CET on 11 December 2026.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 6740,
+        "reposts": 616,
+        "replies": 630,
+        "quotes": 57,
+        "bookmarks": 177,
+        "impressions": 945304
+      }
+    },
+    {
+      "id": "2131186621685068069",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-11T00:37:40.000Z",
+      "text": "$SPCX  is very likely planning a new datacenter near Bishop, Kleberg County, TX.  Recycled Resources LLC (a SpaceX-linked LLC) has filed for permits to use up to 129 temporary gas turbines. These total up to ~3.5 GW.\n\nThis means\n6.7 GW in Arizona\n8 GW + 3.5GW in Texas\n4GW+ in https://t.co/A3W8rw57vA https://t.co/ffXVOIVAOl",
+      "url": "https://x.com/nextbigfuture/status/2131186621685068069",
+      "summary": "Brian Wang wrote that $SPCX is very likely planning a new datacenter near Bishop in Kleberg County, Texas, saying Recycled Resources LLC, a SpaceX-linked LLC, has filed for permits to use up to 129 temporary gas turbines totalling up to about 3.5 GW. He listed this alongside 6.7 GW in Arizona and 8 GW plus 3.5 GW in Texas, quoting a post that said King Ranch granted Recycled Resources an option, and the post went out at 01:37 CET on 11 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 217,
+        "reposts": 25,
+        "replies": 6,
+        "quotes": 2,
+        "bookmarks": 20,
+        "impressions": 5874
+      }
+    },
+    {
+      "id": "2131174571458146524",
+      "username": "Gwynne_Shotwell",
+      "name": "Gwynne Shotwell",
+      "created_at": "2026-12-10T23:49:47.000Z",
+      "text": "Robert’s and my SpaceX shares are finally flowing !    Yay!  If you haven’t already — please sign your children up for their Accounts.   I want every share in a child’s control — not sitting in a black hole ! https://t.co/AeBroKsGZQ",
+      "url": "https://x.com/Gwynne_Shotwell/status/2131174571458146524",
+      "summary": "Gwynne Shotwell wrote that Robert’s and her SpaceX shares are finally flowing, and urged parents who haven’t already to sign their children up for their Accounts, saying she wants every share in a child’s control rather than sitting in a black hole. She quoted a post describing the gift of 2 million shares from her and Robert to some of America’s neediest kids as separate from and on top of the share gift from the company and Elon Musk, and the post went out at 00:49 CET on 11 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 5581,
+        "reposts": 540,
+        "replies": 328,
+        "quotes": 64,
+        "bookmarks": 187,
+        "impressions": 628693
+      }
+    },
+    {
+      "id": "2131119334655238649",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-10T20:10:18.000Z",
+      "text": "SpaceX Super Intelligence is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies.\n\nWe believe it reflects what we’re building with Grok Build: one platform for agentic software development, from the editor to cloud agents.\n\nAccess our https://t.co/jEAcUaHnD0",
+      "url": "https://x.com/SpaceXSI/status/2131119334655238649",
+      "summary": "SpaceX Super Intelligence said it is a Leader in the latest IDC MarketScape for Agentic Coding and Software Engineering Technologies, and that it believes this reflects what it is building with Grok Build: one platform for agentic software development, from the editor to cloud agents. The post went out at 21:10 CET on 10 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1734,
+        "reposts": 195,
+        "replies": 107,
+        "quotes": 30,
+        "bookmarks": 157,
+        "impressions": 2021974
+      }
+    },
+    {
+      "id": "2131090469837001158",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-10T18:15:36.000Z",
+      "text": "RT @cb_doge: The NYT story claiming SpaceXSI's Colossus data center is polluting Memphis is absolutely false.\n\nThe study it cites was done…",
+      "url": "https://x.com/elonmusk/status/2131090469837001158",
+      "summary": "Elon Musk reposted @cb_doge, which said the New York Times story claiming SpaceXSI’s Colossus data center is polluting Memphis is absolutely false because the cited study was done by satellite and satellites cannot directly detect a power plant’s emissions. The reposted post cited a University of Memphis study finding no significant deterioration in air quality in nearby neighborhoods since the turbines started on 1 September 2024, said local air quality continues to meet or exceed EPA standards, and said Shelby County health officials do not rank SpaceXSI among the county’s top 20 sources of air pollution; the repost went out at 19:15 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 387,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 594286
+      }
+    },
+    {
+      "id": "2131090354254520507",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-10T18:15:08.000Z",
+      "text": "RT @SpaceX: Starship is fundamentally changing how humanity launches to outer space. With full and rapid reusability, space access will loo…",
+      "url": "https://x.com/elonmusk/status/2131090354254520507",
+      "summary": "Elon Musk reposted SpaceX’s post saying Starship is fundamentally changing how humanity launches to outer space and that, with full and rapid reusability, space access will look similar to air travel today, linking to the company’s “Sharing the Sky” update. The repost went out at 19:15 CET on 10 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 962,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 487745
+      }
+    },
+    {
+      "id": "2131089889752236379",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-10T18:13:18.000Z",
+      "text": "@KampnerSam I am just stating facts, dude. \n\nFrankly, I wish they could raise debt, but if obtaining debt is difficult even for companies with high cash flow from other lines of business and who are investment grade, then how are those companies with neither supposed to do it?",
+      "url": "https://x.com/elonmusk/status/2131089889752236379",
+      "summary": "Elon Musk replied to @KampnerSam, who argued that SpaceX is charging Anthropic an estimated $50 million per MW annually for compute while neoclouds sign deals at $20–25 million per MW and that Anthropic could walk away from its SpaceX contracts with 90 days’ notice. Musk wrote that he was just stating facts and wished the neoclouds could raise debt, but that if obtaining debt is difficult even for investment-grade companies with high cash flow from other businesses, companies with neither would struggle to do so; the reply went out at 19:13 CET on 10 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 10598,
+        "reposts": 518,
+        "replies": 499,
+        "quotes": 66,
+        "bookmarks": 684,
+        "impressions": 836901
+      }
+    },
+    {
+      "id": "2131073455600636276",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-10T17:07:59.000Z",
+      "text": "Starship is fundamentally changing how humanity launches to outer space. With full and rapid reusability, space access will look similar to air travel today, where thousands of vehicles simultaneously move people and cargo safely through the skies → https://t.co/UNy3SQpNrv https://t.co/aONIWhgKBE",
+      "url": "https://x.com/SpaceX/status/2131073455600636276",
+      "summary": "SpaceX posted that Starship is fundamentally changing how humanity launches to outer space and that, with full and rapid reusability, space access will look similar to air travel today, where thousands of vehicles simultaneously move people and cargo safely through the skies. The post linked to the company’s “Sharing the Sky” update on reducing launch disruption to air travel, and went out at 18:07 CET on 10 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8124,
+        "reposts": 962,
+        "replies": 296,
+        "quotes": 99,
+        "bookmarks": 416,
+        "impressions": 585124
+      }
+    },
     {
       "id": "2131050536346505375",
       "username": "SpaceXSI",

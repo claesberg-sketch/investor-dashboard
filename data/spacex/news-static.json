@@ -1,14 +1,28 @@
 {
-  "updated": "2026-12-10T17:00:40+01:00",
+  "updated": "2026-12-11T08:02:27+01:00",
   "items": [
+    {
+      "id": "pr-sharing-the-sky",
+      "type": "press",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T17:07:59Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post linking to the update (the updates page gives only the date 10 Dec 2026)",
+      "title": "Sharing the Sky",
+      "summary": "SpaceX’s official update “Sharing the Sky” says Starship is changing how humanity launches to space and, after Starship’s first return and tower catch on Flight 15, sets out goals to share the sky safely with aviation, give real-time launch information to controllers, pilots and airlines, minimise disruption to travellers, and fly far more often while using less airspace. It describes Cleared, a free real-time launch and airspace data service already provided to most major U.S. airlines, notes the FAA reopened airspace within 11 minutes after Starship Flight 15, and says SpaceX has recommended to the FAA permanently charted launch and reentry corridors that are active only while a vehicle passes through, ahead of more than 10,000 U.S. launches and reentries a year as soon as 2030.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#sharing-the-sky",
+      "topics": [
+        "Starship"
+      ]
+    },
     {
       "id": "pr-ussf321",
       "type": "press",
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T14:03:42Z",
-      "timeSource": "Google News RSS pubDate for the official SpaceX USSF-321 mission page",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T02:11:13Z",
+      "timeSource": "Google News RSS pubDate for the updated official SpaceX USSF-321 mission page",
       "title": "USSF-321 mission",
-      "summary": "SpaceX’s official USSF-321 mission page says the company is targeting Saturday, 12 December 2026 for a Falcon 9 launch of the USSF-321 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 4:20 p.m. PT and a backup opportunity on Sunday, 13 December at 4:11 p.m. PT. It says this will be the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "summary": "SpaceX’s official USSF-321 mission page now says the company is targeting Sunday, 13 December 2026 for a Falcon 9 launch of the USSF-321 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 4:11 p.m. PT and a backup opportunity on Monday, 14 December at 4:02 p.m. PT. It says this will be the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/launches/ussf321",
       "topics": [
@@ -126,11 +140,11 @@
     {
       "id": "pr-nrol53",
       "type": "press",
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T17:41:22Z",
-      "timeSource": "Google News RSS pubDate for the official SpaceX NROL-53 mission page",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T04:50:15Z",
+      "timeSource": "Google News RSS pubDate for the updated official SpaceX NROL-53 mission page",
       "title": "NROL-53 mission",
-      "summary": "SpaceX’s official NROL-53 mission page says the company is targeting Thursday, 10 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:01 a.m. PT and a backup opportunity on Friday, 11 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, that after stage separation the first stage will land on Landing Zone 4 at Vandenberg, and that a live webcast will begin about 10 minutes before liftoff.",
+      "summary": "SpaceX’s official NROL-53 mission page, updated after the 10 December attempt was scrubbed, now says the company is targeting Friday, 11 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:00 a.m. PT and a backup opportunity on Saturday, 12 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, and that after stage separation the first stage will land on Landing Zone 4 at Vandenberg.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/launches/nrol53",
       "topics": [

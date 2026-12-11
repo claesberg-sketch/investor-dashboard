@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10T16:00:40Z",
+  "updated": "2026-12-11T07:02:27Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,17 +22,99 @@
   },
   "items": [
     {
+      "id": "media-benzinga-cleared-platform-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T05:50:54Z",
+      "title": "Elon Musk’s SpaceX Launches New Platform to Stop Airline Flights From Being Disrupted by Hours-Long Rocket Launch Windows — Here’s How - Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPNFdPMWlhTktKUGVZTklfM1JWci1sWnVpNTNpWThvTE5MbndLWmNGM3ZPY1FnRGU5ekMya0czUzdnbXhKcHVVX1dWWXB5NVhnem94dFBWdVR2WGlyY2czeDBXVGJNUzZnanVLOWZDQXljMDdkbWNlYnVjblFWUlVxVXE1cFNEMnFyNW9neGFHeHFPWHNwaGEzSjNrNkdiVll5dk9nS3ZIVV92WmdBOVc0aGR3Mnl6RGR0VGZUU2JaenNkTjdDT1pfcS1tSUFrTGNmOHgtc3JnaUg4TWw2ckpFZ29pbmRVR29kcFdTWEdTSks5TkZpVFY5T1FNOVlvM0NfMl9heENRdGljSVRpalE?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Benzinga reports that SpaceX unveiled Cleared, a data service meant to help airlines avoid planning flights around long rocket launch windows, by giving carriers more precise timing on when a rocket has cleared restricted airspace using live telemetry. It says Cleared is offered free to most major U.S. airlines, can show planned windows and hazard areas up to 10 days ahead, and that SpaceX expects U.S. launch and reentry activity to potentially exceed 10,000 a year by 2030 and has recommended charted corridors to the FAA that become active only while a vehicle passes through."
+    },
+    {
+      "id": "media-12news-cochise-power-supply-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T05:49:00Z",
+      "title": "SpaceX data center moves forward, but questions remain about power supply - 12News",
+      "source": "12News",
+      "url": "https://www.12news.com/article/news/community/data-centers/spacex-data-center-moves-forward-questions-remain-about-power-supply-wilcox-arizona/75-6a77cdd9-eb1a-4288-8792-b3567d191008",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "12News reports that SpaceX’s proposed AI data center south of Willcox, Arizona is one step closer after the Cochise County Planning and Zoning Commission approved it, but that powering a campus that could need up to 6,000 megawatts at full buildout may be one of its biggest challenges. It says SpaceX plans to buy power from generators across the Western grid, fund about $3.6 billion of new transmission lines, substations and switchyards, operate as an interruptible load and install up to 24 gigawatt-hours of battery storage, while an Arizona State University professor said the area’s existing transmission infrastructure cannot support a 6,000-megawatt load."
+    },
+    {
+      "id": "pr-nrol53",
+      "type": "press",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T04:50:15Z",
+      "timeSource": "Google News RSS pubDate for the updated official SpaceX NROL-53 mission page",
+      "title": "NROL-53 mission",
+      "summary": "SpaceX’s official NROL-53 mission page, updated after the 10 December attempt was scrubbed, now says the company is targeting Friday, 11 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:00 a.m. PT and a backup opportunity on Saturday, 12 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, and that after stage separation the first stage will land on Landing Zone 4 at Vandenberg.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/nrol53",
+      "topics": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "media-latintimes-trump-accounts-shares-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T02:57:56Z",
+      "title": "SpaceX shares may soon land in children's Trump Accounts—but parents must claim them first - Latin Times",
+      "source": "Latin Times",
+      "url": "https://www.latintimes.com/spacex-shares-trump-accounts-children-parents-claim-602572",
+      "snippet": "",
+      "topics": [],
+      "summary": "The Latin Times reports that SpaceX plans to put one new Class A share in each currently active children’s Trump Account this month, while Elon Musk’s matching share would be delivered after his lock-up expires in June 2027. It says parents must claim the account first because SpaceX has not defined “active”, that some children may also receive a share from Gwynne Shotwell and her husband Robert’s gift of over 2 million shares, and that families generally cannot sell the stock for up to five years."
+    },
+    {
+      "id": "media-wesh-cleared-airline-delays-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T02:35:31Z",
+      "title": "SpaceX aims to cut airline delays as Starship enters new era - WESH",
+      "source": "WESH",
+      "url": "https://www.wesh.com/article/spacex-cleared-system-airline-delays/74670285",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "WESH reports that, as SpaceX moves Starship from development toward routine operations after its first tower catch on Flight 15, the company’s “Sharing the Sky” statement describes its free Cleared system, which gives airlines and air navigation providers launch windows and hazard areas up to 10 days ahead and updates them in real time with live telemetry. It quotes Embry-Riddle professor Michael McCormick calling real-time reopening of airspace blocks a “game changer” that should mean fewer delays, and notes SpaceX’s projection of more than 10,000 U.S. launches and reentries a year as soon as 2030."
+    },
+    {
       "id": "pr-ussf321",
       "type": "press",
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T14:03:42Z",
-      "timeSource": "Google News RSS pubDate for the official SpaceX USSF-321 mission page",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T02:11:13Z",
+      "timeSource": "Google News RSS pubDate for the updated official SpaceX USSF-321 mission page",
       "title": "USSF-321 mission",
-      "summary": "SpaceX’s official USSF-321 mission page says the company is targeting Saturday, 12 December 2026 for a Falcon 9 launch of the USSF-321 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 4:20 p.m. PT and a backup opportunity on Sunday, 13 December at 4:11 p.m. PT. It says this will be the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "summary": "SpaceX’s official USSF-321 mission page now says the company is targeting Sunday, 13 December 2026 for a Falcon 9 launch of the USSF-321 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 4:11 p.m. PT and a backup opportunity on Monday, 14 December at 4:02 p.m. PT. It says this will be the eighth flight for the first-stage booster, which previously launched NROL-179, SDA-T1TL-E, SDA-T1TL-A, USSF-627 and three Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
       "source": "SpaceX",
       "url": "https://www.spacex.com/launches/ussf321",
       "topics": [
         "Launch"
+      ]
+    },
+    {
+      "id": "pr-sharing-the-sky",
+      "type": "press",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T17:07:59Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post linking to the update (the updates page gives only the date 10 Dec 2026)",
+      "title": "Sharing the Sky",
+      "summary": "SpaceX’s official update “Sharing the Sky” says Starship is changing how humanity launches to space and, after Starship’s first return and tower catch on Flight 15, sets out goals to share the sky safely with aviation, give real-time launch information to controllers, pilots and airlines, minimise disruption to travellers, and fly far more often while using less airspace. It describes Cleared, a free real-time launch and airspace data service already provided to most major U.S. airlines, notes the FAA reopened airspace within 11 minutes after Starship Flight 15, and says SpaceX has recommended to the FAA permanently charted launch and reentry corridors that are active only while a vehicle passes through, ahead of more than 10,000 U.S. launches and reentries a year as soon as 2030.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#sharing-the-sky",
+      "topics": [
+        "Starship"
       ]
     },
     {
@@ -589,20 +671,6 @@
       "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx",
       "topics": [
         "Leadership"
-      ]
-    },
-    {
-      "id": "pr-nrol53",
-      "type": "press",
-      "date": "2026-12-03",
-      "datetime": "2026-12-03T17:41:22Z",
-      "timeSource": "Google News RSS pubDate for the official SpaceX NROL-53 mission page",
-      "title": "NROL-53 mission",
-      "summary": "SpaceX’s official NROL-53 mission page says the company is targeting Thursday, 10 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:01 a.m. PT and a backup opportunity on Friday, 11 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, that after stage separation the first stage will land on Landing Zone 4 at Vandenberg, and that a live webcast will begin about 10 minutes before liftoff.",
-      "source": "SpaceX",
-      "url": "https://www.spacex.com/launches/nrol53",
-      "topics": [
-        "Launch"
       ]
     },
     {
