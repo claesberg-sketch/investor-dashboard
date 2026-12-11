@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-11",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -79,12 +79,12 @@
   },
   {
    "id": "nrol53",
-   "date": "2026-12-10",
-   "dateLabel": "10 Dec 2026 (08:50–10:10 ET window)",
+   "date": "2026-12-11",
+   "dateLabel": "11 Dec 2026 (08:50–10:10 ET window)",
    "type": "launch",
    "title": "Falcon 9 — NROL-53",
-   "detail": "Vandenberg SFB (SLC-4E), LZ-4 landing. SpaceX is targeting Thursday, 10 Dec 2026, with an 80-minute window opening at 6:00 a.m. PT (08:50 ET); backup Friday, 11 Dec at the same time. Subject to change.",
-   "source": "SpaceX NROL-53 mission page, checked 9 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E), LZ-4 landing. Slipped from the 10 Dec target; SpaceX’s NROL-53 mission page now says it is targeting Friday, 11 Dec 2026, with an 80-minute window opening at 6:00 a.m. PT (08:50 ET); backup Saturday, 12 Dec at the same time. Subject to change.",
+   "source": "SpaceX NROL-53 mission page, checked 11 Dec 2026",
    "url": "https://www.spacex.com/launches/nrol53",
    "topics": [
     "Falcon 9"
@@ -92,12 +92,12 @@
   },
   {
    "id": "ussf321",
-   "date": "2026-12-12",
-   "dateLabel": "12 Dec 2026 (19:20–23:20 ET window)",
+   "date": "2026-12-13",
+   "dateLabel": "13 Dec 2026 (19:11–23:11 ET window)",
    "type": "launch",
    "title": "Falcon 9 — USSF-321",
-   "detail": "Vandenberg SFB (SLC-4E), droneship landing. SpaceX is targeting Saturday, 12 Dec 2026, with a four-hour window opening at 4:20 p.m. PT (19:20 ET); backup Sunday, 13 Dec at 4:11 p.m. PT. Subject to change.",
-   "source": "SpaceX USSF-321 mission page, checked 9 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). Moved from Saturday, 12 Dec; SpaceX’s USSF-321 mission page now says it is targeting Sunday, 13 Dec 2026, with a four-hour window opening at 4:11 p.m. PT (19:11 ET); backup Monday, 14 Dec at 4:02 p.m. PT. Subject to change.",
+   "source": "SpaceX USSF-321 mission page, checked 11 Dec 2026",
    "url": "https://www.spacex.com/launches/ussf321",
    "topics": [
     "Falcon 9"
@@ -115,6 +115,19 @@
    "tentative": true,
    "topics": [
     "Starship"
+   ]
+  },
+  {
+   "id": "lf04",
+   "date": "2026-12-19",
+   "dateLabel": "19 Dec 2026 (03:53–06:18 ET window)",
+   "type": "launch",
+   "title": "Falcon 9 — LF-04 (Amazon Leo)",
+   "detail": "Cape Canaveral SFS (SLC-40), droneship landing (A Shortfall of Gravitas). SpaceX is targeting Saturday, 19 Dec 2026, with liftoff targeted for 3:53 a.m. ET and opportunities until 6:18 a.m. ET; backup Sunday, 20 Dec from 3:32 a.m. ET. Amazon lists LF-04 as its next Amazon Leo mission on Falcon 9. Subject to change.",
+   "source": "SpaceX LF-04 mission page and Amazon Leo mission updates, checked 11 Dec 2026",
+   "url": "https://www.spacex.com/launches/lf-04",
+   "topics": [
+    "Falcon 9"
    ]
   },
   {
