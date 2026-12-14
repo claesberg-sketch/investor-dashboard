@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T07:04:11Z",
+  "updated": "2026-12-14T16:00:48Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,124 @@
     }
   },
   "items": [
+    {
+      "id": "media-guardian-boca-chica-hearing-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:49:00Z",
+      "title": "SpaceX plan to buy Texas state park faces key hearing amid wildlife fears - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPTnpOZENPRkEtTThZamFFM005S1lVT0ZPcEd3dkp2VmZZZi15RkhMd25Oek1tcTVaMm10Z1o4aWNHaW12a2JSNThDZzRqaU56dW5aTkxYTzJwX1RqckcyRXltSGJMeFlObEpGYmpNZC12aHRQSGZqOTJ0WVllSDgzd0F0MGZLTjZVTmREN0lB?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The Guardian reports that the Texas Parks and Wildlife Commission met on Friday morning to discuss selling about 1,300 acres of Boca Chica state park, next to SpaceX’s Starbase launch site, to SpaceX, with environmental groups raising concerns about impacts on the threatened piping plover shorebird. It quotes SpaceX saying it is offering a premium price, that proceeds would fund a new Texas state park in the Rio Grande Valley plus a proposed $5 million grant program for local parks, and that Boca Chica Beach is not part of the transaction and would remain state-owned and open to the public."
+    },
+    {
+      "id": "pr-ussf491",
+      "type": "press",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:42:15Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX USSF-491 mission page",
+      "title": "USSF-491 mission",
+      "summary": "SpaceX’s official USSF-491 mission page says the company is targeting Wednesday, 16 December 2026 for a Falcon 9 launch of the USSF-491 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with a four-hour window opening at 6:21 p.m. PT and a backup opportunity on Thursday, 17 December at 6:07 p.m. PT. It says this will be the 19th flight for the first-stage booster, which previously launched SDA-T1TL-B, SDA-T1TL-C, Transporter-16 and 15 Starlink missions, and that after stage separation the first stage will land on the Of Course I Still Love You droneship in the Pacific Ocean.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/ussf491",
+      "topics": [
+        "Launch"
+      ]
+    },
+    {
+      "id": "media-anadolu-trump-accounts-shotwell-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:39:27Z",
+      "title": "Trump Accounts receive 1st SpaceX share donation for 2 million US children - Anadolu Ajansı",
+      "source": "Anadolu Ajansı",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOel9Sam45OXVBVlZCNDBwLVVsV3I1RF94eEMxTVAtVFEtVUlHYW5sVWgyNEMwTkd4aEdONlI4d0lmMC11V1ZjMW1ZLXoycFlfdzM3b0l5MmlaWjlkaHBCSDFiLWJsWW5MX1NqQXRrT05TOXJSaktsOXdfQTB2T3pkQkRkWnVYVGVqZFktd2pyZk4wS2VFQ3VVQjdfVDBKbVp0M2tFVWdZRnl6bENoUTBLRzBxNUEwSG8?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Anadolu Agency reports that Trump Accounts announced on Monday the first deposit of SpaceX shares donated by Gwynne and Robert Shotwell into individual accounts for approximately 2 million American children aged 11 to 17 living in areas with lower-than-average household incomes. It says 70 million Trump Accounts have been created, with more than 28 million holding over $10 billion in contributions, and quotes Treasury Secretary Scott Bessent calling the gift the first of many publicly traded stock contributions to the program."
+    },
+    {
+      "id": "media-chosun-booster-gigabay-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:39:05Z",
+      "title": "SpaceX Moves Starship Super Heavy Booster to Launch Pad 39A - 조선일보",
+      "source": "조선일보",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWDBWV0hkZkw0VGVFUmdGRU05N0k1UnRtZl9sRWVhNUNibVhNQXlvNEVEeVo3cFV5UlZvWGs0YUNFb3VLWklnUXM0d1NEVkktQUFRb25iZVltYVk2ZGdXd1M3QjRfUjdFalpQRVdFR1JzLU5sM21lVlVwbkd1T2JKdHdOcmdIOWsx?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "The Chosun Ilbo, citing UPI-Yonhap, reports that on 13 December local time SpaceX’s Starship first-stage booster, Super Heavy, was moving past the NASA rocket assembly building toward the Gigabay facility at Kennedy Space Center in Florida. It says SpaceX plans to move the booster to Launch Pad 39A for additional testing and launch after completing launch preparations over the next month."
+    },
+    {
+      "id": "media-tikr-flight16-static-fire-cadence-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:36:52Z",
+      "title": "SpaceX Runs a “Full-Duration Static Fire” on the Booster for Starship Flight 16. Cadence Is What the Stock Needs - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYVRZdUUwT2ZDLVR2R29MRkFBbjVyYVdMazVMM2h6VlkxMDR4NHRhVmNwWHhnRUJkMnNDUGlIMEY2d01sTWJ5c2swX3pwc0lfVElzdl9wTXlaQmdKS3A5THVXZ01GbGJSUTB6SzMzUTdKdmNrZVRzUUR1R29FNDUtVlk4WXlIUkEzX3dWeVN1MEV6UmRhZk1SWGJRZWZ2RHNtaTVOeWdyNzVnR1hyUS1PT2NGYm1ORjU3OFRRU3Vob0t3YWxSOFc0RFFxQnJxQWx0M1E?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "TIKR notes that SpaceX test-fired Super Heavy Booster 23 for a full-duration burn on 12 December ahead of Starship Flight 16, and argues that what the stock needs is more frequent Starship flights, since Starlink earns the company’s operating profit and its next big capacity jump depends on Starship. It says Starship’s last two flights were more than six weeks apart, against Musk’s goal of weekly flights in the first half of 2027, and that free cash flow was -$39.3 billion over the twelve months to 30 September."
+    },
+    {
+      "id": "media-biggo-morgan-stanley-upside-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:35:00Z",
+      "title": "SpaceX Shares Climb 9.7% in a Week as Morgan Stanley Sees 107% Upside - BigGo Finance",
+      "source": "BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5PbVN0OU4xR2I1a3R5YkNYUHpMSXdpTzNGeFo5TVpDUUo3ZGhKcnZxbnRHWDJ6bDV0c1diSWpBcGhDWklJTE54c3hmeklORTNDQkh4VmhnVVpxaFR5YzFFYmE5dHVTQmIxQVo3RUZfVkZjTHJOaFE?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "BigGo Finance reports that SpaceX shares closed Friday at $144.76, up 3.98% on the day and 9.66% for the week, as the stock continued to recover after merger talks with Tesla collapsed over valuation and other terms. It says Wall Street is split, with Morgan Stanley’s $300 target implying 107% upside and a 42-analyst consensus target of $252.42, while BNP Paribas Exane initiated with a Sell and a $100 target, and notes third-quarter revenue rose 161% to $14.58 billion."
+    },
+    {
+      "id": "media-yahoo-1000-bet-2030-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:34:26Z",
+      "title": "A $1,000 bet on SpaceX: What it could be worth in 2030 - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOV2prb1pLanU2VlFGeWJMclEtRlFIYk5YQWFsT205MzBTQ0NjcmhFcjE4X1QyV1l0Xy1CYlRReDNLU1FGM2dhVnlpdnpBVGdvbkxrSVFfTjBwYlRPVUFuYVFjLUliMERCN1U1RXVoVlZoY2xaQjF6SkpWeTRzeUhBUzQ1TzlqYXFxVWFpWTAzZGN4aldzald0R2NZeElyLTI5dmN1UXloeEVWSkl1eXFrekUyYW96X2VJVzlZakhrc0VmSmVxeHc?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Yahoo Finance’s Catherine Brock uses an analysis by InAI Capital’s Yumei Dou to estimate that $1,000 of SpaceX stock bought at $134 could be worth about $2,088 by 2030 in a bull case, implying roughly $280 a share, or about $319 in a bear case, implying about $43 a share. It says the outcome depends heavily on AI revenue and compute growth, with Dou’s bull case assuming about $605 billion of 2030 revenue and her bear case about $163 billion."
+    },
+    {
+      "id": "media-satnews-starlink-mobile-multiband-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:31:22Z",
+      "title": "SpaceX Outlines Multi-Band Starlink Mobile Strategy to Compete with Major U.S. Wireless Carriers - SatNews Publishers",
+      "source": "SatNews Publishers",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdzN3RVdqS1FlZURrZ2l4YVByV2g5OVJnVkRsU2ZXT1dyR0xBcFBWeUFjb240Z2cwZmZfSzVrUzVOUlhWU0owYWRvUVBpUTZwWmMwZTVzRWpzS3F2Vm5nQXJYWGhzRFh1OXJkc2hid05SelpubzRWcy15NEtZaDBpUmpyMkZSUzR3SWxRRWZLeGhyTVZoeHVYR3dfVWtleENkSmk3XzRWTXh1bG1hOHJKdUNSenBhWldIMF9tTWltSHFfRHVGM3c?oc=5",
+      "snippet": "",
+      "topics": [
+        "Direct-to-cell"
+      ],
+      "summary": "SatNews reports, citing Space Intel Report, that SpaceX says its pending purchase of 800 MHz spectrum from Grain Management gives Starlink Mobile enough spectrum to compete directly with AT&T, T-Mobile and Verizon. It says SpaceX Vice President of Satellite Policy David Goldman outlined on 9 December a plan to layer the 2 GHz satellite spectrum being acquired from EchoStar over the 800 MHz band and pair that band with Wi-Fi for indoor coverage, while executives at the major carriers have called the standalone-carrier plan unrealistic."
+    },
+    {
+      "id": "media-tikr-grok-bot-growth-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T15:22:43Z",
+      "title": "Musk: Grok Bot Is the “Fastest Growth of a Product” He’s Ever Seen. Can SpaceX Make It Pay? - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQSGdNazdNcG5DZi1zUVNzbExzUE1jdzA3VE9RbHIyRmo3cS1YNmtKclVDZnFJalhWcjJuMHM0LVRrSjd1SGRGSERBZHlKRkE2MjZqVE9KS1lzOVlTQkRIczJtcGp2YV96YzhzejE3Q1pNNEptWU9iQ2stRHdmWVNiZFZmZXczUVI0YUUwMy1zRWZBX3JIUUFwQVViNWlWYnkzaWltck1iMkpzTGZEU3VWTjR2QUhiR3lHazQ1VWVsdEdwYzVVODNxbVBMWGp2cWtyenBQdEZWUDd5ODk4M1RleTduMkpGelk?oc=5",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "TIKR recalls that on SpaceX’s third-quarter call Elon Musk called Grok Bot “the fastest growth of a product” he had ever seen, and that Gwynne Shotwell said it had 800,000 paid weekly users, and asks whether that growth can become profit. It argues Grok Bot must earn about what SpaceX gets from renting the same compute, noting Musk wrote in November that the cost of serving Grok Bot was “unsustainably high relative to revenue” and that Anthropic alone agreed to pay $1.25 billion a month for compute through May 2029."
+    },
     {
       "id": "media-starlust-flight16-notam-2026-12-14",
       "type": "media",

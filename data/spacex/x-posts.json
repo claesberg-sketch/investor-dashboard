@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T08:04:08+01:00",
+  "updated": "2026-12-14T17:00:48+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,130 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2132503881372356832",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T15:51:59.000Z",
+      "text": "This is why SpaceX had to rescue the astronauts https://t.co/D6uZTEcM0v",
+      "summary": "Elon Musk wrote “This is why SpaceX had to rescue the astronauts” while quoting a post about NASA commander Butch Wilmore flying Boeing’s Starliner by hand as its thrusters failed, after which SpaceX brought Wilmore and Suni Williams home on a Crew Dragon on 18 March 2025. The post went out at 16:51 CET on 14 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 1179,
+        "reposts": 185,
+        "replies": 196,
+        "quotes": 10,
+        "bookmarks": 81,
+        "impressions": 378078
+      },
+      "url": "https://x.com/elonmusk/status/2132503881372356832"
+    },
+    {
+      "id": "2132501349380001919",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T15:41:56.000Z",
+      "text": "Get @Starlink at your home or business https://t.co/aNwlJNuIVN",
+      "summary": "Elon Musk wrote “Get @Starlink at your home or business” while quoting a post saying it is hard to overstate how much Starlink being on flights has changed the experience of flying. The post went out at 16:41 CET on 14 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2007,
+        "reposts": 208,
+        "replies": 411,
+        "quotes": 32,
+        "bookmarks": 49,
+        "impressions": 482727
+      },
+      "url": "https://x.com/elonmusk/status/2132501349380001919"
+    },
+    {
+      "id": "2132472493109588240",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T13:47:16.000Z",
+      "text": "Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping dating back to the 1960s.\n \nWe removed and safely disposed of approximately 817 tons of debris and sent more than 13,900 tires and about 8 tons of scrap metal to Texas recyclers. Depending on how they’re sorted, the tires can become rubber mulch for playgrounds and landscaping, crumb rubber for industrial products and synthetic turf, or fuel for cement kilns. The scrap metal will be shredded for reuse in metal processing.\n \nThere have been some questions about developing this site, but here is what we have already delivered: decades of dumped waste are gone, materials are headed for reuse, and the land will support new investment in South Texas. This is what responsible growth looks like.",
+      "summary": "SpaceX said cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping dating back to the 1960s, and that it removed about 817 tons of debris and sent more than 13,900 tires and about 8 tons of scrap metal to Texas recyclers. It said decades of dumped waste are gone and the land will support new investment in South Texas, quoting its 12 November post about the cleanup. The post went out at 14:47 CET on 14 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6675,
+        "reposts": 664,
+        "replies": 256,
+        "quotes": 72,
+        "bookmarks": 198,
+        "impressions": 270827
+      },
+      "url": "https://x.com/SpaceX/status/2132472493109588240"
+    },
+    {
+      "id": "2132397092656333115",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-14T08:47:39.000Z",
+      "text": "Static fire success before spacex starship flight 16 https://t.co/o8B2Udk6ib",
+      "summary": "Brian Wang wrote “Static fire success before spacex starship flight 16” while quoting Elon Musk’s 12 December post, “Most powerful vehicle of any kind ever made by humans,” about the Super Heavy Booster 23 static fire. The post went out at 9:47 CET on 14 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 47,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 2641
+      },
+      "url": "https://x.com/nextbigfuture/status/2132397092656333115"
+    },
+    {
+      "id": "2132393537006457268",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-14T08:33:31.000Z",
+      "text": "Training curve for grok 4.8? https://t.co/K80oQqbrth",
+      "summary": "Brian Wang asked “Training curve for grok 4.8?” while quoting Elon Musk’s reply to Arthur Macwaters, “Except NLL curves,” which included an image. The post went out at 9:33 CET on 14 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 61,
+        "reposts": 4,
+        "replies": 6,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 4059
+      },
+      "url": "https://x.com/nextbigfuture/status/2132393537006457268"
+    },
+    {
+      "id": "2132379375354232869",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T07:37:15.000Z",
+      "text": "Falcon 9 launches USSF-321 to orbit from California https://t.co/ppom1pnVYA",
+      "summary": "SpaceX posted “Falcon 9 launches USSF-321 to orbit from California” with video, after the Falcon 9 launch of the U.S. Space Force’s USSF-321 mission from Vandenberg at 6:10 p.m. PT on 13 December. The post went out at 8:37 CET on 14 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3546,
+        "reposts": 374,
+        "replies": 154,
+        "quotes": 33,
+        "bookmarks": 56,
+        "impressions": 467853
+      },
+      "url": "https://x.com/SpaceX/status/2132379375354232869"
+    },
     {
       "id": "2132299574609957351",
       "username": "SpaceX",
