@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-11T16:06:55Z",
+  "updated": "2026-12-14T07:04:11Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
-      "updated": "2026-12-07T08:11:11+01:00"
+      "updated": "2026-12-11T08:02:27+01:00"
     },
     "media": {
       "label": "Google News RSS (SpaceX OR Starlink OR SPCX, 14 days)",
@@ -21,6 +21,164 @@
     }
   },
   "items": [
+    {
+      "id": "media-starlust-flight16-notam-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T06:34:31Z",
+      "title": "SpaceX Starship Flight 16 delayed? FAA’s notice to airmen hints at new possible launch date - starlust.org",
+      "source": "starlust.org",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdkNCMVZkaU5SZlY2ZmhDRk91UnlHQlpZV1NBc0dWMllYXzRvZXd1VEJFemMyMWtkQ2FUTFhYZXRkTEpWd1hwd0lGOE11ZmZtQnJyTlZ4YXpZUFpRbk5hbHhjWnNBZFFLQ05hSjFoWFhhNXV5VkJjMmJHenVneGdoMVFZMzlNaDd3WXV0N09LcWltOTZKMWFkdFllSGdVVFB0SnNPRjdodThwN0FocUU0Mw?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Starlust reports that a revised FAA notice to airmen for Starship Flight 16 now points to a launch no earlier than 20 December, rather than the 16 December date reported earlier, though SpaceX has not officially confirmed the new date. It notes that Super Heavy Booster 23 completed a full-duration static fire ahead of Flight 16 and that the Flight 17 booster has arrived at Kennedy Space Center in Florida."
+    },
+    {
+      "id": "media-starlust-nasa-chief-booster-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T06:12:09Z",
+      "title": "‘Make yourself at home’: NASA chief welcomes SpaceX Starship Flight 17 Booster at Kennedy Space Center - Starlust.org",
+      "source": "Starlust.org",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPbmxqajNJaXZaa1hjMTdEelhmMl8taXJrWFNVMVFrYy1xZjhTN2VQWE5XN05Jc1Vnc010ZnVEYmdfQ1BJTm1tbnNFZzJVUHNHdzNCMXUxN1hjVWNiNUtaekVXcGViTlRKUlVxQlpiSElsd0hSZlcyQ244Sk91SWo4aEdXNGpDd0RBTTNjclNTZ3ZRRlZUTVFia1ZLMXhOZFpMRHNN?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Starlust reports that SpaceX shared the first pictures of Super Heavy Booster 24, the booster for Starship Flight 17, after it arrived at NASA’s Kennedy Space Center, and that NASA Administrator Jared Isaacman welcomed it on X with “Make yourself at home and come and go as often as you like.” It says the booster will go through initial tests in the Gigabay before pad tests at Launch Complex 39A, while upper stage Ship 44 is due to be shipped to Florida after testing at Starbase in January 2027."
+    },
+    {
+      "id": "media-wesh-booster24-unloaded-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T05:30:00Z",
+      "title": "SpaceX unloads Starship booster at Kennedy Space Center as Florida launch preparations advance - WESH",
+      "source": "WESH",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOWm9VdnQ4bXhDeVdDZDdsekNRVEdYZ3JxOTdKa2JNZ0xnV2JYTmYxZ1JDcGRrdGZHU0lPSFYtSlU0dHlUMGZEZm1wN3B3TG1BcWxhb2kwR0wyYmRfOXdRWVhrVlFsSVgwMjJ1NTRiSGpackMtRWNjMXNRaGpmV3YtVnVUYVh2SDFLOTBJUjJOZEU2SDQ0ZVNEZQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "WESH reports that SpaceX’s Super Heavy Booster 24 was unloaded from its barge at Kennedy Space Center on Sunday, a day after arriving from Texas, and that crews began moving it to the Gigabay, where its 33 Raptor 3 engines are expected to be installed ahead of further tests. It says Elon Musk previously pointed to January for the first Starship launch from Florida and that SpaceX hopes a launch could happen by Valentine’s Day, depending on preparations and testing."
+    },
+    {
+      "id": "media-fool-millionaire-maker-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T05:00:02Z",
+      "title": "Is SpaceX a Millionaire-Maker Stock? - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQcDBKbGs0UlpBdGVXbWJPNzhaMVR4VU5QTW5HRDBLMjJuU2kwcjRIYjRzZDJVTl9nUDlQNGhXTTcyNXl2a096X29GNGNJMmV0TmtsM21tMlBLUV9KNm52blJwZFRUVU5LeW02RnNoc0lYQWgxaW1PR3hHWWsyUENrQ0Q5Wkg?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The Motley Fool’s Neil Patel argues SpaceX is unlikely to be a millionaire-maker stock because a 100-fold gain from its roughly $1.9 trillion market cap would require a valuation of about $190 trillion, and notes the shares were at $140 as of 10 December, just 4% above the $135 IPO price. He writes that AI revenue now tops Starlink while Starlink supplies most of the profit, and that management expects $35 billion to $40 billion of capital spending in the fourth quarter."
+    },
+    {
+      "id": "media-afr-stock-slump-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T05:00:00Z",
+      "title": "SpaceX stock slump tests investor faith in Elon Musk - AFR",
+      "source": "AFR",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNeDN5Q3JQSTNrXzNaSm5JN2lxM1dvT3BOaXV6WUVRTUdDMEExemRraG1ITlZZdnZEeldENU1LVENjdWYwazI5dnhVNVA3dzJYckYydXF4aHlObDQtOTlFRFVhY2puM0Z6dGtSRDBjbU9YV21LaUFOeWFyVGtvUElrVzFaeWRjYU9nWmJqX0ptSGhGdzBRc2dIUHQ1SkhXSVVnSkhvN2RfRFlMVHZlcjlxcA?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The Australian Financial Review says that six months after SpaceX’s record IPO, investors’ patience has been tested as the shares languish near their listing price, trading at about US$145 after opening at US$150 and rising past US$225 within days of listing in June from the US$135 IPO price. The rest of the article is behind a paywall, so this summary is based only on the visible opening."
+    },
+    {
+      "id": "media-spacecom-ussf321-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T04:26:55Z",
+      "title": "SpaceX launches classified Space Force mission from California (photos) - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOREU3M1VzcXBkY28tR0VLM0xsUF84YlB2eGNVNGt6TE1obFA3MEl5QTczcnlyZmJtZnh5Y0lGRmlTWVg0M2tPd3VCUEhJZXhxeU1ZbUhJY0FSdGNGWDc3S0x6YjQ3RVM3bldZOVY2UHpMR3c3cVhwbVd4N3BlcXVZbE9WazVySkc4QVI0NUlucm5CTWRGcnJTbXA4b003S3BoSkpqQkhaRk1YdXkySjdZejZMRXA?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Space.com reports that a Falcon 9 lifted off from Vandenberg Space Force Base on 13 December at 6:10 p.m. local time (02:10 UTC on 14 December) carrying the classified USSF-321 mission for the U.S. Space Force, SpaceX’s second national-security launch in three days after NROL-53. It says experts speculate the mission carried satellites for the Space Force’s Space Based Airborne Target Indicator program, for which SpaceX won a $4.16 billion contract in May, and that the first stage landed on the droneship Of Course I Still Love You."
+    },
+    {
+      "id": "media-sfn-booster24-florida-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T03:29:06Z",
+      "title": "SpaceX’s Starship Super Heavy booster arrives in Florida for pre-launch testing - Spaceflight Now",
+      "source": "Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTGQ4dkg5U1NxT2RBblZUajdYX21kMDVNTmg3QmloanBOT0hDNGhpSjV0VFBFMlZmUDlkRHRwSXVmS1RzYnZ2bnZQX1pEM0phYld5ZDJpM0kwUllyTGE4UUR3aE41bXBEUk1RaERXTXZib3VpM014MUdPTjRiNzJDUHMxTnEyNTFHY1dxVlNFLVlkQlFlSkZpOERWQk9KRzVPVWtEUWJETkg2ak4tQlZhYVJnTmJ3ZEwt?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Spaceflight Now reports that SpaceX moved Super Heavy Booster 24, targeted for a Florida Starship launch in early 2027, to its Gigabay facility at Kennedy Space Center on Sunday morning, a day after it arrived from Starbase aboard the barge You’ll Thank Me Later. It says the booster travelled without its 33 Raptor engines and the upper stage is expected in January, and that Starship Flight 16 from Texas is tentatively scheduled for 20 December."
+    },
+    {
+      "id": "media-19",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T01:15:42Z",
+      "title": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets - Spaceflight Now",
+      "source": "Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOX2JlaVNlRTVZX1NoR0x0aGhNaFc1elhvYTg3c0o2TnhNRVJHSHVUNnNnRTNQLWdITmplOVBzQWhNMFJwOUN2T1VKMXJJdUIwUGZGT1ZoUW5hNDg5cm1veEgzeEQ2ZHFfU3FCLTlBaW5wSGdpU1BQU3dLZVMxWXZUalNGc2RqVmhFY0R2bXEzd29jTm9XNVBTdDF5X3FxUVgwaWNoei1nRTA1dDlJeWRXeV9WYWdmY1Nhc20zMWt1cHVMMzJFQ0pYSkhhRmJLUQ?oc=5",
+      "snippet": "Live coverage: SpaceX to launch satellites for the Space Force to aid tracking airborne targets Spaceflight Now",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Spaceflight Now reports that SpaceX launched a Falcon 9 from Vandenberg Space Force Base on Sunday evening at 6:10 p.m. PST on USSF-321, also called TH-4, the fourth mission in a series understood to be part of the Space Force’s Space-Based Airborne Moving Target Indicator program. It says booster B1103 landed on the droneship Of Course I Still Love You nearly 8.5 minutes after liftoff on its eighth flight, and that SpaceX won a $4.16 billion contract in May to build the first satellites for the constellation."
+    },
+    {
+      "id": "media-21",
+      "type": "media",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T16:49:02Z",
+      "title": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOakxQSk9fNGlnZW1WSW5DMHRQa294YXI3cW85ZWRwZFVvWE4yWGQ4ZDBvaUNvR25rMGhYOUlUcDVuZ1hsWllQTDBDRGZkc0VmNVZfZC1hWkQyZHhjM2h4c3VuenFLYl9LcnNkN1hGRWJ5WjY3ZzBPNEo3WmJWajdjUVA5VG04a011aktuR2pKY2hMS1JNNXRIaV9QaUhUdU1zcU9SbTRYbjBiMFR6eW1JSHN5OHRHYk9HczhfZEFHT0VMRE0?oc=5",
+      "snippet": "Prediction: $100 a Week Invested in SpaceX Stock Will Be Worth This Much in 10 Years The Motley Fool",
+      "topics": [],
+      "summary": "The Motley Fool’s James Halley lays out three ten-year scenarios for SpaceX stock: a bear case of about $75 to $110 a share, a cash-flow compounder case of roughly $260 to $370 that he calls the likeliest, and a bull case of roughly $700 if Starship reuse and orbital AI compute take off. He notes the shares have fallen more than 14% since the June IPO and that third-quarter revenue rose 161% year over year to $14.6 billion."
+    },
+    {
+      "id": "media-4",
+      "type": "media",
+      "date": "2026-12-12",
+      "datetime": "2026-12-12T15:00:00Z",
+      "title": "Why the SpaceX-Tesla merger fell apart - The Verge",
+      "source": "The Verge",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUDZleGgtX3daTjR4NFdLME5pbWU2LVhZMmRsdXZ2c19Scm1qQWRUUnhHRzBmeld0SnJEUV9hd1N2X3BlZnZyRS1zb1V6a0thU0J5SjBubV96R3RLWWhEQUxKOVljWF9WVFBCMFozMEJFQkZYTnlicXQyb3ItSHVaQ0htaURnQQ?oc=5",
+      "snippet": "Why the SpaceX-Tesla merger fell apart The Verge",
+      "topics": [],
+      "summary": "In this Verge Decoder podcast episode, Nilay Patel talks with Wall Street Journal Tesla reporter Sean O’Kane about why the proposed SpaceX–Tesla merger was abruptly called off, which O’Kane says mostly came down to the numbers as the two companies’ market values converged. They also discuss what happens to Tesla now, as its struggling car business funds robotaxi, Optimus and AI ambitions."
+    },
+    {
+      "id": "media-38",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T21:43:15Z",
+      "title": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxORnIwb1Jmel9LNmc2T09kRGQxdEtzV2huUGI4ejVsS3BpQlhodWxMN0NXQjZIZ3VTbWdrRkd4eGd3WWVPZ3lCcmd4WjBKUG55S2hwMFpkUWtMQzU5WEhsZXpJQTF2azltdVNISHctTmtvYTlmZlZEVVM4Ri1YY0NYaU1wdWRUOWpMOTgySVczOEVqdUxhRWFaRFNUd0hmX0dLc3ZVME9JZEVKWEN6TVYzS0pYeEpsajF0OVZIQkZVbjFGNnVrV1VSTlFwUkgwZzA4OUE5Q21aVVk2YXhZVTBkMmNUaXczbnJva1Zya1BXcmpvYTJueURZSQ?oc=5",
+      "snippet": "Stock Market Today, Dec. 11: SpaceX Stock Jumps 4% as Tesla Merger Talks End and Launch Ambitions Accelerate The Motley Fool",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "The Motley Fool reports that SpaceX shares rose 3.98% to $144.76 on Friday 11 December, with volume of 218.2 million shares, about 116% above the three-month average, though the stock remained roughly 10% below its first-day closing price after the June IPO. It says the rally followed a volatile week that included the collapse of merger talks with Tesla, and notes SpaceX recently introduced Cleared, a platform giving airlines real-time launch information to limit flight disruptions."
+    },
+    {
+      "id": "media-26",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T20:45:01Z",
+      "title": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNR0hweDhDeEVPQmNmRnRSLXBVRFRCZDBockxwaFQwaWdJZ3Q1d25aOEFrZm1iR2N0d0YyUUpNVjZ1OXNGc1pLSnVmSFU5S2Q3NFZUaEFpNGw3dV9xZ05JNjlORDd1eGdhZkgtOWlkUzhkdW1RWW16TzhVUlB4SjMwMlZMalRub1M4eWN5TFphZ2hhTjhFQ1pfeGFjZmM?oc=5",
+      "snippet": "SpaceX vs. Anthropic: Here's Where I'd Put $1,000 Right Now The Motley Fool",
+      "topics": [],
+      "summary": "The Motley Fool’s Chris Neiger writes that, given an extra $1,000, he would choose SpaceX over Anthropic because SpaceX’s revenue is spread across launches, Starlink and AI. He cites third-quarter sales up 161% to $14.6 billion and net income of $4.4 billion, while noting management said capital spending could reach as high as $40 billion in the fourth quarter."
+    },
     {
       "id": "media-mlq-nrol53-retrograde-2026-12-11",
       "type": "media",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11T17:06:55+01:00",
+  "updated": "2026-12-14T08:04:08+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,425 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2132299574609957351",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T02:20:09.000Z",
+      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/e5SEoY7N81",
+      "url": "https://x.com/SpaceX/status/2132299574609957351",
+      "summary": "SpaceX posted that Falcon 9’s first stage had landed on the Of Course I Still Love You droneship, with video of the touchdown after the USSF-321 launch from California. The post went out at 3:20 CET on 14 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3262,
+        "reposts": 328,
+        "replies": 136,
+        "quotes": 43,
+        "bookmarks": 77,
+        "impressions": 462865
+      }
+    },
+    {
+      "id": "2132297500321051126",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T02:11:54.000Z",
+      "text": "Liftoff! https://t.co/8VFcDWPOgv",
+      "url": "https://x.com/SpaceX/status/2132297500321051126",
+      "summary": "SpaceX posted “Liftoff!” with video as Falcon 9 launched the U.S. Space Force’s USSF-321 mission from Vandenberg Space Force Base in California at 6:10 p.m. PT. The post went out at 3:11 CET on 14 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7403,
+        "reposts": 765,
+        "replies": 252,
+        "quotes": 70,
+        "bookmarks": 153,
+        "impressions": 485023
+      }
+    },
+    {
+      "id": "2132293977772789801",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T01:57:55.000Z",
+      "text": "Watch Falcon 9 launch the USSF-321 mission from pad 4E in California https://t.co/R4UWP2AeHk",
+      "url": "https://x.com/SpaceX/status/2132293977772789801",
+      "summary": "SpaceX invited viewers to watch Falcon 9 launch the USSF-321 mission from pad 4E in California, linking the live webcast. The post went out at 2:57 CET on 14 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9141,
+        "reposts": 1169,
+        "replies": 555,
+        "quotes": 95,
+        "bookmarks": 613,
+        "impressions": 427248
+      }
+    },
+    {
+      "id": "2132286365765386496",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T01:27:40.000Z",
+      "text": "Propellant load is about to begin for tonight’s Falcon 9 launch of the USSF-321 mission from California → https://t.co/KCBKdAj1hT https://t.co/0f7GhuDZYY",
+      "url": "https://x.com/SpaceX/status/2132286365765386496",
+      "summary": "SpaceX said propellant load was about to begin for that night’s Falcon 9 launch of the USSF-321 mission from California, linking the mission page. The post went out at 2:27 CET on 14 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2632,
+        "reposts": 239,
+        "replies": 101,
+        "quotes": 18,
+        "bookmarks": 43,
+        "impressions": 368487
+      }
+    },
+    {
+      "id": "2132265538122297585",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T00:04:54.000Z",
+      "text": "Starship’s Super Heavy booster has arrived at the Cape https://t.co/YjAPAVlHn4",
+      "url": "https://x.com/elonmusk/status/2132265538122297585",
+      "summary": "Elon Musk wrote “Starship’s Super Heavy booster has arrived at the Cape” while quoting SpaceX’s post that Super Heavy had arrived at NASA’s Kennedy Space Center, bringing the company one step closer to launching Starship from Florida. The post went out at 1:04 CET on 14 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 12138,
+        "reposts": 1134,
+        "replies": 790,
+        "quotes": 93,
+        "bookmarks": 268,
+        "impressions": 931874
+      }
+    },
+    {
+      "id": "2132225985474879708",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-13T21:27:44.000Z",
+      "text": "RT @SawyerMerritt: Starship Super Heavy Booster has made it to Florida.\n\nWhat a sight https://t.co/RWnxQcfyfr",
+      "url": "https://x.com/elonmusk/status/2132225985474879708",
+      "summary": "Elon Musk reposted Sawyer Merritt’s post saying the Starship Super Heavy booster had made it to Florida, with the comment “What a sight.” The repost went out at 22:27 CET on 13 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 700,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 573132
+      }
+    },
+    {
+      "id": "2132225544561299954",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-13T21:25:59.000Z",
+      "text": "RT @cb_doge: Korean Air’s Starlink Wi-Fi handled FOUR video streams at once with ZERO buffering.\n\nA newly published onboard review of a Boe…",
+      "url": "https://x.com/elonmusk/status/2132225544561299954",
+      "summary": "Elon Musk reposted a post saying Korean Air’s Starlink Wi-Fi handled four video streams at once with zero buffering, citing an onboard review of a Boeing 777-300ER that measured average download speeds of 94.07 Mbps and said Korean Air aims to equip most of its combined fleet by the first half of 2027. The repost went out at 22:25 CET on 13 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 162,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 465996
+      }
+    },
+    {
+      "id": "2132196745656356975",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-13T19:31:33.000Z",
+      "text": "Super Heavy has arrived at NASA’s Kennedy Space Center, bringing us one step closer to launching Starship from Florida https://t.co/KnSzRisGmC",
+      "url": "https://x.com/SpaceX/status/2132196745656356975",
+      "summary": "SpaceX posted that Super Heavy had arrived at NASA’s Kennedy Space Center, bringing it one step closer to launching Starship from Florida. The post went out at 20:31 CET on 13 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 13196,
+        "reposts": 1725,
+        "replies": 441,
+        "quotes": 260,
+        "bookmarks": 790,
+        "impressions": 1173283
+      }
+    },
+    {
+      "id": "2131816697417924914",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T18:21:22.000Z",
+      "text": "Most powerful vehicle of any kind ever made by humans https://t.co/EwDZmS5Qmq",
+      "url": "https://x.com/elonmusk/status/2131816697417924914",
+      "summary": "Elon Musk called Super Heavy “the most powerful vehicle of any kind ever made by humans” while quoting SpaceX’s post on the full-duration static fire of Super Heavy Booster 23 ahead of Flight 16. The post went out at 19:21 CET on 12 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 45214,
+        "reposts": 4649,
+        "replies": 2782,
+        "quotes": 302,
+        "bookmarks": 1040,
+        "impressions": 3629603
+      }
+    },
+    {
+      "id": "2131816531646410858",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T18:20:43.000Z",
+      "text": "RT @SpaceX: Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 https://t.co/RpwynDwH40",
+      "url": "https://x.com/elonmusk/status/2131816531646410858",
+      "summary": "Elon Musk reposted SpaceX’s post showing the full-duration static fire of Super Heavy Booster 23 in advance of Starship Flight 16. The repost went out at 19:20 CET on 12 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 2012,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 564530
+      }
+    },
+    {
+      "id": "2131805137882546619",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T17:35:26.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX’s first annual payment for Starbase Louisiana is nearly 300 TIMES what the undeveloped land would bring in an…",
+      "url": "https://x.com/elonmusk/status/2131805137882546619",
+      "summary": "Elon Musk reposted a post saying SpaceX’s first annual payment for Starbase Louisiana is nearly 300 times what the undeveloped land would bring in through property taxes, citing more than $820 million committed through 2050 and $17.58 million set to go to local schools this year. The repost went out at 18:35 CET on 12 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 636,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 576130
+      }
+    },
+    {
+      "id": "2131794819584491979",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-12T16:54:26.000Z",
+      "text": "Full-duration static fire with Super Heavy Booster 23 in advance of Flight 16 https://t.co/RpwynDwH40",
+      "url": "https://x.com/SpaceX/status/2131794819584491979",
+      "summary": "SpaceX posted video of a full-duration static fire with Super Heavy Booster 23 in advance of Starship Flight 16. The post went out at 17:54 CET on 12 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 16441,
+        "reposts": 2012,
+        "replies": 673,
+        "quotes": 407,
+        "bookmarks": 823,
+        "impressions": 2938261
+      }
+    },
+    {
+      "id": "2131656707440820391",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T07:45:37.000Z",
+      "text": "RT @grok: Cursor is now Grok Build. The Cursor app becomes the Grok Build desktop app, with a companion terminal app. Your cloud agents, ID…",
+      "url": "https://x.com/elonmusk/status/2131656707440820391",
+      "summary": "Elon Musk reposted Grok’s announcement that Cursor is now Grok Build, with the Cursor app becoming the Grok Build desktop app plus a companion terminal app, while cloud agents, the IDE, model choice, security, data and pricing stay the same. The repost went out at 8:45 CET on 12 December 2026.",
+      "topics": [
+        "Grok",
+        "Cursor"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 278,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 653823
+      }
+    },
+    {
+      "id": "2131587779570311451",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T03:11:44.000Z",
+      "text": "RT @BoosterTribe: SpaceX Super Heavy Booster 23 static fire!  🇺🇸🚀🛰️🧑‍🚀 https://t.co/3zv1IwRUrW",
+      "url": "https://x.com/elonmusk/status/2131587779570311451",
+      "summary": "Elon Musk reposted a BoosterTribe post showing the static fire of SpaceX Super Heavy Booster 23. The repost went out at 4:11 CET on 12 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 418,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 547403
+      }
+    },
+    {
+      "id": "2131569994278261058",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T02:01:03.000Z",
+      "text": "RT @Starlink: With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a…",
+      "url": "https://x.com/elonmusk/status/2131569994278261058",
+      "summary": "Elon Musk reposted Starlink’s announcement that Starlink Mini 2 has tougher materials, a redesigned enclosure and an IP67 rating, and that preorders are now shipping. The repost went out at 3:01 CET on 12 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 486,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 587920
+      }
+    },
+    {
+      "id": "2131564920412266606",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T01:40:54.000Z",
+      "text": "@xdNiBoR Extremely lucky scenario would be an incremental 20GW at the power generation level, but that allows high probability of at least 10GW",
+      "url": "https://x.com/elonmusk/status/2131564920412266606",
+      "summary": "Replying to a post about his earlier comment that SpaceX could reach 20 GW by the end of next year, Elon Musk wrote that an extremely lucky scenario would be an incremental 20 GW at the power generation level, but that this allows a high probability of at least 10 GW. The post went out at 2:40 CET on 12 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3859,
+        "reposts": 213,
+        "replies": 180,
+        "quotes": 27,
+        "bookmarks": 179,
+        "impressions": 252463
+      }
+    },
+    {
+      "id": "2131564147037114842",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-12T01:37:49.000Z",
+      "text": "Starlink Mini 2 gives you incredible Internet anywhere, powered by its built-in battery! https://t.co/LsBVmL9nMt",
+      "url": "https://x.com/elonmusk/status/2131564147037114842",
+      "summary": "Elon Musk wrote that Starlink Mini 2 gives users internet anywhere, powered by its built-in battery, while quoting Starlink’s post that Mini 2 preorders are now shipping. The post went out at 2:37 CET on 12 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 32711,
+        "reposts": 2891,
+        "replies": 1648,
+        "quotes": 264,
+        "bookmarks": 1993,
+        "impressions": 28237318
+      }
+    },
+    {
+      "id": "2131556266866847952",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-12T01:06:31.000Z",
+      "text": "With tougher materials, a redesigned enclosure, and an IP67 rating, Mini 2 is built to keep you connected, with or without a power outlet. \n\nPreorders are now shipping. \n\nSign up for Residential Max to preorder yours, with a full year of Roam Unlimited included → https://t.co/t2pSI1buaW",
+      "url": "https://x.com/Starlink/status/2131556266866847952",
+      "summary": "Starlink said Mini 2 is built with tougher materials, a redesigned enclosure and an IP67 rating to keep users connected with or without a power outlet, and that preorders are now shipping, with a full year of Roam Unlimited included for Residential Max sign-ups. The post went out at 2:06 CET on 12 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3537,
+        "reposts": 486,
+        "replies": 259,
+        "quotes": 128,
+        "bookmarks": 414,
+        "impressions": 32793962
+      }
+    },
+    {
+      "id": "2131497072415199668",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-11T21:11:18.000Z",
+      "text": "@totristaokkj If SpaceX only achieved 80% growth, that would be a disappointment",
+      "url": "https://x.com/elonmusk/status/2131497072415199668",
+      "summary": "Replying to a post arguing that the $SPCX bull case requires about 80% annual revenue growth for six years straight, from roughly $100 billion in 2027 to $3.5 trillion in 2033, Elon Musk wrote that if SpaceX only achieved 80% growth, that would be a disappointment. The post went out at 22:11 CET on 11 December 2026.",
+      "topics": [
+        "Earnings"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 19329,
+        "reposts": 923,
+        "replies": 660,
+        "quotes": 215,
+        "bookmarks": 685,
+        "impressions": 834852
+      }
+    },
+    {
+      "id": "2131486113667973211",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-11T20:27:45.000Z",
+      "text": "Falcon 9 launches NROL-53 to orbit from California https://t.co/lG2yQbc7TS",
+      "url": "https://x.com/SpaceX/status/2131486113667973211",
+      "summary": "SpaceX posted video of Falcon 9 launching the National Reconnaissance Office’s NROL-53 mission to orbit from California. The post went out at 21:27 CET on 11 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6366,
+        "reposts": 644,
+        "replies": 269,
+        "quotes": 66,
+        "bookmarks": 189,
+        "impressions": 1339535
+      }
+    },
     {
       "id": "2131416110457389448",
       "username": "elonmusk",
