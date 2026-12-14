@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-14",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -80,11 +80,11 @@
   {
    "id": "nrol53",
    "date": "2026-12-11",
-   "dateLabel": "11 Dec 2026 (08:50–10:10 ET window)",
+   "dateLabel": "11 Dec 2026 (launched 06:00 PT)",
    "type": "launch",
    "title": "Falcon 9 — NROL-53",
-   "detail": "Vandenberg SFB (SLC-4E), LZ-4 landing. Slipped from the 10 Dec target; SpaceX’s NROL-53 mission page now says it is targeting Friday, 11 Dec 2026, with an 80-minute window opening at 6:00 a.m. PT (08:50 ET); backup Saturday, 12 Dec at the same time. Subject to change.",
-   "source": "SpaceX NROL-53 mission page, checked 11 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E). SpaceX’s NROL-53 mission page confirms Falcon 9 launched the mission on Friday, 11 Dec 2026 at 6:00 a.m. PT (15th flight of the booster); the first stage landed at Landing Zone 4.",
+   "source": "SpaceX NROL-53 mission page, checked 14 Dec 2026",
    "url": "https://www.spacex.com/launches/nrol53",
    "topics": [
     "Falcon 9"
@@ -93,28 +93,14 @@
   {
    "id": "ussf321",
    "date": "2026-12-13",
-   "dateLabel": "13 Dec 2026 (19:11–23:11 ET window)",
+   "dateLabel": "13 Dec 2026 (launched 18:10 PT)",
    "type": "launch",
    "title": "Falcon 9 — USSF-321",
-   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). Moved from Saturday, 12 Dec; SpaceX’s USSF-321 mission page now says it is targeting Sunday, 13 Dec 2026, with a four-hour window opening at 4:11 p.m. PT (19:11 ET); backup Monday, 14 Dec at 4:02 p.m. PT. Subject to change.",
-   "source": "SpaceX USSF-321 mission page, checked 11 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E). SpaceX’s USSF-321 mission page confirms Falcon 9 launched the mission on Sunday, 13 Dec 2026 at 6:10 p.m. PT (8th flight of the booster); the first stage landed on the Of Course I Still Love You droneship.",
+   "source": "SpaceX USSF-321 mission page, checked 14 Dec 2026",
    "url": "https://www.spacex.com/launches/ussf321",
    "topics": [
     "Falcon 9"
-   ]
-  },
-  {
-   "id": "f16",
-   "date": "2026-12-16",
-   "dateLabel": "NET 16 Dec 2026 (tentative)",
-   "type": "launch",
-   "title": "Starship Flight 16 — NET 16 Dec (tentative)",
-   "detail": "A regional air-traffic planning slide dated 3 Dec 2026 lists 16 Dec as the earliest (NET) target, replacing the earlier 10 Dec planning figure. An FAA NOTAM issued 8 Dec 2026 (Havana FIR A4529/26) sets danger zones for a space launch from Boca Chica daily from 16 to 22 Dec 2026, which supports that target. Reporting now expects Flight 16 from Starbase, Texas, not Florida. SpaceX has announced no date or window; it could slip.",
-   "source": "Tesla North, 3 Dec 2026 (CADENA planning slide); Starship Desk, citing FAA NOTAM A4529/26 of 8 Dec 2026; unconfirmed",
-   "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/",
-   "tentative": true,
-   "topics": [
-    "Starship"
    ]
   },
   {
@@ -128,6 +114,20 @@
    "url": "https://www.spacex.com/launches/lf-04",
    "topics": [
     "Falcon 9"
+   ]
+  },
+  {
+   "id": "f16",
+   "date": "2026-12-20",
+   "dateLabel": "NET 20 Dec 2026 (tentative)",
+   "type": "launch",
+   "title": "Starship Flight 16 — NET 20 Dec (tentative)",
+   "detail": "Updated FAA airspace notices (read 11 Dec 2026) moved the earliest (NET) target from 16 Dec to 20 Dec 2026; an Indian Ocean notice (A0119/26) reserves re-entry/splashdown airspace from 20 Dec with backup days to 26 Dec. Booster 23 completed a full-duration static fire on 11 Dec. SpaceX has announced no date or window; it could slip.",
+   "source": "The Space Road, updated 14 Dec 2026 (citing FAA airspace notices); unconfirmed",
+   "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/",
+   "tentative": true,
+   "topics": [
+    "Starship"
    ]
   },
   {
@@ -239,7 +239,7 @@
   },
   {
    "title": "Key-person and control",
-   "detail": "Musk held about 82% of voting power at the IPO (Class B is 10 votes). A special committee is evaluating a possible combination with Tesla; no terms have been disclosed."
+   "detail": "Musk held about 82% of voting power at the IPO (Class B is 10 votes). SpaceX’s board dissolved its special committee on 7 Dec 2026 after the parties could not agree on terms for a Tesla combination (8-K, 7 Dec 2026)."
   },
   {
    "title": "Starship operationalization",
