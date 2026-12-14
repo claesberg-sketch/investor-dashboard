@@ -399,61 +399,69 @@
     }
   },
   "street": {
-    "asOf": "2026-12-04",
+    "asOf": "2026-12-11",
     "source": {
       "label": "StockAnalysis / S&P Global Market Intelligence (41 analysts); individual actions via TipRanks",
       "url": "https://stockanalysis.com/stocks/spcx/forecast/"
     },
     "rating": "Buy",
-    "analysts": 41,
+    "analysts": 42,
     "priceTarget": {
       "low": 70,
-      "average": 255.19,
-      "median": 247.5,
+      "average": 252.42,
+      "median": 245,
       "high": 800
     },
     "ratings": {
       "strongBuy": 25,
       "buy": 8,
       "hold": 6,
-      "sell": 0,
+      "sell": 1,
       "strongSell": 2
     },
     "revenueFY2026": {
       "low": 40800,
-      "avg": 49050,
+      "avg": 49190,
       "high": 53100,
       "unit": "million USD"
     },
     "revenueFY2027": {
-      "avg": 181720,
+      "avg": 183950,
       "unit": "million USD",
-      "note": "Consensus average per StockAnalysis (S&P Global), 4 Dec 2026."
+      "note": "Consensus \"revenue next year\" per StockAnalysis (S&P Global), 11 Dec 2026."
     },
     "recent": [
       {
-        "firm": "Bernstein",
-        "analyst": "Douglas Harned",
+        "firm": "Jefferies",
+        "analyst": "Sheila Kahyaoglu",
         "action": "Maintains",
         "rating": "Buy",
-        "target": 268,
-        "date": "2026-12-04"
+        "target": 210,
+        "date": "2026-12-11"
+      },
+      {
+        "firm": "Morgan Stanley",
+        "analyst": "Adam Jonas",
+        "action": "Maintains",
+        "rating": "Buy",
+        "target": 300,
+        "date": "2026-12-11"
       },
       {
         "firm": "UBS",
         "analyst": "John Hodulik",
-        "action": "Reiterates",
-        "rating": "Buy",
-        "target": 230,
-        "date": "2026-12-02"
-      },
-      {
-        "firm": "J.P. Morgan",
-        "analyst": "Doug Anmuth",
         "action": "Maintains",
         "rating": "Buy",
-        "target": 500,
-        "date": "2026-12-02"
+        "target": 230,
+        "date": "2026-12-11"
+      },
+      {
+        "firm": "Exane BNP Paribas",
+        "analyst": "Sam McHugh",
+        "action": "Initiates",
+        "rating": "Sell",
+        "target": 100,
+        "date": "2026-12-09"
       },
       {
         "firm": "Deutsche Bank",
@@ -461,15 +469,7 @@
         "action": "Maintains",
         "rating": "Buy",
         "target": 250,
-        "date": "2026-11-30"
-      },
-      {
-        "firm": "Jefferies",
-        "analyst": "Sheila Kahyaoglu",
-        "action": "Maintains",
-        "rating": "Buy",
-        "target": 210,
-        "date": "2026-11-29"
+        "date": "2026-12-08"
       }
     ]
   },
