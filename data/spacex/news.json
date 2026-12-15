@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T07:10:13Z",
+  "updated": "2026-12-15T16:08:28Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,85 @@
     }
   },
   "items": [
+    {
+      "id": "media-satnews-sband-d2d-global-access-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T15:32:37Z",
+      "title": "Globalstar, Elveo Mobile, and Starlink Mobile Advocate Global Market Access for European S-Band D2D Constellations - SatNews Publishers",
+      "source": "SatNews Publishers",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQzYycWJvWnk1cGd4VnVjVkU3ZUdEcUtmeU5pR2QxckFubzUzNlJmRjlWWWZGc0tuQ1ZmMVNGckJKeTgyYjBNZFRaZGt0R1VjN0VNMVhncC1iNGh3VVJLYTJJakJ4MFAzWUxNY0tNQUp1dHZHcVhmZVZNV1ZkQlMtRklsc2NBNnE2LVZxMGdRV0s5ZXB5aDJQMzZVNHlkdm9KM2Y0enRPckJkVlRWY1VlWGJyV1dLS2IteFM1dHRrRnk2enNYV3AxQ1lleTV5cEUyOWJCU2tDd1VKNXFO?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "summary": "SatNews, citing Space Intel Report, reports that Globalstar, Elveo Mobile and SpaceX’s Starlink Mobile argue that only open access to a truly global market can justify the cost of their direct-to-device satellite constellations using 2 GHz S-band spectrum, ahead of the EU’s S-band licensing round planned for May 2027. Executives from all three said they are confident European regulators will ultimately admit U.S.-based companies despite early draft language suggesting limits on non-European bidders, and warned that regional barriers would hurt both investment returns and cross-border roaming for ordinary smartphones."
+    },
+    {
+      "id": "media-247wallst-cramer-rather-own-spacex-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T14:55:00Z",
+      "title": "Jim Cramer Says He'd 'Much Rather Own SpaceX' Than Tesla. Today Tesla Is Rising 4% After EU States Voted to Approve Its Assisted Driving System - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMijwJBVV95cUxPdTItLU9icjdkMWR0eE02QkgzVDNjcVB5UzJKVk1EWHdfWml4elVuNXdnNVNSTGhQWlpFQVU1WXYxS284Nks3UXUwU2d4Mkx4THVMaHlUMmt6eXhqZmlRM3R6RndLTXBPMk5rUlFVMEFsM1lqMGZwbGhzVGJCUkE4cHo5RHdtMWRfT2NkQnFKN1lYZlF0TW5oVzcycmZwdHRQTDNKdkt3V3VhQ1JFcGhsckxyazlKQnZ6aFQ3ZTVMZWx2SlMyR1puajZNem1DcFFYZ0xEZlU0VGNnSjR5Vm8tOG5rTzhuSTNjRGRtWlRIYU5NU2phTWpLdlRMUjczS3QzaDREWThDN3JGeGZIRkxF?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "24/7 Wall St. reports that CNBC’s Jim Cramer said on 14 December, after SpaceX and Tesla ended their merger talks, that “SpaceX was dead right to pass at these prices” and that he’d “much rather own SpaceX for the long haul,” putting Tesla at more than 180 times next year’s earnings estimate versus just over 34 times for SpaceX. It notes Tesla shares were still up about 4% to $375.75 in morning trading on 15 December after EU member states voted to approve Tesla’s Assisted Driving software, although Tesla remains down 16% year to date."
+    },
+    {
+      "id": "media-agn-flight16-double-catch-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T14:19:00Z",
+      "title": "SpaceX prepares for first-ever double rocket catch on Starship Flight 16 - Aerospace Global News",
+      "source": "Aerospace Global News",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQRXBVN1FoTDQxWTI5TjJYQS1NMkJBYWRiM3d3Rm5tYjl6WnFSYzgxandCdkQ1SWR4dGtLaXcxZm5xOUJicDRSZm5Lc01pTEpfTDl5Y0cxcVdSMEwya0VOcVJIR3RIZU9HY043TmFscUxWRW1EZWRzM0xSbS1zSGR2bFhFbkp2akpRWVBvdw?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Aerospace Global News reports that SpaceX is targeting Sunday, 20 December 2026 for Starship Flight 16 from Starbase, pending regulatory approval, and will try to catch both the Super Heavy booster and the Starship upper stage with the launch tower’s arms, which would be a first for an orbital rocket. It says Starship will deploy 24 Starlink V3 satellites, three of them carrying cameras to photograph the heat shield before re-entry, and that SpaceX increased the propellant reserved for the booster’s return after the boostback burn ended early on Flight 15; backup launch days are 21 and 22 December, after which attempts pause until 4 January 2027."
+    },
+    {
+      "id": "media-expressnews-starbase-contractor-osha-fine-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T13:09:23Z",
+      "title": "SpaceX contractor fined over fatal accident at Starbase - San Antonio Express-News",
+      "source": "San Antonio Express-News",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNVHphNDNvSkdCUnl1WUt0NEtlOFpYU1dfRW1KUzdmVlNNVWZHX2c2V0JyX2xham91eVZHdHFYV3JZOWZaM0hXZ1J2OUdPZEd0T0o1LXFETUVBRDY3aHVNaE40TXQ0c2gxUTFMTVpVVlhFTERKSXFaMzA4elRhdmtNd0o3OVo1VDhodUxsdklZcTAydTRaVGxNR2luTVZXbTgtOWlDWjJiRQ?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The San Antonio Express-News reports that OSHA cited SpaceX contractor Delta Fabrication & Machine Inc. for violations linked to the May 15 death of 25-year-old Jose Luis Bautista Jr., who fell 40 to 50 feet to the floor of the Starship Gigabay at Starbase after a beam he was working on fell. OSHA issued three “serious” citations totaling $49,650, which it upheld after Delta contested them, and did not cite SpaceX; the Express-News page itself was paywalled, so these details come from a syndicated copy of the report, which adds that Bautista’s family filed a wrongful-death suit against SpaceX in October."
+    },
+    {
+      "id": "media-reuters-syria-starlink-licence-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T12:41:23Z",
+      "title": "Syria grants Musk's SpaceX licence to provide Starlink internet services, state media reports - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWVuWk94b3FsRGZCY3JGLTZLa2dFT0ZUYjJjczNMQ3hwRU5ReUNLS3Zjb1dWa29jdUNwT3hXQU1OTkFNZUtPT0hCS0lyZVlqU3JlN1FHeG9FMEpNXy1GTVNfQ3Jjb0tvVVNrbmt5cFIwOGR2RXFGZ3dkRFpQVXpsWUdUN3JyYnc2QlBzQkhWeEJCZFRCWHR2QThFb3FBelpHYnkzTWJQeTh3dDdQelhxV3VzS0Y0N2syeWdiQXVQek5Lb1FYWGc?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Reuters reports that Syria’s telecommunications regulator has granted SpaceX a licence to provide Starlink satellite internet services in the country, according to state media on Tuesday, 15 December. The National reports that the agreement was signed in Damascus in the presence of Communications and Technology Minister Abdulsalam Haykal, and quotes the regulator as saying the licence “allows access to broadband internet and expands Syria’s telecoms options.”"
+    },
+    {
+      "id": "media-fool-borrowed-32-billion-ai-chips-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T07:30:02Z",
+      "title": "SpaceX Just Borrowed $32 Billion, and It's Not for Rockets - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQzgtaG5aR3JsR0I3RXZIQ2FNY3BLTk9VMlczaUMyUXZ2ekpDaHp5Z0VhS0Q0WVZqNTEzamZoWGVKTnU3ZDgyMU94N2N6bVN2NXpRVVdtZUw5RmZOUHpBMFJ3eDRnVE00bHVrOVlCV084OGhseFp6REdqY0g3X2JkTWZCREhVZWlTSEhWSUxXUWQzSnU1MjgweW5pMnFuc1F6OWRLUg?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The Motley Fool reports that on 19 November a trust set up to buy Nvidia chips for SpaceX sold $32 billion in bonds, most priced at yields above 8%, under a lease in which an Apollo-managed company will buy up to about $51.3 billion of Nvidia Vera Rubin chip gear and rent it to SpaceX for about five years at an average rate of about 8.28%. It notes SpaceX spent $48.1 billion on capital projects in the first nine months of 2026 against $13.1 billion of operating cash flow, that about 84% of third-quarter capex went to its AI business, and that one AI customer supplied 34.5% of third-quarter revenue."
+    },
     {
       "id": "media-shattered-grok-lawsuits-arkansas-2026-12-15",
       "type": "media",
