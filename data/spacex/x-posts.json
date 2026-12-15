@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T17:00:48+01:00",
+  "updated": "2026-12-15T08:10:13+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,235 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2132729718835425443",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-15T06:49:23.000Z",
+      "text": "Make and manage apps with Grok @Bot https://t.co/qsUL7YQaLt",
+      "summary": "Elon Musk wrote “Make and manage apps with Grok @Bot” while quoting a post saying Grok Bot can now build and deploy apps, with hosting, a database and user sign-in built in. The post went out at 07:49 CET on 15 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 903,
+        "reposts": 104,
+        "replies": 253,
+        "quotes": 20,
+        "bookmarks": 83,
+        "impressions": 398965
+      },
+      "url": "https://x.com/elonmusk/status/2132729718835425443"
+    },
+    {
+      "id": "2132602904376680898",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T22:25:28.000Z",
+      "text": "Next flight will aim to catch both booster &amp; ship https://t.co/DpuIfHEIWC",
+      "summary": "Elon Musk wrote “Next flight will aim to catch both booster & ship” while quoting SpaceX’s post that, one month after the first Starship catch, Flight 16 is targeting launch as early as Sunday, 20 December, pending regulatory approval. The post went out at 23:25 CET on 14 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 23151,
+        "reposts": 2285,
+        "replies": 1321,
+        "quotes": 209,
+        "bookmarks": 493,
+        "impressions": 1285437
+      },
+      "url": "https://x.com/elonmusk/status/2132602904376680898"
+    },
+    {
+      "id": "2132590520517964085",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T21:36:16.000Z",
+      "text": "RT @cb_doge: SpaceX just announced Starship Flight 16 is targeting launch as early as Sunday, December 20, pending regulatory approval.\n\nSp…",
+      "summary": "Elon Musk reposted CB_Doge’s post saying SpaceX announced that Starship Flight 16 is targeting launch as early as Sunday, 20 December, pending regulatory approval, and that SpaceX will try to catch both Super Heavy and Starship at the launch site, which if successful would be the first full recovery of an orbital launch system. The repost went out at 22:36 CET on 14 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 839,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 550889
+      },
+      "url": "https://x.com/elonmusk/status/2132590520517964085"
+    },
+    {
+      "id": "2132557938967601219",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T19:26:48.000Z",
+      "text": "RT @GavinSBaker: Grok seeing dramatically improved loss curves in-line with what we have seen from other labs/models.\n\nA 5-player frontier…",
+      "summary": "Elon Musk reposted Gavin Baker’s post saying Grok is seeing dramatically improved loss curves in line with other labs and models, and that a five-player frontier would be quite a change from most of 2026. The repost went out at 20:26 CET on 14 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 145,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 531134
+      },
+      "url": "https://x.com/elonmusk/status/2132557938967601219"
+    },
+    {
+      "id": "2132557645722583113",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T19:25:38.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX is now shipping Starlink Mini 2 to its first U.S. customers.\n\n• Removable 71Wh battery with up to 4.5 hours o…",
+      "summary": "Elon Musk reposted CB_Doge’s post saying SpaceX is now shipping Starlink Mini 2 to its first U.S. customers, listing a removable 71Wh battery with up to 4.5 hours of connectivity, built-in Wi-Fi 6 covering up to 1,800 sq ft, IP67 dust and water resistance and a 23.1mm thickness. The repost went out at 20:25 CET on 14 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 300,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 513004
+      },
+      "url": "https://x.com/elonmusk/status/2132557645722583113"
+    },
+    {
+      "id": "2132551060375933140",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-14T18:59:28.000Z",
+      "text": "One month since the first Starship catch.\n\nFlight 16 is targeting to launch as early as Sunday, December 20, pending regulatory approval → https://t.co/nMgQ5gsI4K https://t.co/DnW8wezqJb",
+      "summary": "SpaceX posted “One month since the first Starship catch” and said Flight 16 is targeting launch as early as Sunday, 20 December, pending regulatory approval, linking to its mission page. The post went out at 19:59 CET on 14 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11113,
+        "reposts": 1578,
+        "replies": 478,
+        "quotes": 362,
+        "bookmarks": 761,
+        "impressions": 1338782
+      },
+      "url": "https://x.com/SpaceX/status/2132551060375933140"
+    },
+    {
+      "id": "2132520697763439030",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T16:58:49.000Z",
+      "text": "RT @grok: @farzyness Looping = looped transformer architecture.\n\nInstead of running unique layers once per token, the model reuses the same…",
+      "summary": "Elon Musk reposted Grok’s explanation that “looping” means a looped transformer architecture, in which the model reuses the same middle block of layers multiple times per token, adding compute without increasing the parameter count. The post says this is why the 1.8T looped version is expected to beat the already-strong 1.7T, and the repost went out at 17:58 CET on 14 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 102,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 547828
+      },
+      "url": "https://x.com/elonmusk/status/2132520697763439030"
+    },
+    {
+      "id": "2132519013670420525",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T16:52:07.000Z",
+      "text": "RT @veyra0x: NASA commander Butch Wilmore was flying Boeing's $4.2 billion Starliner by hand outside the space station as five thrusters fa…",
+      "summary": "Elon Musk reposted a post recounting how NASA commander Butch Wilmore flew Boeing’s Starliner by hand as thrusters failed on the way to the space station, after which the capsule returned empty and SpaceX brought Wilmore and Suni Williams home on a Crew Dragon on 18 March 2025. The repost went out at 17:52 CET on 14 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1122,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 608525
+      },
+      "url": "https://x.com/elonmusk/status/2132519013670420525"
+    },
+    {
+      "id": "2132518392594915481",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T16:49:39.000Z",
+      "text": "@Mercurion5d @eliebakouch Coming soon",
+      "summary": "Elon Musk replied “Coming soon” to a user who said Grok Bot needs a better voice model because it makes too many mistakes when using voice. The reply went out at 17:49 CET on 14 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1217,
+        "reposts": 50,
+        "replies": 100,
+        "quotes": 16,
+        "bookmarks": 31,
+        "impressions": 87683
+      },
+      "url": "https://x.com/elonmusk/status/2132518392594915481"
+    },
+    {
+      "id": "2132515989602619884",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T16:40:06.000Z",
+      "text": "RT @SpaceX: Cleanup is complete at the Starbase supercomputer campus, where portions of the property had been used for unauthorized dumping…",
+      "summary": "Elon Musk reposted SpaceX’s post saying cleanup is complete at the Starbase supercomputer campus, where about 817 tons of debris, more than 13,900 tires and about 8 tons of scrap metal from decades of unauthorized dumping were removed and sent for disposal or recycling. The repost went out at 17:40 CET on 14 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1827,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 586664
+      },
+      "url": "https://x.com/elonmusk/status/2132515989602619884"
+    },
+    {
+      "id": "2132511126512431471",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-14T16:20:47.000Z",
+      "text": "@eliebakouch 1.7T (not released yet) is our best model so far, beating our 2.5T by a significant margin. \n\n1.8T (looped) will obviously be much better than the 1.7T.",
+      "summary": "Replying to a post comparing training loss curves, Elon Musk wrote that the unreleased 1.7T model is the company’s best so far, beating its 2.5T by a significant margin, and that the looped 1.8T will be much better than the 1.7T. The reply went out at 17:20 CET on 14 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6621,
+        "reposts": 331,
+        "replies": 464,
+        "quotes": 190,
+        "bookmarks": 456,
+        "impressions": 726010
+      },
+      "url": "https://x.com/elonmusk/status/2132511126512431471"
+    },
     {
       "id": "2132503881372356832",
       "username": "elonmusk",

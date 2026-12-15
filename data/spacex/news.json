@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14T16:00:48Z",
+  "updated": "2026-12-15T07:10:13Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,126 @@
     }
   },
   "items": [
+    {
+      "id": "media-shattered-grok-lawsuits-arkansas-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T06:35:59Z",
+      "title": "SpaceX Grok Lawsuits: 20 Cases Go to Arkansas - shattered.io",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNb3ZvWE1Pa29UVEVsaTdhQlN3ODZYLVpsTTRCbmNVaFRLNFVkTVdtcHRMZ0tnSlJEVVhKWWtYNlB4dF9PSHNUVV9zVUR6VUFLSTNsSzJUeDJRMmUxazRHcGdqM2ZJLVY2bUp6aU1ZMnBPQ3FUNzAxMWxsWjYxVmtLQWI4WjBxU280NXl0RQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Shattered.io reports that on 14 December 2026 the U.S. Judicial Panel on Multidistrict Litigation said it will centralize in the Western District of Arkansas the federal lawsuits alleging that Grok generated nonconsensual sexual images of real people, including child sexual abuse material, with SpaceX Super Intelligence Corp. named as the defendant. It notes Reuters counted 20 such lawsuits while a legal-industry report put the number centralized at 13, says no court has proven the allegations, and says the company disputes the claims and argues that users who broke its rules are responsible."
+    },
+    {
+      "id": "media-benzinga-trump-accounts-first-shares-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T06:28:19Z",
+      "title": "Trump Accounts Just Got Their First SpaceX Shares - SpaceX (NASDAQ:SPCX) - Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ293aTI0M2dBbmhVN3l6RGcwdnhpTmwzN2ZRWTE4UlE2X1p5eUZ4OGttTnpMWWdBZFpDZGdwWUdpLURaM1M4V0hVUnlUZUlvSXpCbkdZWVM3RjhrTHRQcVBJZENZZExIS2l1S29iaFp6NFJ5ZVNBdVUwQ2ZOOUhXRVdweVpRdWpOLWpDTG9FQzNmSFFMei1Qb3kwQ2hVcm8tWHBCUXZmU0ZlYzJaYnpiTk1uRjRnbGZsaUt6NUVrODNIa0ZveVp5eVItSmF6YXRrTzlVTENR?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Benzinga reports that the first SpaceX shares, donated by Gwynne and Robert Shotwell, were deposited into roughly two million individual Trump Accounts, according to a Monday post by the official Trump Accounts account that Treasury Secretary Scott Bessent quoted while calling it the first of many publicly traded stock contributions. It recalls that SpaceX said last month it would donate one newly issued Class A share to every active Trump Account and that Musk said he would match it, and that 70 million accounts have been created, 28 million of them holding over $10 billion in contributions."
+    },
+    {
+      "id": "media-ookla-starlink-mobile-satellite-height-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T06:04:44Z",
+      "title": "A Satellite’s Height in the Sky Shapes Phone Service on Starlink Mobile and AST SpaceMobile - Ookla",
+      "source": "Ookla",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5rbmZWYmgwNWtTVVBGTWRCV3ZFZms3MEFnQzBUNm1ldnEwQTlVcHZFZkF2cFRiTzNvU1hhd0Z1d1VhXy1kNjNKaUJMMThwTkdSVzJsdXJJX2hVVktfdGxKX0lBZkFfcXdpMGxYZlhSTHFKV01RZU5LcU53c1Fldw?oc=5",
+      "snippet": "",
+      "topics": [
+        "Direct-to-cell"
+      ],
+      "summary": "Ookla’s study of Starlink Mobile, SpaceX’s direct-to-device service, finds that a phone’s connection is more likely to drop, and harder to start, when its serving satellite is low in the sky or when other satellites are higher. In U.S. drive tests on T-Mobile, 14% of open connections dropped in a recurring one-second window when the phone’s own satellite would be highest 15 seconds later, versus 50% when one other satellite would be higher and 74% when two or more would be, and first connection attempts succeeded 94% of the time with the satellite above 40 degrees but 10% at 15 to 25 degrees."
+    },
+    {
+      "id": "media-yahoo-schmidt-relativity-amazon-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T04:30:00Z",
+      "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQYWl0NHRHQXowQkxnaXFINS1fSXlzZnd3azNRMFN5WTc3aTQzcEpRTTVTa1ItLXJoNGd1bmlaWC1BSGU5bVM1djFKQk5wYXpCem84TkxzcmpHSXM3VjM4aE4zemZKa19zS2N3ZmNRRDRvamM5ZHlnSFpRRmJRM2tKdTIxSmFJeTVNNEVMRmV2YnhBVHhBb19RdW9n?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Benzinga, via Yahoo Finance, reports that Amazon ordered 28 launches from Relativity Space, the rocket maker controlled by former Google CEO Eric Schmidt, with options for dozens more, all on the Terran R rocket that has not yet flown and is targeting a first launch in mid-2027. It frames Relativity, which it says has more than $7 billion in customer orders, as new competition for SpaceX as Amazon races to launch its Amazon Leo satellites before an FCC deadline of July 2029, while noting Amazon’s next batch of satellites is still scheduled to fly on a SpaceX rocket on 19 December."
+    },
+    {
+      "id": "media-yahoo-shotwell-trump-accounts-flight16-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T04:08:00Z",
+      "title": "SpaceX’s Gwynne Shotwell Joins Elon Musk In Stock Gift To Trump Accounts – Starship Flight 16 Targets Sunday Launch - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcFlFR2IxMGxzSHVmZExZajhERVEyRUd0MWplRzBCSkJDcjZ2dzVyV3hPSGpoWlVGUkFhWUQ1VjI2NlVtVkFaZnR2cS1wLUhOemNTZ1ZLTmxrRVgtSjVOdXZPZ2RNX3hQLXdaTWZicGtpdG81Mkk4M3lNTGx1V0FRemxpSGdzVUZjOGpZNVlyU2NyeXJ0SUx3RnNjYWtkTVk?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Stocktwits, via Yahoo Finance, reports that SpaceX shares donated by Gwynne and Robert Shotwell are set to reach roughly two million Trump Accounts, and that SpaceX is preparing to launch Starship Flight 16 as soon as 20 December, pending regulatory approval. It says the 75-minute window opens at 3:00 p.m. CT, with further attempts targeted for 21 and 22 December before resuming on 4 January 2027 if needed, and that SpaceX plans to try to catch both Starship and the Super Heavy booster, while Wells Fargo cut its price target to $240 from $274 and Goldman Sachs kept a Buy rating and $245 target."
+    },
+    {
+      "id": "media-fxempire-spcx-bullish-breakout-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T03:54:15Z",
+      "title": "Space Exploration (SPCX) Price Forecast: Bullish Breakout Signals Emerging Recovery - FXEmpire",
+      "source": "FXEmpire",
+      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNaWJlOFoyaWc4ODVnSVVvMmwzSFBSZDZkMkxkY2thVWlRaENJWGVzMGpRUmpnTnd4NUFaLU5jRzBlbUd0RmNPYkJDSkpzS043ZnNIUWFYTVRBeU5RZTRKajk1enJmVWo1Y3dzQktaVUlDRzdKSzZZMENMS0I4UXJpb285Z2VGc1pzLTdjM2hkZWdvOVFudVhrTHV3NFJnRy1WVDhSSnpSQ1h6eUZGWHFNLXFGZWwtWFlud0NpQjVIOEJwMmJWcC1BNXdoYw?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "FXEmpire analyst Bruce Powers writes that SPCX is showing early signs of a recovery, trading above the anchored volume-weighted average price lines drawn from the swing highs and lows since its June IPO, after an inverse head-and-shoulders pattern broke to the upside last Thursday. He says Monday’s advance reached a seven-week high of $148.83 on volume that spiked to a 34-day high, and that a sustained move above a falling trendline would target the October high of $176.42, then about $199.79, and then the record high of $225.64, with support near $140.76 and $136.60."
+    },
+    {
+      "id": "media-broadbandbreakfast-starlink-baseline-prices-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T01:28:11Z",
+      "title": "SpaceX Raised Some Baseline Prices in Recent Months: Report - Broadband Breakfast",
+      "source": "Broadband Breakfast",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQSFlGWUUzQ0ZjeWtiV0Q1VWJLWEN1YUh4TUp0dlRTR3FiamlrY3JSTzBTVm9fa0xKeHFFRFFJQ2FpSVNEUjAwQldwZGR5U2hYSk1uR3BEYnNLMDRhZTZNV2Y2Tm5EQW8zcTViSGozOWxsSUd6Q05OUUJvVm9lY2JfZHdRSk1pTHUxOXNCbHdyYWhRSnA5?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Broadband Breakfast reports that Virginia Tech researchers found that since SpaceX introduced dynamic pricing on Starlink broadband plans in October, baseline prices for new customers have risen at nearly 36 million U.S. locations and fallen at more than 3.5 million. It says about 33% of the roughly 446,000 SpaceX BEAD grant locations the researchers could verify were offered service at elevated prices, that researcher Shaddi Hasan said price differences did not correlate with local competition, and that SpaceX did not immediately respond to a request for comment."
+    },
+    {
+      "id": "media-ars-flight16-meco-earlier-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T21:28:02Z",
+      "title": "SpaceX’s next Starship flight will shut main engines down 1 second earlier - Ars Technica",
+      "source": "Ars Technica",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYk54c3YzMjRmQUpyTzAwN2VXeFBoUm1JTG5FTy1kVmlfRmg4dFBUTVVyajVsMURHT1g4VDhLbVpYNUZYNmRvX3dxREh4UUxLdFdmVVo5MWNKZkVGTlZwdDNsNW1RWXlraXBKenhVcWN3dlJvRkVfNkhHcVBEX05UejYyTVNkMUZjQU1GQlQwWGJKc1hsVkYyV3NFWm93Yk5YNDV2NU5Rck01VnF6WjJfdA?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Ars Technica reports that SpaceX is targeting Starship Flight 16 for as early as Sunday, 20 December, pending regulatory approval, and that the booster’s main engines will shut down one second earlier than on Flight 15, at 2 minutes 18 seconds, so more propellant is left for the boostback and landing burns. It says Flight 15’s Super Heavy boostback burn ended early because of low fuel and the booster was diverted to an offshore landing, and that Flight 16 will carry 24 Starlink V3 satellites, two fewer than the previous two Starship flights, with backup launch days on 21 and 22 December and further attempts from 4 January."
+    },
+    {
+      "id": "media-247wallst-wells-fargo-target-240-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T18:52:00Z",
+      "title": "Wells Fargo's Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities - 24/7 Wall St.",
+      "source": "24/7 Wall St.",
+      "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxQcFhKakJGcnk4aWpLdTMtYmJfdU9menRuZlU3eWt3eEFZcE03X3ZuUmJ3WmNGa0g2aFhCWWphUWlPeVhsWGlzdWtuX2dhX3gzaFZxelR6WDBuSkpBcWZaUUFwNzI3UDY4RWE5LTY0RFA3NGFNREdseGtfcm9OXzdtb2g3c0NuT2FNUlVIeXp6bWppNUk1MzFXcmZkcXBBUkZHY3l3YkdmNzBVUjluX1o4NWtGVUJIRi1yczBDSHo5YkFuY0JyV0VFVEcyZDN3SUw2bjAxMWljdXozczNZVGZ2YnBrQTVqeFFYYmQ3cFFURl9FMnFpUTlZbURQMS1rVERCUDVxclJpcjdPRTkxd2c0VE8ydTNPS2h0QjFJVw?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "24/7 Wall St reports that Wells Fargo analyst Ken Gawrelski cut his SpaceX price target to $240 from $274 on 14 December while keeping an Overweight rating, as SPCX traded around $147, up about 2% on the day and 11% over the week. It says Goldman Sachs kept its Buy rating and $245 target and sees potential multi-trillion-dollar market opportunities over a five-plus-year horizon, and that SpaceX’s connectivity revenue, including Starlink, rose 69% to $5.25 billion in the third quarter."
+    },
     {
       "id": "media-guardian-boca-chica-hearing-2026-12-14",
       "type": "media",
