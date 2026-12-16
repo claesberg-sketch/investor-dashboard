@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T16:08:28Z",
+  "updated": "2026-12-16T07:00:43Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,116 @@
     }
   },
   "items": [
+    {
+      "id": "media-reuters-massey-small-fire-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T03:16:33Z",
+      "title": "SpaceX reports small fire at Starbase test site in Texas, none injured - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQVnBtMzByLUtEeUl5eDZ1NURRUlgxeFdOdEJqUldSNDVZVDlkbEFUNkpneUE4aHU4bW1INHRkNnliZF96SFBsZW9IV01EY1BBbWVWeDY4bnN1M0wxaDJnalY0YkZqWVBFcFNBaWEtamd2dTVVU05QcTJuN042RGpoMjdlRFJXNkpFdzhQOHV3YjFoS1p3WjRGaXF5cXpCSzg1Z3JwNzRuR2NsTXhhRjBhUnYwUVpzQlQyRURzc0g1MA?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Reuters reports that SpaceX said there was a small fire at the Massey’s test site at Starbase in Texas on Tuesday evening, 15 December, that was unrelated to the Starship vehicle or the test being conducted. SpaceX said the fire had been extinguished and that there were no injuries and no danger to the public; the Reuters page itself could not be fetched, so these details come from SRN News’s syndicated copy of the Reuters report."
+    },
+    {
+      "id": "media-nypost-musk-trump-accounts-spacex-shares-update-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T02:01:56Z",
+      "title": "Elon Musk gives update on SpaceX Trump account shares — here’s how to sign your kids up - New York Post",
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPQmZQVEt2OGdXV1JyQVVyRUlpS0tXWE91RHN1U09OTFlxUUlHOThGM01LNHNoakNhVm15SC1WdG9nYTR1c3JIWjg2NzBWNDdqWDVrZWpZMkVQWXdlZEdva1I5S25hR0lnVVFRemdQZDVka05aZUg1QnhJeG04WEwxYUtVcW5YZWR1T2g0SXZrN2xwS01uVzd2Y3RCNXJ0T2RoNXhsek9IVG1rUzI0cWNDYS1OYWVMYVJrb3I2d29yQ0RmQQ?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The New York Post reports that Elon Musk wrote on X that he is “hoping to start distributing @SpaceX shares to kids in America this week” and urged parents to sign up their children as soon as possible, and it explains how parents can claim and activate a Trump Account through the Trump app, TrumpAccounts.gov or IRS Form 4547. It notes Trump Accounts are Treasury-run, tax-advantaged investment accounts for U.S. citizens under 18, that the administration offers a one-time $1,000 seed contribution for eligible children born from 2025 to 2028, and that nearly 70 million accounts had been created with deposits past $9 billion as of early December, according to the White House."
+    },
+    {
+      "id": "media-techradar-starlink-mini-irgc-vehicle-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T01:21:03Z",
+      "title": "Starlink Mini spotted inside an Iranian Revolutionary Guard vehicle - TechRadar",
+      "source": "TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQS2pwV1l6WVF1cV9vMWFiUVFaZVlkNWIxZUhEa2RCcm9LRXY1NVpTYUp4bkZXcDVOVk9VelVYWGN2SDJRUDFnVld1bkhzN1NYbnJrNVhOMnJKMnlnWTVCb0tFOWgyWEdsSWg4Q1lvOHN1QWR6Sm5IR2RoUGxGUnlGYzZndVMySXV1WkNNMzAtaG9vZW1lQjNmdWNIam1TbmN0cjVkTF9LbEdiR2hBeEY2SUZYd294RGt3T0wxRzUtemM4VTg5Tk1aX01KX3hWdTFuOWpiTTU1ZkxlR0JpTlA5REk4TnByNkkxMEZ2djF2YTZCSzA5T0t0YTd6blc2dG5ONVhsWEFjcXQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "TechRadar reports that French journalists examined an image posted on 4 December on a Telegram channel linked to Iran’s Revolutionary Guard Corps, which three specialists identified as showing a SpaceX Starlink Mini inside an IRGC vehicle, and that the image was removed about four hours later. It says the Wall Street Journal reported in February 2026 that the U.S. State Department arranged delivery of about 7,000 Starlink terminals to help Iranian protesters, notes the image does not show whether the device was active, and recalls that SpaceX called a 28 November Washington Post report that Iranian forces used Starlink “grossly inaccurate.”"
+    },
+    {
+      "id": "media-sfn-ussf491-sdn-backbone-preview-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T00:40:49Z",
+      "title": "Live coverage: SpaceX Falcon to launch data satellites for the U.S. Space Force - Spaceflight Now",
+      "source": "Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNclpOd0tPSkpQWTczei1JRDMtVlctS0FLUVl0enNmOXVDZU05QnFHdkNVOUlTY3J3bV8ybS1nNzZ6dzdkRW9VcUMzQjFzYjl4UVpUVUVDRTFsWk1fR3Nmdk9nNnlIQjZMeVBmZl9EMGp0dURyN0hFdUtiZWRySExMRGdNV1RZMzlRazQ3anQta2NrazRNbUFRQ01zYi1HNm5kWXdwODcwWGRTMTJSeHlFeUxWREhuU2M?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Spaceflight Now reports that SpaceX is preparing to launch Falcon 9 booster B1093 on its 19th flight, carrying satellites for the U.S. Space Force’s Space Data Network (SDN) Backbone, on the USSF-491 mission from SLC-4E at Vandenberg during a four-hour window opening at 6:21 p.m. PST on 16 December (03:21 CET on 17 December), with a droneship landing planned on Of Course I Still Love You. It notes the Space Force awarded SpaceX a $2.29 billion contract on 26 May to build the laser-linked SDN Backbone satellites, with prototype capability by the end of 2027, and that Air Force Secretary Troy Meink said on 9 December the network is nearing regional coverage and expects global coverage by mid-2027."
+    },
+    {
+      "id": "media-stocktwits-faa-clears-flight16-dual-catch-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T22:56:30Z",
+      "title": "SPCX Stock Edges Higher As FAA Clears Starship Flight 16 Dual-Catch Attempt Later This Month - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQcGRwRjRYUHFsUjY3WnhPMUl3Uk9rLTBYVU8xUVJ2cnlPMUpwUl9UV3NYNXlLTmV0dzk3M08yRWhkeENxLWhDMlU1YmFMZDMwZ2FJX1lDeTJDa2h1djZIMHZkWHVBMjg2bk5zWldXMnN5ZXVqMlRqWW40UV9lZFB4RFFSM2lFTGpjMzdDdDloRFA4MHNTdzZF?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Stocktwits, via Yahoo Finance, reports that the FAA issued an updated licence, authorised on Monday and made public on Tuesday, 15 December, allowing a single Starship-Super Heavy launch for Flight 16 and reentries back to the Boca Chica launch site for tower-catch attempts by both stages, clearing the way for a planned 20 December launch that will try the first dual catch. It says SPCX closed 1.6% higher on Tuesday and traded around $149, above its $135 IPO price, and that Flight 16 will deploy 24 Starlink V3 satellites, with SpaceX having increased the booster’s propellant reserves after the Flight 15 boostback burn ended early."
+    },
+    {
+      "id": "media-fortune-southaven-64-foot-noise-wall-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T22:14:00Z",
+      "title": "SpaceX will build a barrier taller than the Great Wall of China to address data center noise - Fortune",
+      "source": "Fortune",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNMjl3QXdINm4zY1FUb3p4aGJMV1dGQmh3LUxKcnhtVl9SMFlwMWNxWWJETy02MlZnNlZZcG44cXRfOG84UUJRODNZcXZGNDFYWV9maVJYYjhDY2g5N1pVVmZvbkNKN1hsRExVQlNaaXlPN2lreFFHSEk0YUZIdkd4U2RjVTJkZGR1Ym9RTWprRUQzSlJiZ1VhNmVKUlNOc3N3UVFIZkNVVk1fc0JxWXhEUE5WZHpyUHk0bS0tV1VGRWZySEJWSlJURThaQ2ZlTDJtdnhCTUllVjdIYmNC?oc=5",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Fortune reports that Southaven, Mississippi mayor Darren Musselwhite said at a 1 December Board of Aldermen meeting that SpaceX engineers are designing a 64-foot barrier, about 1.4 times the height of the tallest sections of the Great Wall of China, around the power plant that feeds the Colossus II data centres, and that it should be working by the end of January 2027. It says residents have complained about noise since last year and three filed a class action in June, and that the mayor said SpaceX agreed to buy one gigawatt of power from the Tennessee Valley Authority so it can cut the site’s gas turbines from 45 on 30 November to 12 by the end of December."
+    },
+    {
+      "id": "media-telecompetitor-minnesota-nebraska-bead-rebid-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T19:10:00Z",
+      "title": "Minnesota and Nebraska reject model agreement, reopen BEAD bidding for SpaceX locations - Telecompetitor",
+      "source": "Telecompetitor",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNZUdSc01xbjIxOGVtVjd0TmhxQWdwNXl2T2k1ME40TDNrMmZMWnlHcmhnS2ZFck1nOW9hQWl1cnk4dE8wQnd1bTBTX2VxVG9mNzZEOG9rNHp6WGZLaVpSU0N3SnVLRVlCdXVad2wwOGFZZ3lWMHhhQlFldW1OdlN1NVRLM0stTl9ZdExHODV3SWNiQ2RDa3g3YnFCcXRmT2NqSnpJZGdkbDNnV1Z2TkJCWV93N0xyN1plaHc?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Telecompetitor, citing Communications Daily, reports that Minnesota and Nebraska will reopen BEAD bidding for locations initially won by SpaceX rather than adopt the NTIA model agreement, under which companies would serve locations without federal funding but with reduced state oversight. It says a SpaceX vice president argued its satellites are robust enough to meet BEAD requirements and that SpaceX would not seek subsidies for infrastructure it had already built, while experts suggested SpaceX wanted to forestall future competitors, and recalls that Policyband said in November Starlink would forgo about $636 million in BEAD support."
+    },
+    {
+      "id": "media-fool-ending-2026-near-ipo-price-buy-range-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T18:15:01Z",
+      "title": "SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027. - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1hpZ3dwVkJscFFuUlpsWUdJRFVITDNHMWhuQUt2RUU1MlNoRVBRVDRjejRodG5QV1ZNQTBkRFVfOW5HWWxHamFyTDEwVzVfeGg5ZmxvRERNdDFrRlRGeGZrLXA0SnU2UXdJaGFtYUMxRnlPazhCcy1sZDk5SEp2X3QzQy1wYWhYX3JXZ3lHTEI5OWU4cnNXdEt2UzBfQnAzdFE1YS1tNGZZQklxMThTU1NFdUNFWjBBeUt3SXFtOVRUZkZkbExrbkFuaFZZSHRiTGc?oc=5",
+      "snippet": "",
+      "topics": [
+        "IPO"
+      ],
+      "summary": "Motley Fool analyst Leo Sun writes that SpaceX, which went public at $135 on 12 June and closed at a record $201.80 four days later, now trades at about $148, and he considers it worth accumulating between $135 and $150 per share. He notes revenue rose 97.5% year over year to $27.08 billion in the first nine months of 2026, led by SI (up 380.2%) and Connectivity (up 56.8%), but says the stock trades at nearly 470 times the $0.32 full-year EPS analysts expect and that planned 2026 capex of $83–88 billion could weigh on it if interest rates keep rising."
+    },
     {
       "id": "media-satnews-sband-d2d-global-access-2026-12-15",
       "type": "media",

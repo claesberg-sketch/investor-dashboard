@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15T08:10:13+01:00",
+  "updated": "2026-12-16T08:00:43+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,128 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2133085698974797857",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-16T06:23:56.000Z",
+      "text": "Goldman Sachs forecasts $spcx space Ai domination https://t.co/1IfYSe3oTd",
+      "summary": "Brian Wang wrote “Goldman Sachs forecasts $spcx space Ai domination” while quoting a post saying Goldman Sachs forecasts orbital infrastructure will be 96% of SI spend by 2031, compared with 48% in 2029. The quoted post also said SpaceX’s capex per MW is expected to fall from $37.59 million per MW in 2026 to $16.7 million per MW in 2031; the post went out at 07:23 CET on 16 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 17,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 4,
+        "impressions": 757
+      },
+      "url": "https://x.com/nextbigfuture/status/2133085698974797857"
+    },
+    {
+      "id": "2133052499057869247",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-16T04:12:00.000Z",
+      "text": "Small fire at spacex but not starship https://t.co/4lNWq8zbiK",
+      "summary": "Brian Wang wrote “Small fire at spacex but not starship” while quoting SpaceX’s statement that the small fire at the Massey’s test site at Starbase was unrelated to the Starship vehicle or the test being conducted, and that there were no injuries and no danger to the public. The post went out at 05:12 CET on 16 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 28,
+        "reposts": 2,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 1850
+      },
+      "url": "https://x.com/nextbigfuture/status/2133052499057869247"
+    },
+    {
+      "id": "2133033120706216370",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-16T02:55:00.000Z",
+      "text": "This evening we had a small fire at the Massey’s test site at Starbase that was unrelated to the Starship vehicle or the test being conducted. Starbase and Brownsville fire departments responded and quickly extinguished the fire. There were no injuries and no danger to the public.",
+      "summary": "Replying to @StarshipGazer’s post about a fire at Starbase’s Massey’s test site, where Starship 45 was undergoing cryogenic testing, SpaceX said there was a small fire that evening that was unrelated to the Starship vehicle or the test being conducted. It said the Starbase and Brownsville fire departments quickly extinguished the fire and that there were no injuries and no danger to the public; the reply went out at 03:55 CET on 16 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5467,
+        "reposts": 478,
+        "replies": 153,
+        "quotes": 71,
+        "bookmarks": 151,
+        "impressions": 135194
+      },
+      "url": "https://x.com/SpaceX/status/2133033120706216370"
+    },
+    {
+      "id": "2132974736019964273",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-15T23:03:00.000Z",
+      "text": "Important to give kids a stake in the future",
+      "summary": "Replying to his own post about hoping to start distributing SpaceX shares to kids in America this week, Elon Musk wrote “Important to give kids a stake in the future.” The reply went out at 00:03 CET on 16 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 8491,
+        "reposts": 581,
+        "replies": 673,
+        "quotes": 68,
+        "bookmarks": 149,
+        "impressions": 429641
+      },
+      "url": "https://x.com/elonmusk/status/2132974736019964273"
+    },
+    {
+      "id": "2132974018571681861",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-15T23:00:09.000Z",
+      "text": "Grok @Bot upgrades https://t.co/1439M4arwO",
+      "summary": "Elon Musk wrote “Grok Bot upgrades” while quoting @bot’s post saying Grok Bot usage now goes much further because routines are turned into repeatable scripts using code mode, and that routines now run twice as fast and use 30% fewer tokens on complex tasks. The post went out at 00:00 CET on 16 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7020,
+        "reposts": 554,
+        "replies": 778,
+        "quotes": 70,
+        "bookmarks": 525,
+        "impressions": 1108332
+      },
+      "url": "https://x.com/elonmusk/status/2132974018571681861"
+    },
+    {
+      "id": "2132973758302548014",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-15T22:59:07.000Z",
+      "text": "Hoping to start distributing @SpaceX shares to kids in America this week. \n\nMake sure to sign up your child as soon as possible!\n\nhttps://t.co/imnop8x2Mr",
+      "summary": "Elon Musk wrote that he is “hoping to start distributing @SpaceX shares to kids in America this week” and urged parents to “make sure to sign up your child as soon as possible,” linking to the Trump Accounts app from the U.S. Treasury. The post went out at 23:59 CET on 15 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 76902,
+        "reposts": 8274,
+        "replies": 4262,
+        "quotes": 719,
+        "bookmarks": 4715,
+        "impressions": 4645066
+      },
+      "url": "https://x.com/elonmusk/status/2132973758302548014"
+    },
     {
       "id": "2132729718835425443",
       "username": "elonmusk",
