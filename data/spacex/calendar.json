@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-16",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -104,6 +104,19 @@
    ]
   },
   {
+   "id": "ussf491",
+   "date": "2026-12-16",
+   "dateLabel": "16 Dec 2026 (21:21 ET / 17 Dec 03:21 CET window opens)",
+   "type": "launch",
+   "title": "Falcon 9 — USSF-491",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). SpaceX’s USSF-491 mission page says it is targeting Wednesday, 16 Dec 2026, with a four-hour window opening at 6:21 p.m. PT (21:21 ET, 03:21 CET on 17 Dec); backup Thursday, 17 Dec at 6:07 p.m. PT. Subject to change.",
+   "source": "SpaceX USSF-491 mission page, checked 16 Dec 2026",
+   "url": "https://www.spacex.com/launches/ussf491",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
    "id": "lf04",
    "date": "2026-12-19",
    "dateLabel": "19 Dec 2026 (03:53–06:18 ET window)",
@@ -119,12 +132,12 @@
   {
    "id": "f16",
    "date": "2026-12-20",
-   "dateLabel": "NET 20 Dec 2026 (tentative)",
+   "dateLabel": "NET 20 Dec 2026 (16:00–17:15 ET window)",
    "type": "launch",
-   "title": "Starship Flight 16 — NET 20 Dec (tentative)",
-   "detail": "Updated FAA airspace notices (read 11 Dec 2026) moved the earliest (NET) target from 16 Dec to 20 Dec 2026; an Indian Ocean notice (A0119/26) reserves re-entry/splashdown airspace from 20 Dec with backup days to 26 Dec. Booster 23 completed a full-duration static fire on 11 Dec. SpaceX has announced no date or window; it could slip.",
-   "source": "The Space Road, updated 14 Dec 2026 (citing FAA airspace notices); unconfirmed",
-   "url": "https://teslanorth.com/2026/12/03/starship-flight-16-december-16-target/",
+   "title": "Starship Flight 16 — NET 20 Dec, pending regulatory approval",
+   "detail": "Starbase, Texas (Pad 2). SpaceX announced on Monday, 14 Dec 2026 that Flight 16 is preparing to launch as soon as Sunday, 20 Dec 2026, pending regulatory approval, with a 75-minute window opening at 3:00 p.m. CT (16:00 ET, 22:00 CET). SpaceX is targeting launch attempts on 20, 21 and 22 Dec, and would otherwise stand down and resume attempts on 4 Jan 2027. The flight will try to catch both the Super Heavy booster and the Starship upper stage at the launch site, and will deploy 24 Starlink V3 satellites. Spaceflight Now and NASASpaceflight reported on 15 Dec 2026 that the FAA had issued an updated Starship launch licence effective 14 Dec 2026; SpaceX’s mission page, checked 16 Dec, still says pending regulatory approval.",
+   "source": "SpaceX Starship Flight 16 mission page, checked 16 Dec 2026; FAA licence reported by Spaceflight Now and NASASpaceflight, 15 Dec 2026",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
    "tentative": true,
    "topics": [
     "Starship"
