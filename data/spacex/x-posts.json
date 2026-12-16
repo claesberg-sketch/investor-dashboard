@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T08:00:43+01:00",
+  "updated": "2026-12-16T17:06:13+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,130 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2133231427001167943",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T16:03:00.000Z",
+      "text": "True https://t.co/YkAnfZKf7v",
+      "summary": "Elon Musk wrote “True” while quoting a Fireside Alpha post in which biographer Walter Isaacson describes how, on the day Twitter’s board voted to sell the company to Musk, Musk flew from San Jose to Boca Chica and spent two hours with about 15 engineers focused on the Raptor engine’s heat shield. Isaacson says Musk examined whether the shield had to be as long, whether all of them were needed and whether stainless steel or Inconel was best for some components, and that this focus is why Raptor now gets Starship into orbit; the post went out at 17:03 CET on 16 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 154,
+        "reposts": 28,
+        "replies": 32,
+        "quotes": 0,
+        "bookmarks": 8,
+        "impressions": 27239
+      },
+      "url": "https://x.com/elonmusk/status/2133231427001167943"
+    },
+    {
+      "id": "2133230161286049800",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T15:57:58.000Z",
+      "text": "Agents will drive communication bandwidth requirements up by >1000X. Bodes well for Starlink. https://t.co/1bnFz4N4fd",
+      "summary": "Elon Musk wrote that AI agents will drive communication bandwidth requirements up by more than 1,000 times and that this “bodes well for Starlink,” while quoting an Anthropic post about how teams of agents are changing research at Anthropic. The quoted post says the hours worked by AI agents at Anthropic have increased around 500-fold since late 2025 and that its median researcher works with up to 10 agents at once; Musk’s post went out at 16:57 CET on 16 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1181,
+        "reposts": 157,
+        "replies": 247,
+        "quotes": 15,
+        "bookmarks": 63,
+        "impressions": 391240
+      },
+      "url": "https://x.com/elonmusk/status/2133230161286049800"
+    },
+    {
+      "id": "2133229690563493996",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T15:56:06.000Z",
+      "text": "RT @mattyp: TUI Tip: Grok Build supports /goal\n\nUse it to give concrete outcomes for your agents to work towards https://t.co/vCsMN8Hd9V",
+      "summary": "Elon Musk reposted Matt Palmer’s tip that Grok Build supports a /goal command. Palmer said the command can be used to give concrete outcomes for agents to work towards; the repost went out at 16:56 CET on 16 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 53,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 303747
+      },
+      "url": "https://x.com/elonmusk/status/2133229690563493996"
+    },
+    {
+      "id": "2133228421266522448",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T15:51:03.000Z",
+      "text": "Cool https://t.co/Us1sx1R4nw",
+      "summary": "Elon Musk wrote “Cool” while quoting a post saying that anyone who needs a specific model for a Grok Bot task can ask their Bot to use that model in Grok Build. The quoted post added that Bots can orchestrate swarms of agents in end-to-end Grok Build projects that get better as they are used; Musk’s post went out at 16:51 CET on 16 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 978,
+        "reposts": 100,
+        "replies": 223,
+        "quotes": 13,
+        "bookmarks": 95,
+        "impressions": 390287
+      },
+      "url": "https://x.com/elonmusk/status/2133228421266522448"
+    },
+    {
+      "id": "2133138587227136466",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T09:54:05.000Z",
+      "text": "RT @altcap: Make sure you get your kid’s @SpaceX shares for Christmas!  You must claim your child’s acct - it is already open - just verify your name & get investing for their future!  Every child deserves to be an owner in America! 🎄❤️🚀 https://t.co/Ul2VKl6LaT",
+      "summary": "Elon Musk reposted Brad Gerstner’s post urging parents to make sure they get their child’s SpaceX shares for Christmas. Gerstner wrote that parents must claim their child’s account, which is already open, by verifying their name, and that every child deserves to be an owner in America; the repost went out at 10:54 CET on 16 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 216,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 474147
+      },
+      "url": "https://x.com/elonmusk/status/2133138587227136466"
+    },
+    {
+      "id": "2133128893729317371",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T09:15:34.000Z",
+      "text": "RT @PairedWith_P7: I'm living proof.\n\nUsing my @neuralink implant, I asked Grok Bot for an app to control my bed. It built one, and I moved my bed with my mind for the first time.\n\nThen it built me a smart home command center.\n\nALS took my hands. AI is giving me my independence back. https://t.co/q4HPIy8rA1",
+      "summary": "Elon Musk reposted a post by Neuralink user Jake Schneider, who has ALS, saying he used his Neuralink implant to ask Grok Bot for an app to control his bed, and that it built one so he could move his bed with his mind for the first time. Schneider added that it then built him a smart home command centre and wrote that ALS took his hands but AI is giving him his independence back; the repost went out at 10:15 CET on 16 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 778,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 545183
+      },
+      "url": "https://x.com/elonmusk/status/2133128893729317371"
+    },
     {
       "id": "2133085698974797857",
       "username": "nextbigfuture",

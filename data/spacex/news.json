@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:00:43Z",
+  "updated": "2026-12-16T16:06:35Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,87 @@
     }
   },
   "items": [
+    {
+      "id": "media-lightreading-flight16-double-catch-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T14:01:26Z",
+      "title": "SpaceX targets historic rocket recovery on next Starship flight - Light Reading",
+      "source": "Light Reading",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxObjVpR0pNT2xsM1J4bVRpWDlTVHhFRUJSdU1xT1E4V0N1Ni1XN2QxSXVTNGdsRU1HMGw2YkVjOWRDaE1LZ1JlbnY1aTNSTGJsa0h6bHZ1Q1dTQWU4aVJJMWtPdUZRY3MxTDdQSUNMVE9USW80bU12NkxEbUw1R3JEbE1Sb2dUbEduMWExNjlGYVVjNkExcFRQUTdmanVZQlROX2pSQQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Starlink"
+      ],
+      "summary": "Light Reading reports that SpaceX plans to launch Starship Flight 16 as early as Sunday, 20 December, and will try to catch and recover both the Super Heavy booster and the Ship at its Texas launch tower, which SpaceX says would mark the first full recovery of an orbital launch system if successful. It says the flight aims to deploy 24 Starlink V3 satellites, bringing Starlink’s total deployed V3s to 76, within a 75-minute window opening at 3 p.m. CT on 20 December (pending regulatory approval), with backup opportunities on 21 and 22 December and 4 January 2027."
+    },
+    {
+      "id": "media-barrons-spcx-150-seven-day-streak-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:15:49Z",
+      "title": "SpaceX Stock Is at $150 Again and On Track for a 7-Day Win Streak - Barron's",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQOHBtb0lFcC1RQVZ5bUltMXp3VTlsamZKYnA1YkZzbVVHVTZvU3prdEFyTjBNUzhGYkU1YjhSU3RiRTVldDdLSUxJVVVzRlhpSW5ZTkRJYTU0aml6WWZnQlFFYUR1Q3g1akxUbnE3T0FmZ1Q1UXJ1U3ZVWFlPeTlCZA?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Barron’s, in an article by Al Root, reports that SpaceX stock is back at $150 and is on track for a seven-day winning streak. The only visible line says that anyone doubting the potential Tesla merger with SpaceX weighed on the shares of the aerospace and AI company should look at the chart; the rest of the article is behind a paywall and could not be read."
+    },
+    {
+      "id": "media-spacenews-groups-congress-orbital-data-centers-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T13:00:00Z",
+      "title": "Public interest groups call on incoming Congress to overturn SpaceX orbital data center approval - SpaceNews",
+      "source": "SpaceNews",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNzhVY0g5Uk5hRVFXOWdTVFFHTkV1UTZQbWlWRnhCbi1WTkZhR2VxT1dRbXV0MXEwaElubEFiMkVVX3phdGdTQ1ZfTElOaC1TeE1rbFlJY3hyOTBnTFJhdzc5aTFSU01lMTEtaDBXcERfZjZLbFpkcGNFWG1GWG9Tam5lSHVWOW1VQlhlOUtxVUUzcXNwdUVDMGZuTkVkVU9xN05ETm56eC12UHVlT0JUcmNPSmZTWVItTkI0?oc=5",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "SpaceNews reports that public interest groups have called on the incoming U.S. Congress to overturn SpaceX’s approval to deploy one million orbital data centres, which the Federal Communications Commission granted weeks after Democrats won control of both chambers. The rest of the article is behind a registration wall, so only its opening paragraph could be read."
+    },
+    {
+      "id": "media-cnbc-four-states-sue-ai-spacex-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:25:32Z",
+      "title": "Anthropic, OpenAI, Meta, SpaceX, Alphabet sued by four states over safety concerns - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcnhpS2VGdDFJbTRmY2pmTUtBQmZGVnYtUEZWZWNyZUJ4MGxxQTVLUGt3RXdxa0JIOEJTUS1IRFBteFZnck1yQ2lnbHZpa01oTmZmTU9zVkdqOFVYRnJnWTdKTjRxSFdyMk9NZlhKQnY5dWdPX1ZkNUEyUzVkaEQ1R0pkLUN4LUU3ZFVXMEpkcFhqUTNYODRJT1F4N2U1STJ5cmM1M9IBqgFBVV95cUxNMVNwTm9Lb0MwcXlsYVdyVjlIemladzMzMHhHd3doLUJwX2ZyV3JrdUQ5V3NObVJ5dWhpZ3VfbjJSY1JEXzVmTjRLd3NWVDFuLWtZZWNnRExEUnl5VEJLekp0a05jYVVjdEtFemNkWkZOcE5SNWVUZjc0QlJ1Vm8wWFVwTnpTbkRmVHNGYVN1NkJPejJ5RWdZYUVzQmRhTGRodXJPZmVVdGJaZw?oc=5",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "CNBC reports that the attorneys general of Rhode Island, Kentucky, New Mexico and New Hampshire sued leading U.S. and Chinese AI companies, including SpaceX, in federal court in Rhode Island on Wednesday, 16 December, alleging they are racing to build more advanced models without properly addressing existing safety issues. The AGs want court-mandated independent safety oversight and whistleblower protections, and filed for a preliminary injunction that would block the American companies from training or releasing cutting-edge models until they can establish that their systems are appropriately safe."
+    },
+    {
+      "id": "media-benzinga-whats-going-on-spcx-wednesday-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:07:48Z",
+      "title": "What's Going On With SpaceX Stock Wednesday? - Benzinga",
+      "source": "Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNdWNyeFdvVmd1alBrY25PN1A3UnYwT2twX1hvd0RSSGU2cml5Z3BjOUlYSXdnSnFWRVk5UTF2QncweGlWRm1tTWpmWTJrc19LUW1OdFdlUXBSa0Ewb2FZcDhJMi1VNUoxU0JJcUVrM1cwNk5NNXdxaHN2TTdzV1U2RThCcVlNWEI4MDUzdHBoMXRYWl9CNzRMMFlQdw?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Benzinga reports that SpaceX (SPCX) stock rose nearly 1% in Wednesday’s premarket trading as improving risk appetite lifted growth stocks, while investors weighed speculation about renewed merger talks with Tesla and SpaceX’s ambitions to enter the wireless market. It notes that Gary Black of The Future Fund argued renewed merger discussions in 2027 could lift Tesla shares by 15% to 20%, and that Bloomberg reported SpaceX is pursuing a mobile service combining Starlink satellite technology with a ground-based wireless network, though AT&T, Verizon and T-Mobile have indicated they do not want to rent network access to SpaceX."
+    },
+    {
+      "id": "media-cnbc-house-democrats-pause-spacex-funds-ukraine-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T12:00:01Z",
+      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "CNBC reports that Democratic lawmakers led by Rep. Sam Liccardo of California are introducing a House bill, the Ukraine Satellite Communications Accountability Act, that would freeze new government funding and FAA and FCC launch licences for SpaceX until a federal investigation into Starlink and Starshield restrictions in Ukraine is completed. Under the bill NASA would also have to freeze new deals with SpaceX, with few exceptions, and an independent commission would determine who made or approved each restriction and whether any federal official was involved."
+    },
     {
       "id": "media-reuters-massey-small-fire-2026-12-16",
       "type": "media",
