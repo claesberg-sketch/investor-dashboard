@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T08:03:35+01:00",
+  "updated": "2026-12-17T16:59:15+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,86 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2133572594754552131",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-17T14:38:41.000Z",
+      "text": "Falcon 9 launches USSF-491 to orbit from California https://t.co/qVgCE0CpXD",
+      "summary": "SpaceX posted that Falcon 9 launched USSF-491 to orbit from California, following its overnight posts on the mission’s liftoff and the first stage’s landing on the Of Course I Still Love You droneship. The post went out at 15:38 CET on 17 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1990,
+        "reposts": 218,
+        "replies": 113,
+        "quotes": 25,
+        "bookmarks": 35,
+        "impressions": 143822
+      },
+      "url": "https://x.com/SpaceX/status/2133572594754552131"
+    },
+    {
+      "id": "2133488404042334493",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T09:04:08.000Z",
+      "text": "RT @SpaceX: Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will…",
+      "summary": "Elon Musk reposted SpaceX’s post saying Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. SpaceX said the vehicle will next be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad; the repost went out at 10:04 CET on 17 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1820,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 448044
+      },
+      "url": "https://x.com/elonmusk/status/2133488404042334493"
+    },
+    {
+      "id": "2133467204968669661",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T07:39:54.000Z",
+      "text": "https://t.co/4R5w2el9vl",
+      "summary": "Elon Musk posted, without any accompanying text, an image of a SpaceX certificate of stock showing the SPCX ticker, “1 SHARE” and a Starship launch, in the week he said SpaceX shares for children’s Trump Accounts would be distributed. The post went out at 08:39 CET on 17 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 46279,
+        "reposts": 3875,
+        "replies": 2651,
+        "quotes": 489,
+        "bookmarks": 1683,
+        "impressions": 2695653
+      },
+      "url": "https://x.com/elonmusk/status/2133467204968669661"
+    },
+    {
+      "id": "2133467137859879239",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T07:39:38.000Z",
+      "text": "RT @altcap: Every parent who claims their kid’s 530A stock accounts (https://t.co/SxTlwzYnBd) will be a a direct stockholder in @SpaceX bef…",
+      "summary": "Elon Musk reposted Brad Gerstner (@altcap), who wrote that every parent who claims their kid’s 530A stock accounts will be a direct stockholder in SpaceX before Christmas. Gerstner added “Frame it & wrap it for your kids!”; the repost went out at 08:39 CET on 17 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 375,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 483571
+      },
+      "url": "https://x.com/elonmusk/status/2133467137859879239"
+    },
     {
       "id": "2133450016438018557",
       "username": "SpaceX",

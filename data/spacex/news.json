@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T07:02:21Z",
+  "updated": "2026-12-17T15:59:15Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,32 @@
     }
   },
   "items": [
+    {
+      "id": "media-cnbc-trump-accounts-tuesday-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T14:25:44Z",
+      "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbGREd3V4ajFrbTZ3LTNTMEVIMXpjQm9SUkdiYWNpNVEyZi1tZXQ3RWxJME56NzVNMHV1UzdfLWRlRC1FQWt5WGY2djlYUkZaVkRtYnFkaXNTQnlaVjctUjA3LXdQYm5PUmpfcVlKX0hnTE3SAXhBVV95cUxQcDNsX0hoNVhoYU9GZWJ6QzZmN2dFdDk0UVZDWGRGSjNVSUQxVWRwVmx3TTZxeWZXcWc2Y0wyU3d2UmVsbko0Y2p3NFhtLTdUSFpqdnFjT0UyX1ZJbnplOUphbUMzajdHUy11OU1lYjNQUUEyY0tKSWs?oc=5",
+      "snippet": "SpaceX shares could reach Trump Accounts Tuesday, Musk says CNBC",
+      "topics": [],
+      "summary": "CNBC reported that Trump Account holders are expected to start receiving SpaceX shares next week, after CEO Elon Musk wrote on X late Wednesday that it “looks like @USTreasury will most likely distribute the shares on Tuesday,” though it is unclear whether the shares would come from Musk, SpaceX or both. It noted that SpaceX announced in November it would give one Class A share to all active Trump Accounts, with Musk matching the donation, that SpaceX announced a lock-up waiver on Wednesday allowing Musk to donate shares before 31 December, and that shares will be deposited automatically into active accounts."
+    },
+    {
+      "id": "media-reuters-musk-lockup-waiver-children-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T07:33:57Z",
+      "title": "SpaceX says Musk can gift shares to children after lock-up waiver - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
+      "snippet": "SpaceX says Musk can gift shares to children after lock-up waiver Reuters",
+      "topics": [
+        "Lock-up"
+      ],
+      "summary": "Reuters reported that SpaceX said CEO Elon Musk received a lock-up waiver allowing him to give one Class A share from his stake to each child born on or before 31 December this year whose Trump Account has been claimed, even though his shares are locked up until mid-2027; underwriter Goldman Sachs granted the waiver, which takes effect on Friday. Reuters noted that both SpaceX and Musk have pledged one share each to each child with an active Trump Account, that SpaceX shares closed at $147.21 on Wednesday, valuing the combined two-share pledge at over $20.6 billion, and that Musk posted that the US Treasury will most likely distribute the shares on Tuesday; Reuters’ own site blocked automated access, so this summary was written from Reuters’ report as republished by the New York Post."
+    },
     {
       "id": "media-reuters-broadcom-ai-chip-2026-12-17",
       "type": "media",
