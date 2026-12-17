@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T16:06:35Z",
+  "updated": "2026-12-17T07:02:21Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,44 @@
     }
   },
   "items": [
+    {
+      "id": "media-reuters-broadcom-ai-chip-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T03:08:25Z",
+      "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+      "snippet": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say Reuters",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Reuters reported, citing two people briefed on the plans, that SpaceX is developing an AI chip with Broadcom, a move that could reduce SpaceX’s reliance on Nvidia, with one source saying SpaceX plans to produce the chip as early as mid-2028 while both said the design might not be ready for fabrication until 2029. The sources said the chip would be used in data centers on Earth and that plans include contracting fabrication to TSMC rather than the Terafab plant, and Reuters noted that Elon Musk replied on X shortly after publication that the story was “not true,” without giving details; Reuters’ own site blocked automated access, so this summary was written from Reuters’ report as republished by AOL."
+    },
+    {
+      "id": "media-motleyfool-10000-investment-2027-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T18:32:50Z",
+      "title": "Prediction: A $10,000 Investment in SpaceX Made Now Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOWWF4d0pTenFpNkpqcE1iUU5xZ056OEswV3dpUzB1RkpiY0JQNk1rcF94WUxqSlNHbVNRVVBWUExnV0dvOXlGQnpOSmlrTlRySURTYU1yZG9sa2p0RU1EVFc0SjFONkx4SEdzYmNEeExlTWlCLU1lQ3ZDSFZMX3lKdkFPSWtWZjVfZU9ZVGVfTjhFS3JZbVA5ZnBTUHlyc0lCRVRuZkZZd0JiR1hkZUpQcVlwNVBuZWVMSFNCTnNQeFZUckphcktQRm4yeVE2SGxCTEZfdw?oc=5",
+      "snippet": "Prediction: A $10,000 Investment in SpaceX Made Now Will Be Worth This Much by the End of 2027 The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool contributor Adam Spatacco predicts that a $10,000 investment in SpaceX stock at about $150 could be worth approximately $15,000, a 50% return, if the shares reach about $225 by the end of 2027. He arrives at $225 as the midpoint between Wall Street’s average analyst price target of $252 and about $199, which he derives by applying a price-to-sales ratio of 15 to Wall Street’s roughly $180 billion consensus revenue forecast for 2027."
+    },
+    {
+      "id": "media-motleyfool-bull-bear-before-2027-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T17:32:02Z",
+      "title": "Should Investors Buy SpaceX Stock Before 2027? The Bull and Bear Case - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxORGc5d0hFaFViMHc0ZXV5cVN5TmpvdjVXVmZkOGpaZXhycFQ0SFN3S0hzbUpuZnk3RTJ2d3pEMVQ2dzBKc0dGdU1DRGxjVkYzMVZZY1ZkSkhpYmJkUlp3enhZWXY5UVJuX0lQZm50emNHNHVlVW5zUEVUeUlHYjV3b25qQW5nQkwtanhOU25Tckp2bEdsTlkzaXBycjBaQXZvZjJFb0M3enVzMWJzcWJzNA?oc=5",
+      "snippet": "Should Investors Buy SpaceX Stock Before 2027? The Bull and Bear Case The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool contributor Lawrence Nga weighs the bull case for SpaceX, built on its fast-growing AI computing business, profitable Starlink segment and the promise of a fully reusable Starship, against a bear case centred on heavy capital spending, AI infrastructure competition, customer demand and execution risk. He concludes that he sees a compelling long-term opportunity but would keep the stock on his watch list for now, given a valuation of about $1.7 trillion against $4.4 billion of net income in the latest quarter."
+    },
     {
       "id": "media-lightreading-flight16-double-catch-2026-12-16",
       "type": "media",

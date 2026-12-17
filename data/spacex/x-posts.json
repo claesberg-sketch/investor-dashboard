@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T17:06:13+01:00",
+  "updated": "2026-12-17T08:03:35+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,292 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2133450016438018557",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-17T06:31:36.000Z",
+      "text": "Falcon 9’s first stage lands on the Of Course I Still Love You droneship https://t.co/1VTffVPUtu",
+      "summary": "SpaceX posted that Falcon 9’s first stage landed on the Of Course I Still Love You droneship, shortly after its posts on the liftoff of the USSF-491 mission from pad 4E in California. The post went out at 07:31 CET on 17 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1039,
+        "reposts": 153,
+        "replies": 74,
+        "quotes": 15,
+        "bookmarks": 30,
+        "impressions": 84325
+      },
+      "url": "https://x.com/SpaceX/status/2133450016438018557"
+    },
+    {
+      "id": "2133447168891502808",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-17T06:20:17.000Z",
+      "text": "Liftoff! https://t.co/h1XAGNi29R",
+      "summary": "SpaceX posted “Liftoff!” with video as Falcon 9 launched, following its earlier post inviting viewers to watch the USSF-491 mission launch from pad 4E in California. The post went out at 07:20 CET on 17 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2219,
+        "reposts": 284,
+        "replies": 149,
+        "quotes": 46,
+        "bookmarks": 62,
+        "impressions": 125239
+      },
+      "url": "https://x.com/SpaceX/status/2133447168891502808"
+    },
+    {
+      "id": "2133443806246978029",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-17T06:06:55.000Z",
+      "text": "Watch Falcon 9 launch the USSF-491 mission from pad 4E in California https://t.co/jkX3paAcAU",
+      "summary": "SpaceX invited followers to watch Falcon 9 launch the USSF-491 mission from pad 4E in California, sharing a link to the webcast. The post went out at 07:06 CET on 17 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4966,
+        "reposts": 703,
+        "replies": 325,
+        "quotes": 75,
+        "bookmarks": 336,
+        "impressions": 137023
+      },
+      "url": "https://x.com/SpaceX/status/2133443806246978029"
+    },
+    {
+      "id": "2133436987407470935",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-17T05:39:49.000Z",
+      "text": "Propellant load is about to begin for tonight’s Falcon 9 launch of the USSF-491 mission from California → https://t.co/8g3Y5oQgMg https://t.co/D3jH5ndEWO",
+      "summary": "SpaceX said propellant load was about to begin for that night’s Falcon 9 launch of the USSF-491 mission from California. The post went out at 06:39 CET on 17 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1618,
+        "reposts": 169,
+        "replies": 80,
+        "quotes": 18,
+        "bookmarks": 23,
+        "impressions": 128148
+      },
+      "url": "https://x.com/SpaceX/status/2133436987407470935"
+    },
+    {
+      "id": "2133421574514671776",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T04:38:35.000Z",
+      "text": "RT @KatieMiller: What @elonmusk has done for Texas by the numbers:\n\n- Invested over $11.6 billion\n- Created over 50,000 direct and indirect…",
+      "summary": "Elon Musk reposted Katie Miller’s list of what he has done for Texas by the numbers, including more than $11.6 billion invested and more than 50,000 direct and indirect jobs created at SpaceX and Tesla. The list also says SpaceX generates over $13 billion in economic activity in South Texas and will pay $38.5 million in taxes this year; the repost went out at 05:38 CET on 17 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 977,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 463924
+      },
+      "url": "https://x.com/elonmusk/status/2133421574514671776"
+    },
+    {
+      "id": "2133420759271997677",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T04:35:20.000Z",
+      "text": "Looks like @USTreasury will most likely distribute the shares on Tuesday https://t.co/tXDLIbIihi",
+      "summary": "Quoting his own 15 December post saying he hoped to start distributing SpaceX shares to kids in America this week, Elon Musk wrote that it looks like the US Treasury will most likely distribute the shares on Tuesday. The post went out at 05:35 CET on 17 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 11045,
+        "reposts": 1084,
+        "replies": 875,
+        "quotes": 96,
+        "bookmarks": 377,
+        "impressions": 1095819
+      },
+      "url": "https://x.com/elonmusk/status/2133420759271997677"
+    },
+    {
+      "id": "2133389870076936305",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T02:32:36.000Z",
+      "text": "@WOLF_Financial Not true",
+      "summary": "Replying to a WOLF Financial post about Reuters’ exclusive report that SpaceX is developing an in-house AI chip with Broadcom, Elon Musk wrote “Not true.” The post went out at 03:32 CET on 17 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8661,
+        "reposts": 616,
+        "replies": 565,
+        "quotes": 193,
+        "bookmarks": 253,
+        "impressions": 1205207
+      },
+      "url": "https://x.com/elonmusk/status/2133389870076936305"
+    },
+    {
+      "id": "2133363037746966872",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T00:45:58.000Z",
+      "text": "Interesting analysis. \n\nBut one should always assume failure is the default outcome, in order to avoid complacency and entitlement. https://t.co/gft1CWUAvu",
+      "summary": "Elon Musk called it an “interesting analysis” while quoting a post about ARK running 81 simulations of the AI race out to 2036, in which SpaceX wins 80 against OpenAI, Anthropic and Google, usually taking the lead around 2033 or 2034. He added that one should always assume failure is the default outcome in order to avoid complacency and entitlement; the post went out at 01:45 CET on 17 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8320,
+        "reposts": 855,
+        "replies": 730,
+        "quotes": 106,
+        "bookmarks": 833,
+        "impressions": 1211435
+      },
+      "url": "https://x.com/elonmusk/status/2133363037746966872"
+    },
+    {
+      "id": "2133337096677204279",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-16T23:02:53.000Z",
+      "text": "RT @Gwynne_Shotwell: Thank you to the people of Louisiana and @LAGovJeffLandry for your hospitality (and for asking the hard questions)! We…",
+      "summary": "SpaceX reposted Gwynne Shotwell’s message thanking the people of Louisiana and Governor Jeff Landry for their hospitality and for asking the hard questions. Shotwell wrote that SpaceX is excited to build Starbase Louisiana together and is committed to doing it the right way; the repost went out at 00:02 CET on 17 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 276,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 75147
+      },
+      "url": "https://x.com/SpaceX/status/2133337096677204279"
+    },
+    {
+      "id": "2133329091487318308",
+      "username": "Gwynne_Shotwell",
+      "name": "Gwynne Shotwell",
+      "created_at": "2026-12-16T22:31:05.000Z",
+      "text": "Thank you to the people of Louisiana and @LAGovJeffLandry for your hospitality (and for asking the hard questions)! We're excited to build Starbase Louisiana together and we’re committed to doing it the right way → https://t.co/u31UqVuqTz https://t.co/Ksf8uAq0e9",
+      "summary": "Gwynne Shotwell thanked the people of Louisiana and Governor Jeff Landry for their hospitality and for asking the hard questions. She wrote that SpaceX is excited to build Starbase Louisiana together and is committed to doing it the right way; the post went out at 23:31 CET on 16 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 2734,
+        "reposts": 276,
+        "replies": 67,
+        "quotes": 22,
+        "bookmarks": 73,
+        "impressions": 140764
+      },
+      "url": "https://x.com/Gwynne_Shotwell/status/2133329091487318308"
+    },
+    {
+      "id": "2133323371790430604",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-16T22:08:21.000Z",
+      "text": "SI should benefit everyone. We welcome the commission’s proposal as a starting point and look forward to working with its authors and Congressional leaders in the months ahead. https://t.co/4Abi7UYB7M",
+      "summary": "Quoting a report that Democrats unveiled an ‘AI Bill of Rights’ to regulate dangerous AI models, rein in data centers, safeguard children and hold AI companies accountable, SpaceX Super Intelligence wrote that SI should benefit everyone. It said it welcomes the commission’s proposal as a starting point and looks forward to working with its authors and Congressional leaders in the months ahead; the post went out at 23:08 CET on 16 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1167,
+        "reposts": 106,
+        "replies": 166,
+        "quotes": 31,
+        "bookmarks": 94,
+        "impressions": 92896
+      },
+      "url": "https://x.com/SpaceXSI/status/2133323371790430604"
+    },
+    {
+      "id": "2133269709105860750",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T18:35:07.000Z",
+      "text": "The world in 2027 will be even wilder https://t.co/wi1detm56c",
+      "summary": "Elon Musk wrote “The world in 2027 will be even wilder” while quoting a year-in-review post listing 2026 milestones for his companies, including SpaceX’s first Starship catch, Starlink reaching 13.6 million consumer subscribers and SpaceX’s record IPO. The quoted post says the most unexpected development of 2026 was the scale and speed of SpaceX’s supercomputing business, citing SpaceXSI quarterly revenue of $7.56 billion in Q3; the post went out at 19:35 CET on 16 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 22263,
+        "reposts": 2904,
+        "replies": 2212,
+        "quotes": 384,
+        "bookmarks": 1055,
+        "impressions": 1710100
+      },
+      "url": "https://x.com/elonmusk/status/2133269709105860750"
+    },
+    {
+      "id": "2133257002264740287",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-16T17:44:37.000Z",
+      "text": "Grok @Bot upgrades https://t.co/UVBTBNcNwS",
+      "summary": "Elon Musk wrote “Grok Bot upgrades” while quoting @bot’s video titled “What’s new in Grok Bot,” which lists features including Bot on the wrist, Point & chat, Reservations, Pages 2.0, X livestreams, Tesla voice, flights, and calls in Canada and the UK. The post went out at 18:44 CET on 16 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5725,
+        "reposts": 618,
+        "replies": 625,
+        "quotes": 50,
+        "bookmarks": 1030,
+        "impressions": 1301466
+      },
+      "url": "https://x.com/elonmusk/status/2133257002264740287"
+    },
+    {
+      "id": "2133251222199275728",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-16T17:21:39.000Z",
+      "text": "Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. Next up, the vehicle will be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad https://t.co/Wz8Ad3wmxy",
+      "summary": "SpaceX said Super Heavy Booster 24 is vertical and undergoing pre-test processing inside the Gigabay in Florida. It said the vehicle will next be transported vertically to Starship’s 39A launch pad for a series of tests, including the first propellant loading operation on the newly built pad; the post went out at 18:21 CET on 16 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 12853,
+        "reposts": 1584,
+        "replies": 381,
+        "quotes": 176,
+        "bookmarks": 602,
+        "impressions": 725835
+      },
+      "url": "https://x.com/SpaceX/status/2133251222199275728"
+    },
     {
       "id": "2133231427001167943",
       "username": "elonmusk",
