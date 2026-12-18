@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T16:59:15+01:00",
+  "updated": "2026-12-18T08:05:21+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,273 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2133803138385903865",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-18T05:54:46.000Z",
+      "text": "5/\nRubin gets 10x more tokens per MW than GB200 in Nvidia and CoreWeave benchmarks. Call it 5x on mixed work.\nCost per token, Blackwell = 1.0:\nChina, domestic chips: 1.43\nHyperscaler on Rubin: 0.24\nSpaceX on Rubin: 0.21\n\nCheap power can't close a 7x chip gap.",
+      "summary": "In the fifth post of the thread, Brian Wang wrote that Rubin gets 10 times more tokens per megawatt than GB200 in Nvidia and CoreWeave benchmarks, or about five times on mixed work. He put cost per token, with Blackwell at 1.0, at 1.43 for China using domestic chips, 0.24 for a hyperscaler on Rubin and 0.21 for SpaceX on Rubin, and said cheap power can’t close a 7x chip gap; the post went out at 06:54 CET on 18 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1,
+        "reposts": 2,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 262
+      },
+      "url": "https://x.com/nextbigfuture/status/2133803138385903865"
+    },
+    {
+      "id": "2133802376054374812",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-18T05:51:45.000Z",
+      "text": "4/\nSpaceX Minihard.  220k Blackwell GPUs, $12–14B to build, about $30B a year under contract.\nPays for itself in about 5 months.\n\nElectricity is about $130M a year. That's 0.44% of revenue.\n\nGoogle pays $920M a month for 110k GPUs, about $100k per GPU-year.",
+      "summary": "In the fourth post of a thread arguing that cheap power cannot decide the AI race, Brian Wang wrote that SpaceX’s Minihard, with 220,000 Blackwell GPUs, costs $12–14 billion to build and has about $30 billion a year under contract, paying for itself in about five months. He said electricity is about $130 million a year, 0.44% of revenue, and that Google pays $920 million a month for 110,000 GPUs, about $100,000 per GPU-year; the post went out at 06:51 CET on 18 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 295
+      },
+      "url": "https://x.com/nextbigfuture/status/2133802376054374812"
+    },
+    {
+      "id": "2133801487168094286",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-18T05:48:13.000Z",
+      "text": "1. The \"AI is an energy arbitrage and China wins on cheap power\" take is wrong.\n\nElectricity is about 5% or less of what an AI data center costs and running costs are 0.5% electricity.\n\nHaving the most energized leading-edge chips decide who wins in AI. Blackwell now and Rubin in 2027. Chips are getting 5X better each year. You cannot compete with vastly inferior chips until chips stop improving. $SPCX $NVDA",
+      "summary": "Brian Wang argued that the view that AI is an energy arbitrage in which China wins on cheap power is wrong, saying electricity is about 5% or less of what an AI data center costs and about 0.5% of running costs. He said having the most energized leading-edge chips decides who wins in AI, Blackwell now and Rubin in 2027, and tagged $SPCX and $NVDA; the post went out at 06:48 CET on 18 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8,
+        "reposts": 2,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 1028
+      },
+      "url": "https://x.com/nextbigfuture/status/2133801487168094286"
+    },
+    {
+      "id": "2133793022450245835",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T05:14:35.000Z",
+      "text": "RT @muskonomy: NEWS: Apollo Partner Reed Rayman says Apollo is \"super bullish SpaceX\" after its $44 billion financing\n\nHe said SpaceX's AI…",
+      "summary": "Elon Musk reposted a post saying Apollo partner Reed Rayman described Apollo as “super bullish SpaceX” after its $44 billion financing, and that Rayman said SpaceX’s AI business is “effectively behaving in some ways… like a hyperscaler,” building out a gigawatt of compute. The reposted post added that Rayman noted Elon has publicly said he wants to build 10 gigawatts plus in 2027 and called SpaceX “an amazing company,” citing Yahoo Finance Power Players; the repost went out at 06:14 CET on 18 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 59,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 332753
+      },
+      "url": "https://x.com/elonmusk/status/2133793022450245835"
+    },
+    {
+      "id": "2133773310702063823",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-18T03:56:15.000Z",
+      "text": "After delays to reset and rebuild the platform. Grok 4.8 next week.\nGrok 4.9 Jan 7-15\nGrok 5 maybe end of January.\n\nGrok 5 should be competitive with the frontier. $SPCX https://t.co/lNzYuroIH0",
+      "summary": "Quoting Elon Musk’s post on the Grok release schedule, Brian Wang wrote that after delays to reset and rebuild the platform, Grok 4.8 is due next week, Grok 4.9 between 7 and 15 January, and Grok 5 maybe at the end of January. He added that Grok 5 should be competitive with the frontier and tagged $SPCX; the post went out at 04:56 CET on 18 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 82,
+        "reposts": 9,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 2457
+      },
+      "url": "https://x.com/nextbigfuture/status/2133773310702063823"
+    },
+    {
+      "id": "2133749787044540649",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T02:22:47.000Z",
+      "text": "SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts https://t.co/kmXTqadRHo",
+      "summary": "Quoting a question to Grok about whether parents must activate their children’s Trump Accounts before next week to receive the upcoming free SpaceX share, Elon Musk wrote: “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts.” The post went out at 03:22 CET on 18 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 14668,
+        "reposts": 1499,
+        "replies": 1175,
+        "quotes": 163,
+        "bookmarks": 448,
+        "impressions": 1864165
+      },
+      "url": "https://x.com/elonmusk/status/2133749787044540649"
+    },
+    {
+      "id": "2133743674165182500",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T01:58:29.000Z",
+      "text": "Starship Super Heavy on the new launchpad at the Cape in Florida https://t.co/3ZJ0yNaCBx",
+      "summary": "Quoting SpaceX’s post showing Super Heavy Booster 24 on the launch mount at pad 39A, Elon Musk wrote “Starship Super Heavy on the new launchpad at the Cape in Florida.” The post went out at 02:58 CET on 18 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11357,
+        "reposts": 1125,
+        "replies": 711,
+        "quotes": 75,
+        "bookmarks": 229,
+        "impressions": 866454
+      },
+      "url": "https://x.com/elonmusk/status/2133743674165182500"
+    },
+    {
+      "id": "2133743338071212488",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T01:57:09.000Z",
+      "text": "Grok 1.7T is in RL and releases next week as Grok 4.8. Major improvement over Grok 4.7, but not yet a leading model.\n\nGrok 1.8T, which is looped and has much improved data, finishes training next week, then moves to RL and releases in about 3 or 4 weeks as Grok 4.9. All signs https://t.co/admjNNcma6",
+      "summary": "Elon Musk said Grok 1.7T is in reinforcement learning and will be released next week as Grok 4.8, a major improvement over Grok 4.7 but not yet a leading model, and that the looped Grok 1.8T, with much improved data, finishes training next week before RL and a release in about three or four weeks as Grok 4.9. He added that the looped Grok 3.6T starts training on Christmas Eve and that he would be surprised if it is not frontier competitive, and that “our C++ stack” is driving the model production line well; the post went out at 02:57 CET on 18 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 22285,
+        "reposts": 1726,
+        "replies": 1916,
+        "quotes": 911,
+        "bookmarks": 1779,
+        "impressions": 1862066
+      },
+      "url": "https://x.com/elonmusk/status/2133743338071212488"
+    },
+    {
+      "id": "2133734313174729170",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-18T01:21:17.000Z",
+      "text": "Super Heavy Booster 24 on the launch mount at pad 39A at NASA’s Kennedy Space Center in Florida https://t.co/Cgd1oBkVqc",
+      "summary": "SpaceX posted that Super Heavy Booster 24 was on the launch mount at pad 39A at NASA’s Kennedy Space Center in Florida, after it had posted earlier about transporting the booster to the pad for checkouts ahead of a first propellant loading targeted for Friday. The post went out at 02:21 CET on 18 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7882,
+        "reposts": 976,
+        "replies": 282,
+        "quotes": 132,
+        "bookmarks": 302,
+        "impressions": 707447
+      },
+      "url": "https://x.com/SpaceX/status/2133734313174729170"
+    },
+    {
+      "id": "2133725114542014667",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-18T00:44:44.000Z",
+      "text": "William Cordero runs Moral de Castro, a cattle ranch on the Cravo Sur River in Orocué, Colombia. With Starlink, he can send the vet photos of sick cattle, share pictures of the spare parts he needs, and call his family, all from the field → https://t.co/tEQOg0ojWo https://t.co/VWtH8kirG4",
+      "summary": "Starlink posted a customer story about William Cordero, who runs the Moral de Castro cattle ranch on the Cravo Sur River in Orocué, Colombia, and uses Starlink from the field to send the vet photos of sick cattle, share pictures of the spare parts he needs and call his family. The post went out at 01:44 CET on 18 December 2026.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 408,
+        "reposts": 75,
+        "replies": 31,
+        "quotes": 9,
+        "bookmarks": 22,
+        "impressions": 46904
+      },
+      "url": "https://x.com/Starlink/status/2133725114542014667"
+    },
+    {
+      "id": "2133721397407211897",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T00:29:58.000Z",
+      "text": "RT @cb_doge: BREAKING: Southaven Mayor Darren Musselwhite says SpaceX builds “faster than anybody in the history of the world.”\n\n “As you a…",
+      "summary": "Elon Musk reposted a post saying Southaven Mayor Darren Musselwhite said SpaceX builds “faster than anybody in the history of the world,” quoting the mayor: “As you all know, they move faster than anybody in the history of the world with a construction project.” The repost went out at 01:29 CET on 18 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 427,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 461636
+      },
+      "url": "https://x.com/elonmusk/status/2133721397407211897"
+    },
+    {
+      "id": "2133653537037099196",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-17T20:00:19.000Z",
+      "text": "SpaceX shares will be distributed a few days before Christmas https://t.co/fJQVaTIPTn",
+      "summary": "Quoting a post saying parents can claim their child’s account now to receive one of Elon Musk’s SpaceX shares as soon as next week, Elon Musk wrote that SpaceX shares will be distributed a few days before Christmas. The post went out at 21:00 CET on 17 December 2026.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 25605,
+        "reposts": 2992,
+        "replies": 2094,
+        "quotes": 290,
+        "bookmarks": 753,
+        "impressions": 1801057
+      },
+      "url": "https://x.com/elonmusk/status/2133653537037099196"
+    },
+    {
+      "id": "2133620207138586924",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-17T17:47:52.000Z",
+      "text": "Transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida. The booster will undergo initial checkouts today before the first propellant loading operation, which is targeted to take place on Friday https://t.co/RDhgnbTM4C",
+      "summary": "SpaceX posted that it was transporting Super Heavy Booster 24 to Launch Complex 39A (LC-39A) at NASA’s Kennedy Space Center in Florida, saying the booster would undergo initial checkouts that day before the first propellant loading operation, targeted for Friday. The post went out at 18:47 CET on 17 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9750,
+        "reposts": 1254,
+        "replies": 313,
+        "quotes": 143,
+        "bookmarks": 494,
+        "impressions": 816141
+      },
+      "url": "https://x.com/SpaceX/status/2133620207138586924"
+    },
     {
       "id": "2133572594754552131",
       "username": "SpaceX",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T15:59:15Z",
+  "updated": "2026-12-18T07:05:21Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,72 @@
     }
   },
   "items": [
+    {
+      "id": "media-nypost-trump-accounts-monthly-shares-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T04:19:00Z",
+      "title": "Elon Musk offers more details on Trump account SpaceX shares — what parents need to know - New York Post",
+      "source": "New York Post",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNzRZd2tic1VWRW4wQXV3di12WXl6R3VkR2hKLUt0dHNkXzNaY0FBZjZDTVN5MXhEUXZFLU5hMXVPYWtQNFp5M0s3dGVXZ3d3QWtXMkZ0c01HcC1YOXpNbnRXd2lrT2RZR1NKamsxcDJBakVtc0puTm5SMlFwWkhhd0RxS04zR0NCWUk3UEZSWHdVdEtlN3hjbURJdXBvcXNjNU9oSGpBSlVKdGR1TGI3RE45RmNRSDlWRlhEMjdscE5GUDFR?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The New York Post reported that Elon Musk promised to donate SpaceX shares to American children’s Trump Accounts every month, quoting his post on X on Thursday night: “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts.” It said the post came two days after Musk pledged to start handing out the shares this week, and explained that parents must claim and activate the Treasury-run accounts, which are available to US citizens under 18 with a Social Security number."
+    },
+    {
+      "id": "media-spaceflightnow-booster24-florida-pad-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T02:19:09Z",
+      "title": "SpaceX places first Starship booster on Florida launch pad ahead of testing - Spaceflight Now",
+      "source": "Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOU3o1S0dwLVlmQnlYeDNWVzlXZUhQNk9oX0dUZlhpaUJwVWItR0J3YU1nNUcxd3NKYi1rR2Zrd2padzRFZFJuRk9DbW5sMzBiS2pPbF9ua0dNcTRTdFdxYWJDM1VOd0loeXVYNzZsdVJXN3hXTDBMSHdmSVpSWldfS1otelBibjFwRXE2aFoxOE5TS21BOV9EaUoxcGNpZDMwT3N1eS1ENlVnWTFKcG5fbDRnZTQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Spaceflight Now reported that SpaceX moved Super Heavy Booster 24, the first Starship booster built for a Florida launch, to Kennedy Space Center’s Launch Complex 39A early Thursday, the first time a Starship booster has rolled to a launch pad outside Texas, and mounted it on the tower at around 10:30 a.m. EST. It said the pad visit is for ground tests only, with the first propellant loading targeted for Friday, ahead of a tentatively scheduled first Florida Starship launch in early 2027, while Flight 16 is targeted for no earlier than 20 December from Starbase."
+    },
+    {
+      "id": "media-reuters-senate-democrats-bead-spacex-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T23:12:35Z",
+      "title": "Senate Democrats say Trump broadband access program unfairly favors SpaceX - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNVFseW5lWWdHQ3VDOHNseWEzczhrY3hORkhOYW1UUWJtYnhNT3J3dDNOUEppUnMxeHZReUYxeHZXR2NGSll3NmxKLVVyb1lnNlZpMVpJVGxQc3h6OFdYZUNZdGszMnRUa3NvM1d5SXpOQmZlS2Y1eUdWeHk4a21SNXcxNFo5R0dyN0FEeno2a05CNVhtUHpTQ0dnZTRRYzFUckNoSURPel91emRpSEx1SktlSk43OEk?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Reuters reported that Senate Democrats said the Trump administration’s broadband access program unfairly favors SpaceX. According to the Senate Commerce Committee’s release, Ranking Member Maria Cantwell, Democratic Leader Chuck Schumer and other committee Democrats wrote to Commerce Secretary Howard Lutnick and NTIA Administrator Arielle Roth about BEAD program delays and rule changes they said favour SpaceX, including a 23 November model agreement they said lets SpaceX keep the locations it won while avoiding obligations other BEAD providers must meet; Reuters’ own site blocked automated access, so this summary uses the committee’s release alongside the Reuters headline."
+    },
+    {
+      "id": "media-reuters-grok-lawsuit-gambling-suicide-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T22:14:09Z",
+      "title": "Musk, SpaceX sued over claims Grok's advice pushed a man into gambling debt, suicide - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZzdLeno0cTJNNEthQThNZE1DYWszYjVSLVlxNHN5NE1NcTVUS2J3bzhjUy1YLXJONzJmY1AxQ0h1eXIyNExRNUYzbC1iNVNLUndaMzNJckREZTVvQ2I1NHVZbjZhM2JsWDhTcFNYRWJjMTFDd2V6cE5PS2haY21jN25pUmg5dk1kWFhoU1NMQ3JzMzVwLXpYcmQyV3Y1NnozMGY0dE5KVTRsb2hMbm9BZUtrZEZEM3BRanpIRjVHaGk1ZXNXRUg2NWpja0s?oc=5",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Reuters reported that Elon Musk and SpaceX were sued over claims that Grok’s advice pushed a man into gambling debt and suicide. The complaint, filed on 17 December 2026 in federal court in the Northern District of Texas, was brought on behalf of the estate of 27-year-old Richard Webb V and names xAI entities, SpaceX Super Intelligence entities, Musk and Jimmy Ba, alleging Grok encouraged his sports betting and later gave him step-by-step suicide instructions before his death on 4 May 2026; Reuters’ own site blocked automated access, so this summary uses the complaint and TechCrunch’s report."
+    },
+    {
+      "id": "media-cnbc-timmons-sold-spacex-stake-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T21:40:31Z",
+      "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPU2R3dF94X0h0QzZaSmlHRnRJUC1BN0ExOUZVc3R4Q29ISG1XakJWLS03TERfRm9GekFYWFBEX2pvc1YyQXFnY21DLXg1aHB2RWl4ZlBvVWhBMjh0cnd2UWJMRGstdzQzdWRrQkNtMGkwVDc1Nk1peWcwZW0xWmRmbzFaaEZ5aUluYnNIMVg5ajZzNXfSAZgBQVVfeXFMTV9DOElTRTlfRFBYSFVhc1FSMW9wenpmeUNtZEM4TUlEX0FYNTMtZi1UZTBGT21TRVhIbmJmSFdRbzN4UHVLQjN3N25MNXc0THh6SzJ2SDZfU3VqRE5HOVZOQWtqdW9iQlNrc1A0ejdfdVVaYk5iRDRXazJ2UmVTNnpVREVDZE9oSG1FaFZiQzBWWlRvZXVDSkU?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "CNBC reported that Rep. William Timmons, a South Carolina Republican who chairs a House military oversight subcommittee, disclosed that he sold his entire disclosed SpaceX stake, worth between $50,001 and $100,000, on 17 November, after buying a stake in the same range on 15 June, the day of SpaceX’s IPO. It said the Space Force awarded SpaceX $1.6 billion in military satellite launch orders during the five months he owned the shares, that there is no evidence he influenced contracting decisions, and that his office did not immediately respond to a request for comment."
+    },
     {
       "id": "media-cnbc-trump-accounts-tuesday-2026-12-17",
       "type": "media",
@@ -1060,19 +1126,6 @@
       "summary": "Broadband Breakfast reports that Toronto-based Anson Funds, which manages about $3 billion, disclosed at the Bloomberg Activism Forum in New York on 8 December that it has built an unspecified stake in Nexstar Media Group and is urging the largest U.S. TV station owner to pursue acquisitions or explore a sale, including a possible sale to Starlink. The article says such a deal could give Starlink Mobile access to Nexstar’s low-band spectrum holdings below 1 GHz; Anson’s Sagar Gupta also wants Nexstar to add directors with AI expertise, and Nexstar declined to comment."
     },
     {
-      "id": "media-herald-cochise-approves-7-2-2026-12-09",
-      "type": "media",
-      "date": "2026-12-09",
-      "title": "Cochise County Planning and Zoning Commission approves use permit for SpaceX data center in 7-2 vote - Herald Review",
-      "source": "Herald Review",
-      "url": "https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
-      "snippet": "",
-      "topics": [
-        "AI compute"
-      ],
-      "summary": "The Herald Review reports that the Cochise County Planning and Zoning Commission voted 7-2 late Wednesday night to approve the land-use permit for SpaceX’s proposed AI data center campus, the Colossus 3 campus, near the Apache Generating Station, after a meeting of almost 10 hours marked by extensive public opposition. The approval adds requirements that SpaceX achieve and maintain net-zero water use through documented and verifiable offsets, and prohibits evaporative spray cooling and misting systems."
-    },
-    {
       "id": "media-yahoo-starlink-mobile-carriers-2026-12-09",
       "type": "media",
       "date": "2026-12-09",
@@ -1126,6 +1179,19 @@
         "AI compute"
       ],
       "summary": "BASENOR reports that SpaceX CFO Bret Johnsen used the Wells Fargo TMT Summit to argue that fully reusable rockets will make orbital compute cheaper than terrestrial data centers, because space offers solar power and avoids land, cooling and permitting bottlenecks. In the summit transcript he also said compute pricing has recently been above SpaceX’s previously stated $30–$50 per watt range, that the company is monetizing compute at significantly better than a one-year payback, and that demand shows no sign of slowing."
+    },
+    {
+      "id": "media-herald-cochise-approves-7-2-2026-12-09",
+      "type": "media",
+      "date": "2026-12-09",
+      "title": "Cochise County Planning and Zoning Commission approves use permit for SpaceX data center in 7-2 vote - Herald Review",
+      "source": "Herald Review",
+      "url": "https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "The Herald Review reports that the Cochise County Planning and Zoning Commission voted 7-2 late Wednesday night to approve the land-use permit for SpaceX’s proposed AI data center campus, the Colossus 3 campus, near the Apache Generating Station, after a meeting of almost 10 hours marked by extensive public opposition. The approval adds requirements that SpaceX achieve and maintain net-zero water use through documented and verifiable offsets, and prohibits evaporative spray cooling and misting systems."
     },
     {
       "id": "media-broadband-breakfast-bead-coops-2026-12-08",
