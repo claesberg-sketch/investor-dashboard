@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-18",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -70,7 +70,7 @@
    "date": "2026-12-08",
    "type": "lockup",
    "title": "End of the 180-day IPO lock-up (after the close)",
-   "detail": "Up to 797.6 million remaining shares in the 180-day lock-up group became eligible after the close on Tuesday 8 Dec 2026 (the 180th day after the 11 Jun 2026 prospectus), so 9 Dec 2026 is the first full session without that restriction. This is the larger of the two remainder sizes in the 424(b)(4), used because the August $175.50 early-release test was not met (per spacex-stock.com and Tokenomist trackers, checked 2 Dec 2026; no SpaceX 8-K confirms or announces an early release, and no lock-up waiver has been reported as of 9 Dec 2026). The next dated unlock is the Mesh Optical Rule 144 date on 6 Jan 2027; the extended-group release of up to 351.9 million comes on the second full trading day after Q4 2026 results (date not set). See the Share unlock schedule.",
+   "detail": "Up to 797.6 million remaining shares in the 180-day lock-up group became eligible after the close on Tuesday 8 Dec 2026 (the 180th day after the 11 Jun 2026 prospectus), so 9 Dec 2026 is the first full session without that restriction. This is the larger of the two remainder sizes in the 424(b)(4), used because the August $175.50 early-release test was not met (per spacex-stock.com and Tokenomist trackers, checked 2 Dec 2026; no SpaceX 8-K confirms or announces an early release, and no early release of this group has been reported). Separately, on 16 Dec 2026 SpaceX announced that Goldman Sachs is waiving a condition of Elon Musk’s lock-up solely to let him contribute one Class A share for each eligible child with a claimed Trump Account, effective 18 Dec 2026; SpaceX did not disclose how many shares that covers, and Musk’s remaining shares stay locked until mid-2027. The next dated unlock is the Mesh Optical Rule 144 date on 6 Jan 2027; the extended-group release of up to 351.9 million comes on the second full trading day after Q4 2026 results (date not set). See the Share unlock schedule.",
    "source": "424(b)(4) lock-up table",
    "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm",
    "topics": [
@@ -106,14 +106,28 @@
   {
    "id": "ussf491",
    "date": "2026-12-16",
-   "dateLabel": "16 Dec 2026 (21:21 ET / 17 Dec 03:21 CET window opens)",
+   "dateLabel": "16 Dec 2026 (launched 22:19 PT)",
    "type": "launch",
    "title": "Falcon 9 — USSF-491",
-   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). SpaceX’s USSF-491 mission page says it is targeting Wednesday, 16 Dec 2026, with a four-hour window opening at 6:21 p.m. PT (21:21 ET, 03:21 CET on 17 Dec); backup Thursday, 17 Dec at 6:07 p.m. PT. Subject to change.",
-   "source": "SpaceX USSF-491 mission page, checked 16 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E). SpaceX’s USSF-491 mission page confirms Falcon 9 launched the mission on Wednesday, 16 Dec 2026 at 10:19 p.m. PT (19th flight of the booster); the first stage landed on the Of Course I Still Love You droneship.",
+   "source": "SpaceX USSF-491 mission page, checked 18 Dec 2026",
    "url": "https://www.spacex.com/launches/ussf491",
    "topics": [
     "Falcon 9"
+   ]
+  },
+  {
+   "id": "musk-waiver",
+   "date": "2026-12-18",
+   "dateLabel": "18 Dec 2026 (waiver effective)",
+   "type": "lockup",
+   "title": "Limited lock-up waiver: Musk may contribute shares to Trump Accounts",
+   "detail": "SpaceX announced on Wednesday, 16 Dec 2026 (23:22 ET) that Goldman Sachs, the lock-up release agent, is waiving a condition of Elon Musk’s lock-up agreement solely to permit him to contribute, directly or indirectly, the Class A shares needed to provide one share for each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed; Musk has committed to fund one share for each eligible account claimed on or before 31 Dec 2028. The waiver takes effect on Friday, 18 Dec 2026. SpaceX did not disclose the number of shares. It is a gift-only exception: it does not release Musk’s other shares, which remain locked until mid-2027, and it does not change the scheduled unlock dates or share counts. Musk wrote that the U.S. Treasury will most likely distribute the shares on Tuesday (CNBC, 17 Dec 2026).",
+   "source": "SpaceX press release via PR Newswire, 16 Dec 2026; CNBC, 17 Dec 2026",
+   "url": "https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html",
+   "topics": [
+    "Lock-up",
+    "Trump Accounts"
    ]
   },
   {
