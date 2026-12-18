@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T08:05:21+01:00",
+  "updated": "2026-12-18T17:07:37+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,48 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2133820737563898215",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-18T07:04:42.000Z",
+      "text": "https://t.co/TpmMSADFoV",
+      "url": "https://x.com/nextbigfuture/status/2133820737563898215",
+      "summary": "Replying in his own thread with four charts and no text, Brian Wang showed that the OpenRouter blended price per million tokens fell from $0.88 in January to $0.14 in November 2026, with only 3 of the 84-point drop coming from cheaper new models. The other charts say electricity is about 5% or less of an AI data center’s yearly cost, that SpaceX pays back an AI data center in about 5 to 6 months, and that the money moves up the stack toward apps and agents as tokens get cheaper; the reply went out at 08:04 CET on 18 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 1,
+        "impressions": 956
+      }
+    },
+    {
+      "id": "2133820407606292793",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-18T07:03:24.000Z",
+      "text": "Cost per token with better chips. $SPCX $NVDA https://t.co/iJmoEzjI78",
+      "url": "https://x.com/nextbigfuture/status/2133820407606292793",
+      "summary": "Continuing his thread on AI cost per token, Brian Wang posted a chart titled “Rubin cuts cost per token 5x to 10x; cheap power cannot close that gap”, with cost per token relative to a US hyperscaler on Blackwell (= 1.0). The chart shows China on domestic chips at 1.43, a hyperscaler on Rubin (5x) at 0.24, SpaceX on Rubin (5x) at 0.21 and SpaceX Rubin (10x claim) at 0.10, and the post went out at 08:03 CET on 18 December 2026.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 827
+      }
+    },
     {
       "id": "2133803138385903865",
       "username": "nextbigfuture",

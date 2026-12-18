@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T07:05:21Z",
+  "updated": "2026-12-18T16:07:48Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,101 @@
     }
   },
   "items": [
+    {
+      "id": "media-spacenews-starlink-starshield-sdn-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T16:00:00Z",
+      "title": "Starlink, Starshield and the Space Data Network, explained - SpaceNews",
+      "source": "SpaceNews",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOUVNPY2ZRSS1WQVM2cFJvanlDUlp2R1FGdnJ4ODNUeGxsMTd2VnA5MHJnbkEwRThlNVdzdENiY1ljZ3BLQUo2b3RlUVRoM1R0V1Y5ejhTUHpaZXRiVDV2Tk5mR2NoeTdLSjlUM2VveVBHUW1Qd3JQQ3ZRcC0zWGZTdzhCNkd2UQ?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "SpaceNews reported that the Pentagon plans to shift some military communications off SpaceX’s commercial satellite network after finding that certain missions require greater government control. The rest of the article is behind the SpaceNews paywall and could not be read, so this summary is based on its opening sentence only."
+    },
+    {
+      "id": "media-brbr-shotwell-louisiana-spaceport-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:53:19Z",
+      "title": "SpaceX president reaffirms commitment to $100B Louisiana spaceport - Baton Rouge Business Report",
+      "source": "Baton Rouge Business Report",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNTkdyTnMwalFDQjBEdDRWSmk4ZGpPX2JoY2laV19DTGRhQ0h1d1dxcVVmZTlfTWVFYlZ1WkprMV8xYzNfUkJoTXh3TUVHckMtZlRuTzZqWHRXQVB5SC1BWkM1dEJqU2FPWXN6VDlyWnJRc1NLYVJlUE9YTEpWbHl0cWFnWkhZb3laVnZCdHVUTjFNWEV1U01RZ2JIY0JpUQ?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "The Baton Rouge Business Report, citing The Current, reported that SpaceX President and COO Gwynne Shotwell reiterated the company’s commitment to investing $100 billion in its proposed Starbase Louisiana project at an invitation-only event on Wednesday in Kaplan with Gov. Jeff Landry. Shotwell said SpaceX would preserve public access to fishing, boating and hunting outside its planned 6,000-acre development area; the rest of the article is cut off by the site’s paywall."
+    },
+    {
+      "id": "media-orlando-sentinel-amazon-leo-lf04-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T15:11:42Z",
+      "title": "SpaceX lines up overnight Space Coast launch for Amazon that could be last of 2026 - Orlando Sentinel",
+      "source": "Orlando Sentinel",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOSUlTS3BhQ3R5UWhCREZyNWJXMEoxRVB5UFFSX2FHa3N6N1FqVF9TS2NRNGZOUEVFUkVfSHQ0dXpnVnZITGhVaUt4dVVIekVCcVNwOTZoRERtQm1DQW81SVEwWVJHWEQ3RFlPa2VLeHlkeURzRk9raUJ6aWNyMG81MWVXSTd2TW1TSUxaNDYtOS1WOEw1UHpTWl8tb1Y5MVVLRG02eGljdUhkVTU5MTJ5dzgxYzRZTVFSYlNZNkdHUDdDSEpU?oc=5",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "The Orlando Sentinel reported that SpaceX has one more launch on tap for 2026, aiming for a predawn liftoff this weekend for Amazon, which would be the 64th launch from the Space Coast this year, with SpaceX having flown all but eight of those missions. SpaceX’s mission page says the LF-04 Falcon 9 launch of Amazon Leo satellites is targeted for Saturday, 19 December, at 3:53 a.m. ET (09:53 CET) from SLC-40 at Cape Canaveral, with a backup on Sunday, 20 December."
+    },
+    {
+      "id": "media-yahoo-cathie-wood-arkk-spcx-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:47:35Z",
+      "title": "Cathie Wood’s Flagship Fund Holds More SpaceX Than Anything but Tesla. The Stock Is Up 9% This Week Ahead of Starship’s Double-Catch Attempt - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPMnNJbGJxanZxenM3Wl8xMWxMVzIybndaMHdJU0JIN08wWWFySkk1MU1iZml0TGl1VVlJN1YxME9ZS0tOOXVwUjk5c3EwcVZaSkU5X3Bxa0gtVy02OTF0UU0zMHdKLVpWYUNtOFJDQkRDSFNtOEFnb3ZNUGJOUTF0S2s5RUxMdFdVSUFmak85Rm5EeV9kb0lXMWhlcjI?oc=5",
+      "snippet": "",
+      "topics": [],
+      "summary": "Yahoo Finance reported that SpaceX is the second-largest holding in Cathie Wood’s ARK Innovation ETF (ARKK) at 10.03%, behind only Tesla at 11.67%, with ARKK holding 3,652,718 SpaceX shares according to ARK’s 17 December holdings file. It said SPCX was up 9% over the past week to $152.07 in early trading ahead of Starship Flight 16 on 20 December, which aims to deploy 24 Starlink V3 satellites and catch both the booster and the ship."
+    },
+    {
+      "id": "media-yahoo-td-cowen-one-launch-day-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:12:35Z",
+      "title": "SpaceX’s One-Launch-A-Day Target For 2027 May Be Too Ambitious, But Rivals Remain Years Behind, Says TD Cowen - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQd1g0TUN4RjVnWkhXSUQyb3BJTWNVdWI1d2dQRFlFdzgtb0FSbzcyX1VFanhwR09BSXVaTUlrckpiZHFyM25GTjBhS1pxb2g3cS1IeVBfZ3hWUGQ2OWtuM2F1MXpINkdLWUczNmZtVTZWb1dqQ1dfc1BpWFBKYXhBc3VrOWtHQkJsaE1zdW9SNzBLTXVCQzBXUw?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Yahoo Finance reported that TD Cowen believes SpaceX’s goal of one Starship launch per day in the second half of 2027 may be ambitious, but that the company remains years ahead of its competitors, and reiterated a Buy rating and $224 price target, about 47% above Thursday’s close. TD Cowen expects Flight 17 roughly a month after Flight 16, possibly Starship’s first launch from Florida, and sees Rocket Lab benefiting from a launch-capacity shortage as SpaceX focuses on its own payloads."
+    },
+    {
+      "id": "media-airjournal-lufthansa-starlink-longhaul-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:00:10Z",
+      "title": "Starlink Wi-Fi: the Lufthansa Group’s first long-haul aircraft has taken off, with 20 more to follow by mid-2027 - Air Journal",
+      "source": "Air Journal",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQWS1oeXE3Q2NKYVhHd0VUNUZteENyV1piM3JuZ19TVVo3YVFSZm9Vb2pfRVBFXzk0aFJVM2xuYWRkR3FLLUFZQ0xncW8wckJaem1XbnR6cHFtWU5PSTZ1Znp4SVVBbTVsQUtwTVNtbFZjQzZtMkc4eDR3ejBRWXJ1R24tdVlFZVpVd05tU0lSMHM5eHpNYW16bzlWYllPaFRkcWVRMzhXYzhmRVVpcDhtYS1aWjkwdXlkUlVZWWV4TFZlTEtGdkhlSkJMcHlVMEtjSVg0Q1l4X3hKRVVYSDlTOTNzOVNrdWJxRWJ5OVVvOTRTUWc4Tmc?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Air Journal reported that since 3 December Lufthansa’s Airbus A350-1000 ‘Deutschland’ has been flying with Starlink Wi-Fi, the Lufthansa Group’s first long-haul aircraft with the system, which is free for Miles & More members and Travel ID users. More than twenty long-haul A350s and A330s are set to follow by mid-2027, and the group aims to fit its fleet of around 850 aircraft by the end of 2029."
+    },
+    {
+      "id": "media-stockton-record-vandenberg-starlink-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T14:00:00Z",
+      "title": "SpaceX to launch Starlink satellites from California after 2-month gap - The Stockton Record",
+      "source": "The Stockton Record",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPalUwTlJrZ3VrNGt1ZXNxcE1Hd2dSUzBsNVlKeVRsM3dPZ1Z3cDNpUDVhZ0VEVzdFaXMzek9vRlZxMjV6cVBuZ2E4N2NmQ0lvRmVnZU5KMTdQM0RhOGZrNlRLS3FuT3MtM3RBT1U1WGJOQmZvel9laEhlcjM5encxb2pocDNNTHJERWkzc2FveFIzY3dGaFJhOGJISzlSWGl6Y1U4bmcteTB0aHpJaERwMVBBTFlCWnFIclBDQ3RCOFpuUzQx?oc=5",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "summary": "The Stockton Record reported that SpaceX is set to launch Starlink satellites from California after a two-month gap; the article page was blocked, so details come from SpaceX’s mission page. SpaceX says Falcon 9 is targeting 27 Starlink satellites from SLC-4E at Vandenberg on 18 December, with the booster making its 30th flight and landing on the Of Course I Still Love You droneship."
+    },
     {
       "id": "media-nypost-trump-accounts-monthly-shares-2026-12-18",
       "type": "media",
@@ -1126,6 +1221,19 @@
       "summary": "Broadband Breakfast reports that Toronto-based Anson Funds, which manages about $3 billion, disclosed at the Bloomberg Activism Forum in New York on 8 December that it has built an unspecified stake in Nexstar Media Group and is urging the largest U.S. TV station owner to pursue acquisitions or explore a sale, including a possible sale to Starlink. The article says such a deal could give Starlink Mobile access to Nexstar’s low-band spectrum holdings below 1 GHz; Anson’s Sagar Gupta also wants Nexstar to add directors with AI expertise, and Nexstar declined to comment."
     },
     {
+      "id": "media-herald-cochise-approves-7-2-2026-12-09",
+      "type": "media",
+      "date": "2026-12-09",
+      "title": "Cochise County Planning and Zoning Commission approves use permit for SpaceX data center in 7-2 vote - Herald Review",
+      "source": "Herald Review",
+      "url": "https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "The Herald Review reports that the Cochise County Planning and Zoning Commission voted 7-2 late Wednesday night to approve the land-use permit for SpaceX’s proposed AI data center campus, the Colossus 3 campus, near the Apache Generating Station, after a meeting of almost 10 hours marked by extensive public opposition. The approval adds requirements that SpaceX achieve and maintain net-zero water use through documented and verifiable offsets, and prohibits evaporative spray cooling and misting systems."
+    },
+    {
       "id": "media-yahoo-starlink-mobile-carriers-2026-12-09",
       "type": "media",
       "date": "2026-12-09",
@@ -1179,19 +1287,6 @@
         "AI compute"
       ],
       "summary": "BASENOR reports that SpaceX CFO Bret Johnsen used the Wells Fargo TMT Summit to argue that fully reusable rockets will make orbital compute cheaper than terrestrial data centers, because space offers solar power and avoids land, cooling and permitting bottlenecks. In the summit transcript he also said compute pricing has recently been above SpaceX’s previously stated $30–$50 per watt range, that the company is monetizing compute at significantly better than a one-year payback, and that demand shows no sign of slowing."
-    },
-    {
-      "id": "media-herald-cochise-approves-7-2-2026-12-09",
-      "type": "media",
-      "date": "2026-12-09",
-      "title": "Cochise County Planning and Zoning Commission approves use permit for SpaceX data center in 7-2 vote - Herald Review",
-      "source": "Herald Review",
-      "url": "https://www.myheraldreview.com/news/cochise_county/cochise-county-planning-and-zoning-commission-approves-use-permit-for-spacex-data-center-in-7/article_6581aae3-2b71-4f44-b6ad-5c214e469642.html",
-      "snippet": "",
-      "topics": [
-        "AI compute"
-      ],
-      "summary": "The Herald Review reports that the Cochise County Planning and Zoning Commission voted 7-2 late Wednesday night to approve the land-use permit for SpaceX’s proposed AI data center campus, the Colossus 3 campus, near the Apache Generating Station, after a meeting of almost 10 hours marked by extensive public opposition. The approval adds requirements that SpaceX achieve and maintain net-zero water use through documented and verifiable offsets, and prohibits evaporative spray cooling and misting systems."
     },
     {
       "id": "media-broadband-breakfast-bead-coops-2026-12-08",
