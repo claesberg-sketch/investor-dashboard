@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T07:08:12Z",
+  "updated": "2026-12-21T16:01:02Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,35 @@
     }
   },
   "items": [
+    {
+      "id": "media-space-starship-flight16-timeline-2026-12-21",
+      "type": "media",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T14:53:43Z",
+      "title": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOYk5BcWlGbVZjeUp5dlpPRklvU0NDRlEzX2o0bHFEM2l2MnladTdOSHMwaHNTbkNZRFFMQ3RYVFRoY1dweWcwcllzd3h2V3FzRnpES3FmRmFleDRNWExwMzZUQVlvSXFoMEdVazNVMHFtYkVlWTVzaWlYcHRxSUhKN2l2Vmt5TDdPTjNoeTRhZ0MzM0pCODExR3NnUWtyMFlmRnN2Z09pQUVGWHpzMlBXTDk0QUFmbmlWYnNxNEduYjFMZWRGQXgxUnFFZUxEX21JTFE?oc=5",
+      "snippet": "What time will SpaceX launch Starship Flight 16 double landing test on Dec. 20? (Full timeline) Space",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Space.com’s mission guide, updated on 21 December, says Starship Flight 16 is now set to lift off from Starbase at 4 p.m. EST (22:00 CET) on Monday 21 December, after Sunday’s attempt was aborted by a ground-side fuel leak at the pad. The flight will deliver Starlink satellites and try SpaceX’s first full recovery of both stages, catching the Super Heavy booster and the Ship upper stage."
+    },
+    {
+      "id": "media-motleyfool-buy-price-after-unlock-2026-12-21",
+      "type": "media",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T13:55:01Z",
+      "title": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUjlQTE1jMGhqYXN6ODdGRGcyX2h6SUtWYkhrUk9GSHZTaVE3aU5QN2NseWhqS2ozR1BCcjluRnJJc2tyU0k4UWhGYlQ3YVZjWXRfamswMk1HYmVDRG16MkR2YmVCRURrWTZGcVdhLThaQU5oNmQyODF5YlBDUEVZZXhRRnVsbk91M0ZWWG96Uk1yaEhfUFpOMFdKcmkyeWh2NThFLV9vTF91aU1MWE9jODR2RGZrYndqM256bDN2NGozS2x2MS1zR3pmTEdqdkVJbWlBTFZBeHA0UQ?oc=5",
+      "snippet": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It The Motley Fool",
+      "topics": [
+        "Lock-up"
+      ],
+      "summary": "Motley Fool writer Ryan Vanzo says the 8 December lock-up expiry freed about 798 million shares (around $104 billion), so roughly 4.7 billion of SpaceX’s 13.6 billion shares can now trade and the supply overhang is mostly behind it. He values Starlink plus launch at about $36 a share, sketches $61 bear, $111 base and $211 bull cases depending on AI, and names about $65 as his clear buy price versus a stock near $150."
+    },
     {
       "id": "media-cnbc-starship-flight16-abort-fuel-leak-2026-12-20",
       "type": "media",
@@ -46,6 +75,21 @@
       "snippet": "Democrats target SpaceX in final days of Congress Axios",
       "topics": [],
       "summary": "Axios reported that Democrats are stepping up scrutiny of SpaceX in the final days of this Congress, an early sign of the probes Musk’s companies may face when Democrats control both chambers next year. Thirteen Democratic senators wrote to Commerce Secretary Howard Lutnick alleging BEAD broadband rules were changed to favour SpaceX, and Rep. Sam Liccardo introduced a bill to cut federal support for satellite providers to Ukraine pending a review of any service restrictions."
+    },
+    {
+      "id": "media-space-super-heavy-florida-tanking-2026-12-20",
+      "type": "media",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T05:00:00Z",
+      "title": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos) - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOZ0ZvQ2NaTGlJX1NPYmVHY1QzT3lsVFgtRzlvcVR4MkpBWDRzRVdBRFpIejFXWFFQZWZUU2wwcnpzQnRzc08wVzZMbm1tQy1tRXBPWXFFdDJ4cDJXdERBS3V4TGdHWlc2WnBDYmVGeUltX3VsbXV1c01kU28zSnNuQXVyYUFtY3ZyWkdub05aY20xUXNoUVd6R0h4am1TQV9fcHZkVHIzUnhJNkNQWU1wUjlSOVRUWGcxdkI2ZEdB?oc=5",
+      "snippet": "SpaceX fuels up Starship Super Heavy booster ahead of 1st-ever Florida launch (photos) Space",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Space.com reports that on 18 December SpaceX fuelled Super Heavy Booster 24 on Pad 39A at Kennedy Space Center, the first Starship propellant-loading test ever done in Florida. The booster returns to the Gigabay for engine installs ahead of a static fire in January, as SpaceX prepares the first Florida Starship launch and readies three Florida pads plus the planned $100 billion Starbase Louisiana."
     },
     {
       "id": "media-spacex-dont-panic-documentary-2026-12-20",
@@ -231,6 +275,18 @@
       "summary": "The New York Post reported that Elon Musk promised to donate SpaceX shares to American children’s Trump Accounts every month, quoting his post on X on Thursday night: “SpaceX and I will donate incremental shares every month as more parents activate their kids’ accounts.” It said the post came two days after Musk pledged to start handing out the shares this week, and explained that parents must claim and activate the Treasury-run accounts, which are available to US citizens under 18 with a Social Security number."
     },
     {
+      "id": "media-reuters-musk-monthly-share-donations-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T02:38:00Z",
+      "title": "Elon Musk says SpaceX and he will donate incremental shares monthly - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVW9XdEtDbVpMTFNwVHRRUFJSNFZURkRYbmx3dHpfZDJ3UXdiX2M4T0xMQ244cmM2S0lEMktuXzJ2RU44d1Z2XzdENEl1ZWM3b1dDRVZrNGhXR0hJUE5janBPQmFBUDdQbnkzVDAwTjAwbU1XTTI3UUxJT3lxWDNkdksteF9palAyaXR4aDVJaTlmZnhkTVgxa0EzR3BfTVZoNHA5MXJaMGFtQTFwM18wcTFJV3dOOGZXUzQ0TUdLYw?oc=5",
+      "snippet": "Elon Musk says SpaceX and he will donate incremental shares monthly Reuters",
+      "topics": [],
+      "summary": "Reuters reports that Elon Musk said on 17 December that SpaceX and he will donate additional shares every month as more parents activate their children’s Trump Accounts. It follows his pledge to give one SpaceX share from his own stake to each eligible child with one of the new tax-advantaged accounts (Reuters’ own page was blocked, so this was read from a syndicated copy of the short wire story)."
+    },
+    {
       "id": "media-spaceflightnow-booster24-florida-pad-2026-12-18",
       "type": "media",
       "date": "2026-12-18",
@@ -283,6 +339,18 @@
       "snippet": "",
       "topics": [],
       "summary": "CNBC reported that Rep. William Timmons, a South Carolina Republican who chairs a House military oversight subcommittee, disclosed that he sold his entire disclosed SpaceX stake, worth between $50,001 and $100,000, on 17 November, after buying a stake in the same range on 15 June, the day of SpaceX’s IPO. It said the Space Force awarded SpaceX $1.6 billion in military satellite launch orders during the five months he owned the shares, that there is no evidence he influenced contracting decisions, and that his office did not immediately respond to a request for comment."
+    },
+    {
+      "id": "media-barrons-ark-46-trillion-spacex-2026-12-17",
+      "type": "media",
+      "date": "2026-12-17",
+      "datetime": "2026-12-17T15:07:00Z",
+      "title": "Cathie Wood’s ARK Invest Sees $46 Trillion in SpaceX Profit by 2036 - Barron's",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNeUZpVGxDTmtHa0NaQVRGbFdOWFJRdDg0Y2k1Sl9KY2dPYzdCYUNmc0hGLTRQcEo5aDZob2VGd0xsY3ZHc182QmVJbXJ2aloxaHQ3X0RiSHlOT0xiSVFraFEtak1VUHhYRTNsRmFJc2RTWmhsa3NDYkgzVEh1b0dVVXdISTQ?oc=5",
+      "snippet": "Cathie Wood’s ARK Invest Sees $46 Trillion in SpaceX Profit by 2036 Barron's",
+      "topics": [],
+      "summary": "Barron’s reports that Cathie Wood’s ARK Invest projects trillions of dollars in annual SpaceX profit potential by the mid-2030s, with the headline figure of $46 trillion by 2036, and notes the stock was up 9% from its $135 IPO price going into 17 December. The article is paywalled, so only the headline and opening paragraph could be read and ARK’s detailed assumptions are not covered here."
     },
     {
       "id": "media-cnbc-trump-accounts-tuesday-2026-12-17",
@@ -428,6 +496,18 @@
         "Starlink"
       ],
       "summary": "CNBC reports that Democratic lawmakers led by Rep. Sam Liccardo of California are introducing a House bill, the Ukraine Satellite Communications Accountability Act, that would freeze new government funding and FAA and FCC launch licences for SpaceX until a federal investigation into Starlink and Starshield restrictions in Ukraine is completed. Under the bill NASA would also have to freeze new deals with SpaceX, with few exceptions, and an independent commission would determine who made or approved each restriction and whether any federal official was involved."
+    },
+    {
+      "id": "media-motleyfool-wall-street-right-2027-2026-12-16",
+      "type": "media",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T10:19:02Z",
+      "title": "If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQRGU3VWdSajVtNUJjRHNIYXlaeUY0MkFObXdNS0pndkwyT0M2VGMzcFQ0WWFDOE04dF9zVVltNGpSakNsWHVDWVM0WHZNY0VJbXBjSTVCQ0xJVVZIR2I5a0U5WTR6ckJEd0RXcmplcFdieXlkM2E2QmN2YnNGQmpHYjMwRGQ5d2lOa0tac0ctcVZOVzhCbWE2LTcwVVZRN2xicnpmekpYS29TQ3JGUi1Jbw?oc=5",
+      "snippet": "If Wall Street Is Right, SpaceX Stock Will Be Worth This Much in 2027 The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool writer Jennifer Saibil notes SpaceX’s Q3 sales rose 161%, driven by an 830% jump in Super Intelligence revenue, and that it posted its first GAAP profit, yet the stock is about 10% below its $160 first-day close at 59 times trailing sales. She cites a median Wall Street 12–18-month target of $237.50 (about 64% upside, skewed by one $800 target) and calls the stock a buy only for highly risk-tolerant investors."
     },
     {
       "id": "media-reuters-massey-small-fire-2026-12-16",
@@ -605,6 +685,18 @@
         "Starlink"
       ],
       "summary": "Reuters reports that Syria’s telecommunications regulator has granted SpaceX a licence to provide Starlink satellite internet services in the country, according to state media on Tuesday, 15 December. The National reports that the agreement was signed in Damascus in the presence of Communications and Technology Minister Abdulsalam Haykal, and quotes the regulator as saying the licence “allows access to broadband internet and expands Syria’s telecoms options.”"
+    },
+    {
+      "id": "media-motleyfool-prediction-end-2027-daly-2026-12-15",
+      "type": "media",
+      "date": "2026-12-15",
+      "datetime": "2026-12-15T11:15:02Z",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much by the End of 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXB3ZDkzY2xTNXoyQzA0emF5N3dEdGtTLUZhVU9oU1kxbFV0bnVGVDlIX2llbEc1N0xIaTdCNXFGczZmaEhBZWg4ek1rdlZnVjU5S1ZNZVBrejZSVlRmbVpzQVhCVHZfd0lKdVBSM2NYSHJpbkdFY0R5WjVfaFVJblUtZkVhSGF6bXRCRnNHanVTOTYtbXB2LTNucnlkcko4MFphWThmakU1aGdJSmc?oc=5",
+      "snippet": "Prediction: SpaceX Stock Will Be Worth This Much by the End of 2027 The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool writer Lyle Daly argues the Fed’s 9 December rate hike makes SpaceX’s job harder because it is funding heavy capex ($48.1 billion in nine months against $13.1 billion of operating cash flow) partly with debt, including $32 billion of bonds mostly priced above 8%. Even so, he predicts that if SpaceX meets its $33–37 billion Q1 2027 revenue guidance, a share price around $180 by the end of 2027 is realistic, versus about $139 on 10 December."
     },
     {
       "id": "media-fool-borrowed-32-billion-ai-chips-2026-12-15",
@@ -857,6 +949,32 @@
       "summary": "TIKR recalls that on SpaceX’s third-quarter call Elon Musk called Grok Bot “the fastest growth of a product” he had ever seen, and that Gwynne Shotwell said it had 800,000 paid weekly users, and asks whether that growth can become profit. It argues Grok Bot must earn about what SpaceX gets from renting the same compute, noting Musk wrote in November that the cost of serving Grok Bot was “unsustainably high relative to revenue” and that Anthropic alone agreed to pay $1.25 billion a month for compute through May 2029."
     },
     {
+      "id": "media-yahoo-shotwell-trump-accounts-shares-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T14:31:05Z",
+      "title": "Treasury Sends SpaceX Stock to 2 Million US Kids, Worth 12% Less Than at Pledge - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQ1I2Y1U2ZHF5VUZJaTBoQWhmNGFERjJkWDBZZjhyN1p4TXZYTzV2ZWRXd09yMFVqV2pmU1pnMlFSMURUamtKQTg0WU9jNjZadm5FamJZN1hmTklGTS1HeE8tc2habWtkYmZzZ3kxd1lqaUVMWExwTW1EYzFlMi05Z3JOYTh4Mm1jQktSX3o3dmR5ckh2Nk9XWnBB?oc=5",
+      "snippet": "Treasury Sends SpaceX Stock to 2 Million US Kids, Worth 12% Less Than at Pledge Yahoo Finance",
+      "topics": [],
+      "summary": "This BeInCrypto story, syndicated on Yahoo Finance, reports that the Treasury deposited SpaceX shares gifted by Gwynne and Robert Shotwell into the Trump Accounts of about 2 million children aged 11 to 17 in below-average-income areas, worth about $290 million in total. At the 11 December close of $144.76, each share was worth roughly 12% less than when Shotwell made the pledge in July, though still about $10 above the $135 IPO price."
+    },
+    {
+      "id": "media-space-starlink-1000-deorbit-2026-12-14",
+      "type": "media",
+      "date": "2026-12-14",
+      "datetime": "2026-12-14T14:00:00Z",
+      "title": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOamFWRUk1SVFjVmxFM3J5MzRubEtGZ3E1dGhaSDZfT1h5bWJhSmlVU2VrVk91a2lKN19Ud09jcHY1OF9TQXMzYS1mVExlMFVKVVZncVBiOUY2UzhUZU5KWlE5SjJOVWpCWVhYMVZpTmpxcGYtSDJuRklPelFDQWloZjlPTTBtTmJGSGhzVDNTMzhicEpjOE80WWZrY2ZiaDBqTlZBbHBWdl9fU0dsNFVOTGxkZVhiNHVkRXVOcVBB?oc=5",
+      "snippet": "SpaceX is bringing 1,000 of its Starlink satellites back down to Earth Space",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Space.com reports that Starlink is commanding about 1,000 satellites into controlled deorbit after raising its safety rules to require continuous ground contact, with reentries targeted over open ocean and active collision avoidance on the way down. SpaceX has launched more than 13,000 Starlink satellites, about 11,000 of them active, and plans a next-generation network of about 100,000 satellites launched on Starship."
+    },
+    {
       "id": "media-starlust-flight16-notam-2026-12-14",
       "type": "media",
       "date": "2026-12-14",
@@ -963,6 +1081,44 @@
         "Launch"
       ],
       "summary": "Spaceflight Now reports that SpaceX launched a Falcon 9 from Vandenberg Space Force Base on Sunday evening at 6:10 p.m. PST on USSF-321, also called TH-4, the fourth mission in a series understood to be part of the Space Force’s Space-Based Airborne Moving Target Indicator program. It says booster B1103 landed on the droneship Of Course I Still Love You nearly 8.5 minutes after liftoff on its eighth flight, and that SpaceX won a $4.16 billion contract in May to build the first satellites for the constellation."
+    },
+    {
+      "id": "media-motleyfool-5000-five-years-2026-12-13",
+      "type": "media",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T14:25:02Z",
+      "title": "How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years? - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQX01GdUMzR185bnlBdm1hbjZaN0Fxc21ZVERCcmYwME80QWNCam05ajRIVGl4QVhieThYc2xXVUNxcDhQc1Z5NURpV0RKTjlBbm8xS2pNc1libC01OEpKU1hxZDZCUTFJMXhiRWFOUkYtMDlhSHQ5MHBMcGxvd05zUW5nLW5mbktJWXpNRy1mM2tET3BpUzlyb1JZcEJYRHNiZzVCYkhOM2diTjZB?oc=5",
+      "snippet": "How Much Could $5,000 Invested in SpaceX Today Be Worth in 5 Years? The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool writer Steven Porrello notes SpaceX was trading near its $135 IPO price in early December and that Wall Street expects about $409 billion in annual revenue by 2030. He estimates that even if SpaceX reaches $500 billion of revenue by 2031, $5,000 invested now would grow to only about $6,800, roughly 6.3% a year, which could trail the S&P 500."
+    },
+    {
+      "id": "media-motleyfool-wall-street-prediction-2027-2026-12-13",
+      "type": "media",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T08:00:00Z",
+      "title": "Wall Street's Prediction: This Will Be SpaceX's Stock Price by Year-End 2027 - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNVHlQeGhlMzZ3UkZndjRkanQ1ZHFsWVFIRWoyLXh2cVFjcGJvSy1JdDJPNHFsUU9aM09zQlk0SjBOancxVTVJTFprbHdjWlF4aTdwZFVBM3VtZm9hMmx1b1NJdTFtR2Z1R1lRakV1N1ZzTWNQVE9xOFM4T0ZZWUIxY2lHSVRpdjRSM1FwclhKVTBQa0U?oc=5",
+      "snippet": "Wall Street's Prediction: This Will Be SpaceX's Stock Price by Year-End 2027 The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool writer Trevor Jennewine says AI is now SpaceX’s biggest revenue source, helped by deals to rent computing capacity to Alphabet and Anthropic, while reusable rockets give it a cost edge in launch and Starlink. The median target of $237.50 among 50 analysts tracked by The Wall Street Journal implies 64% upside from about $145, but he warns the stock is expensive and blockbuster IPOs have a poor track record."
+    },
+    {
+      "id": "media-guardian-europe-starlink-rival-2026-12-13",
+      "type": "media",
+      "date": "2026-12-13",
+      "datetime": "2026-12-13T08:00:00Z",
+      "title": "Can Europe create a rival to Elon Musk’s Starlink? - The Guardian",
+      "source": "The Guardian",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM1RmbmRFeXNWVkhOR0pPZDNSV3p2RGlNMm96TWJTUGRVR2dudUkxemJ2Z0hwbVB3cEhRaFhTSFpJdjdSUzFhZnJLNzZEd3Utb2xvTEVHZGxnYmx4U3RXQWdvTXhoNXZ6MHFqV0cwSHpZRnVsTWRiOS1SQUpiTUQzbTdEdjk2amJNQUpIQ3FDZTB0X3paS1VZQkRHc2R6anBRLXZ4LVhFcw?oc=5",
+      "snippet": "Can Europe create a rival to Elon Musk’s Starlink? The Guardian",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "The Guardian examines the EU’s push for “sovereign” rivals to Starlink in mobile satellite services and military communications, including a proposal to reserve direct-to-phone satellite spectrum for European players, which SpaceX opposes. It notes concerns over dependence on Starlink after Ukraine complained about Starshield speed limits and BT paused a Starlink partnership, while European rivals lag far behind SpaceX’s 11,000-plus satellites."
     },
     {
       "id": "media-21",
@@ -1107,6 +1263,20 @@
       "summary": "NPR reports, in a short Morning Edition item by Kory Cook, that the Texas Parks and Wildlife Commission will meet on Friday, 11 December 2026, to discuss a request from SpaceX to purchase roughly 1,300 acres of Boca Chica State Park. The item announces the meeting and does not report an outcome."
     },
     {
+      "id": "media-techcrunch-colossus-64ft-wall-2026-12-11",
+      "type": "media",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T08:00:00Z",
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints? - TechCrunch",
+      "source": "TechCrunch",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOOWpnZFdtd0psY01JOHdBV0JwRFFVUzZFT2QtSU5HY0c5d3E4UUdWZ0ltUkxjaGt2RlY1QWxwX0s1TklORE8wVndTTVU1ajdMdUJ6dWxFTTlKdElWOVFGMlZaTDRtWUU5YURaNmUwbktaYmJGN2RqemdhVUFPWkw5UVhfWW1WanZTeElkRGJzdlhuVWJaWm40cEY2MmpyNDlQVk9yZWY0Zlp5RmZFQUlJMjFEMUZtZFU?oc=5",
+      "snippet": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints? TechCrunch",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "TechCrunch reports SpaceX plans a 64-foot (six-storey) wall around the Southaven, Mississippi power plant that feeds its Colossus data centres, which the mayor says should be operational by the end of January to reduce noise. Neighbours have sued over near-constant noise, and the article notes the wall will not address air pollution, citing an MIT study of high nitrogen-oxide emissions around Colossus 2."
+    },
+    {
       "id": "media-benzinga-cleared-platform-2026-12-11",
       "type": "media",
       "date": "2026-12-11",
@@ -1201,6 +1371,21 @@
       "topics": [
         "Starship"
       ]
+    },
+    {
+      "id": "media-earthjustice-brownsville-permit-challenge-2026-12-10",
+      "type": "media",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T08:00:00Z",
+      "title": "Challenge Launched Against Texas Permit for SpaceX Data Center Power Plant - Earthjustice",
+      "source": "Earthjustice",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOaG5hSUctVjhyRUdYWjNrOUtTalpZZF8yN1R2emJwenFjUHJiUURjTlFuSGlBekFSSk9oNzQ3MF9WWmJwcGt0UDZrb3dLWE1XSkcxTnVHWTRyc0VrU094b2hCM3BraXg4MEpsa1RkZ3dtYUR6MzhHZ0duaHFZR3gwUndxTUhKWWp1Ym1JUFRHSDQxTHAySGFDS1RiLVZxOG9GbGNnWDFpQlBQUmpvemhR?oc=5",
+      "snippet": "Challenge Launched Against Texas Permit for SpaceX Data Center Power Plant Earthjustice",
+      "topics": [
+        "AI compute",
+        "Launch"
+      ],
+      "summary": "Earthjustice says the South Texas Environmental Justice Network filed a motion to overturn the Texas air permit, issued on 16 November 2026, for 43 gas turbines powering SpaceX’s Super Intelligence data centre near Brownsville. The group argues regulators accepted unrealistic emissions projections that keep the plant at 244 tons a year of nitrogen oxides, just under the 250-ton major-source threshold that would require stricter review and public participation."
     },
     {
       "id": "media-reuters-arizona-county-approves-supercomputer-2026-12-10",
@@ -1349,6 +1534,18 @@
         "Direct-to-cell"
       ],
       "summary": "Yahoo Finance reports that SpaceX CFO Bret Johnsen told a Wells Fargo conference on Tuesday that AT&T, Verizon and T-Mobile are “freaked out, creating in essence a cartel to try and stop us” from building Starlink Mobile, adding “But that’s not stopping us.” He said SpaceX has checked the final box in that strategy by acquiring low-band spectrum and plans to combine satellite coverage with a terrestrial U.S. network, using space-based links to backhaul traffic where fiber is unavailable."
+    },
+    {
+      "id": "media-motleyfool-dec16-starship-flight16-2026-12-09",
+      "type": "media",
+      "date": "2026-12-09",
+      "datetime": "2026-12-09T08:00:00Z",
+      "title": "Dec. 16 Could Be a Huge Day for SpaceX Stock - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPRUczVUhLdUpCLXllanVUUlB5eDh5TWY4eERVUE05aUxsWGpvYUZDbjZfbENnb2swYlVPanhCYzF4OFZISDhFaTVyRFNKQlJKUDBvRmZuTGUtUVJSN0ZHQ0RZY1ZNaklWWVNldmZwTHFadXdTeTJDQjRuam1HT3B3MmpDWnBlWU8wVzZoX1Atdw?oc=5",
+      "snippet": "Dec. 16 Could Be a Huge Day for SpaceX Stock The Motley Fool",
+      "topics": [],
+      "summary": "Motley Fool writer Lyle Daly noted air-traffic planning documents pointing to Starship Flight 16 launching as early as 16 December, which would be just 33 days after Flight 15 and the shortest gap between Starship flights so far. He argued a clean flight with both the booster and Ship caught would support the full-reusability case and could lift the stock, which closed at $138 on 9 December."
     },
     {
       "id": "media-financefeeds-first-unlocked-day-2026-12-09",

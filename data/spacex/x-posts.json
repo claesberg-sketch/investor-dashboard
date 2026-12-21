@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T08:08:12+01:00",
+  "updated": "2026-12-21T17:04:10+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,132 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2135037740597285268",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T15:40:39.000Z",
+      "text": "SpaceXAI from 4.8 is expected today and should be about 48.  The next model grok 4.9 should be about opus 5.5 level and grok 5 competitive with what is currently public https://t.co/SW0bcQhkYZ",
+      "summary": "Brian Wang wrote that SpaceX AI’s Grok 4.8 is expected on 21 December and should score about 48, and that Grok 4.9 should be at about Opus 5.5 level, with Grok 5 competitive with today’s public frontier models. He quoted a post relaying a rumour that Grok 4.8 scores 48 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 10,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 750
+      },
+      "url": "https://x.com/nextbigfuture/status/2135037740597285268"
+    },
+    {
+      "id": "2135016437949276170",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T14:16:00.000Z",
+      "text": "Billions in additional revenue for $tsla from megapacks and transformers. Margins might go to 50% https://t.co/88Rhc5oGYU",
+      "summary": "Brian Wang wrote that Megapacks and transformers could add billions in revenue for Tesla, with margins possibly reaching 50%. He quoted a post saying Tesla Energy is reportedly sold out of Megapacks through 2027 after raising prices up to 40%, and that $SPCX is increasingly deploying Megapacks at its AI data centres, with deployment possibly doubling from 10 GW to 20 GW in 2028.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 207,
+        "reposts": 14,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 4920
+      },
+      "url": "https://x.com/nextbigfuture/status/2135016437949276170"
+    },
+    {
+      "id": "2134984552179261783",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T12:09:17.000Z",
+      "text": "Docking confirmed!",
+      "summary": "SpaceX confirmed Crew-13’s Dragon had redocked at the station, which NASA says happened at 13:08 CET on Harmony’s space-facing port with astronauts Jessica Watkins, Luke Delaney, Joshua Kutryk and cosmonaut Sergey Teteryatnikov aboard. NASA says it was the sixth port relocation of a crewed Dragon, and Crew-13 is due home in spring 2027.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 10258,
+        "reposts": 427,
+        "replies": 286,
+        "quotes": 62,
+        "bookmarks": 97,
+        "impressions": 537014
+      },
+      "url": "https://x.com/SpaceX/status/2134984552179261783"
+    },
+    {
+      "id": "2134972592624673188",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T11:21:46.000Z",
+      "text": "Separation confirmed! Dragon will perform one relocation burn to move away from the @Space_Station ahead of redocking at the Harmony module’s space-facing port https://t.co/BMi1pattih",
+      "summary": "SpaceX confirmed Dragon had undocked from the space station and would make one relocation burn before redocking at the Harmony module’s space-facing port. NASA says the move frees Harmony’s forward port for Boeing’s Starliner-1 mission.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6887,
+        "reposts": 631,
+        "replies": 187,
+        "quotes": 59,
+        "bookmarks": 171,
+        "impressions": 474250
+      },
+      "url": "https://x.com/SpaceX/status/2134972592624673188"
+    },
+    {
+      "id": "2134967452060753989",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T11:01:21.000Z",
+      "text": "Crew has ingressed Dragon, the hatch is closed, and Dragon is ready for an on-time port relocation at the @Space_Station https://t.co/eGAxLXyvgB",
+      "summary": "SpaceX said the Crew-13 astronauts had boarded Dragon, closed the hatch and were ready for an on-time port relocation at the International Space Station. It posted at 12:01 CET on 21 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2848,
+        "reposts": 206,
+        "replies": 97,
+        "quotes": 8,
+        "bookmarks": 39,
+        "impressions": 620971
+      },
+      "url": "https://x.com/SpaceX/status/2134967452060753989"
+    },
+    {
+      "id": "2134916098726539762",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T07:37:17.000Z",
+      "text": "Yes https://t.co/TINNy6qytG",
+      "summary": "Elon Musk answered “Yes” to a quoted post claiming Grok is the only politically centred super intelligence and that what Musk did for social media he is now attempting for AI. He posted it at 08:37 CET on 21 December 2026, giving no further detail.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 17093,
+        "reposts": 1842,
+        "replies": 1150,
+        "quotes": 124,
+        "bookmarks": 1012,
+        "impressions": 1509338
+      },
+      "url": "https://x.com/elonmusk/status/2134916098726539762"
+    },
     {
       "id": "2134817823499456965",
       "username": "elonmusk",
