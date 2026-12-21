@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T17:07:37+01:00",
+  "updated": "2026-12-21T08:08:12+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,902 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2134817823499456965",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T01:06:46.000Z",
+      "text": "Grok Bot-to-Bot transfer works https://t.co/C9bZX7d7WB",
+      "summary": "Elon Musk wrote that Grok Bot-to-Bot transfer works, quoting a user who said a SpaceX engineer shipped a fix minutes after his complaint so Grok Bot voice-call transfers now work on iOS. The quoted user called SpaceX’s AI team “the most cracked”, and Musk’s post went out at 02:06 CET on 21 December 2026.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6024,
+        "reposts": 0,
+        "replies": 1001,
+        "quotes": 97,
+        "bookmarks": 524,
+        "impressions": 1630634
+      },
+      "url": "https://x.com/elonmusk/status/2134817823499456965"
+    },
+    {
+      "id": "2134815771863945225",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T00:58:37.000Z",
+      "text": "X is removing the engagement metrics.  Grok link under each post. 420 million more grok users. This could allow post quality to win versus engagement farming. https://t.co/PaBb6MdgIX",
+      "summary": "Brian Wang wrote that X is removing engagement metrics from the main feed and adding a Grok link under each post, which he said could bring 420 million more Grok users. He argued the change could let post quality win over engagement farming.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 23,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 1,
+        "bookmarks": 0,
+        "impressions": 1911
+      },
+      "url": "https://x.com/nextbigfuture/status/2134815771863945225"
+    },
+    {
+      "id": "2134762953823904135",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T21:28:44.000Z",
+      "text": "During propellant load for Flight 16, we experienced a significant leak in our ground side propellant system and flight controllers called an abort to the operation. We expect to complete repairs quickly and are targeting our next launch attempt tomorrow. Weather is significantly improved for a launch attempt on Monday, Dec. 21 and we will have the same 75-minute launch window that opens at 3:00 p.m. CT.",
+      "summary": "SpaceX said a significant leak in its ground-side propellant system during propellant load forced flight controllers to abort the Starship Flight 16 attempt on 20 December. It expects quick repairs and is targeting Monday 21 December, with much better weather and the same 75-minute window opening at 3:00 p.m. CT (22:00 CET).",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 14160,
+        "reposts": 0,
+        "replies": 414,
+        "quotes": 238,
+        "bookmarks": 435,
+        "impressions": 804590
+      },
+      "url": "https://x.com/SpaceX/status/2134762953823904135"
+    },
+    {
+      "id": "2134756778826990060",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-20T21:04:12.000Z",
+      "text": "Postponing Starship launch to tomorrow. \n\nSeveral issues today, including questionable weather, some ships too close to flight path and launchpad glitches, make it prudent to push the date.",
+      "summary": "Elon Musk said SpaceX was postponing the Starship Flight 16 launch to the next day, Monday 21 December. He cited several issues on 20 December: questionable weather, some ships too close to the flight path and launchpad glitches.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 43711,
+        "reposts": 0,
+        "replies": 2459,
+        "quotes": 397,
+        "bookmarks": 809,
+        "impressions": 4659664
+      },
+      "url": "https://x.com/elonmusk/status/2134756778826990060"
+    },
+    {
+      "id": "2134755893149581781",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-20T21:00:41.000Z",
+      "text": "Standing down. Now spacex starship 16 will try tomorrow https://t.co/UdETI50V15",
+      "summary": "Brian Wang relayed SpaceX’s post that it was standing down from the 20 December Starship launch attempt because of a ground-side issue. He wrote that Starship Flight 16 would try again the next day.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 73,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2811
+      },
+      "url": "https://x.com/nextbigfuture/status/2134755893149581781"
+    },
+    {
+      "id": "2134754168870969669",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T20:53:50.000Z",
+      "text": "Standing down from today’s launch attempt due to a ground side issue",
+      "summary": "SpaceX announced it was standing down from the 20 December Starship Flight 16 launch attempt because of a ground-side issue. The post went out at 21:53 CET on 20 December 2026.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11426,
+        "reposts": 0,
+        "replies": 511,
+        "quotes": 243,
+        "bookmarks": 201,
+        "impressions": 891024
+      },
+      "url": "https://x.com/SpaceX/status/2134754168870969669"
+    },
+    {
+      "id": "2134751670328336630",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T20:43:54.000Z",
+      "text": "The Super Heavy booster supporting the first Starship launch in Florida arrived in the Space Coast earlier this month. Learn how teams in Florida are preparing to launch the world’s most powerful rocket https://t.co/xmB7duGxgl",
+      "summary": "SpaceX said the Super Heavy booster for the first Starship launch from Florida arrived on the Space Coast earlier this month. It shared a video on how teams in Florida are preparing to launch the world’s most powerful rocket.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4488,
+        "reposts": 0,
+        "replies": 102,
+        "quotes": 32,
+        "bookmarks": 287,
+        "impressions": 612716
+      },
+      "url": "https://x.com/SpaceX/status/2134751670328336630"
+    },
+    {
+      "id": "2134750602529775668",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T20:39:40.000Z",
+      "text": "Several of the Raptor engines that returned on Starship 42 have already been fired again at our McGregor test site to gather data about reuse https://t.co/MN3HAoOq9R",
+      "summary": "SpaceX said several Raptor engines that flew and returned on Starship 42 have already been fired again at its McGregor test site in Texas. The tests are meant to gather data about engine reuse.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5814,
+        "reposts": 0,
+        "replies": 131,
+        "quotes": 52,
+        "bookmarks": 204,
+        "impressions": 560454
+      },
+      "url": "https://x.com/SpaceX/status/2134750602529775668"
+    },
+    {
+      "id": "2134749114353009114",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T20:33:45.000Z",
+      "text": "Building off the first ever successful return and catch of Starship, this flight will attempt to return and catch both Starship and the Super Heavy booster at the launch site https://t.co/iPc6KLAWik",
+      "summary": "SpaceX said Flight 16 builds on the first-ever successful return and catch of Starship. This flight will attempt to return and catch both the Starship upper stage and the Super Heavy booster at the launch site.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7211,
+        "reposts": 0,
+        "replies": 157,
+        "quotes": 56,
+        "bookmarks": 260,
+        "impressions": 655882
+      },
+      "url": "https://x.com/SpaceX/status/2134749114353009114"
+    },
+    {
+      "id": "2134747854916702574",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T20:28:44.000Z",
+      "text": "Watch Starship Flight 16 https://t.co/aG34jzWeRW",
+      "summary": "SpaceX posted the link to its live webcast of Starship Flight 16 on X on 20 December. That attempt was later called off during propellant load because of a ground-side leak.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 15789,
+        "reposts": 0,
+        "replies": 595,
+        "quotes": 347,
+        "bookmarks": 1500,
+        "impressions": 889795
+      },
+      "url": "https://x.com/SpaceX/status/2134747854916702574"
+    },
+    {
+      "id": "2134744035348943200",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T20:13:34.000Z",
+      "text": "Go for propellant load. Teams will soon begin loading Starship with ~12 million pounds of liquid oxygen and liquid methane https://t.co/Kq9R8fkODi",
+      "summary": "SpaceX said it was go for propellant load for Starship Flight 16. Teams were about to load roughly 12 million pounds of liquid oxygen and liquid methane into the vehicle.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5537,
+        "reposts": 0,
+        "replies": 228,
+        "quotes": 76,
+        "bookmarks": 137,
+        "impressions": 626768
+      },
+      "url": "https://x.com/SpaceX/status/2134744035348943200"
+    },
+    {
+      "id": "2134740220591677848",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T19:58:24.000Z",
+      "text": "Now targeting 3:10 p.m. CT for Starship Flight 16. Webcast will go live ~40 minutes ahead of liftoff → https://t.co/aG34jzWMHu",
+      "summary": "SpaceX said it was now targeting 3:10 p.m. CT (22:10 CET) on 20 December for Starship Flight 16. The webcast was to go live about 40 minutes before liftoff.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5671,
+        "reposts": 0,
+        "replies": 196,
+        "quotes": 156,
+        "bookmarks": 323,
+        "impressions": 576761
+      },
+      "url": "https://x.com/SpaceX/status/2134740220591677848"
+    },
+    {
+      "id": "2134728921463611731",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-20T19:13:30.000Z",
+      "text": "ALL SPACEX investors must know Elon's Grok 5 master plan.\n\nThe C/C++ rewrite takes Grok from &lt;10% compute utilization toward 30–40% (~10–11 day runs). Looped 3.6T Grok 5 starts Christmas Eve.\n\nWatch: https://t.co/hqlbPhVeKm\nRead: https://t.co/EVsarfFpqg",
+      "summary": "Brian Wang linked his video and NextBigFuture article on Elon Musk’s Grok 5 plan, saying SpaceX’s rewrite of its training stack from Google JAX to C/C++ lifts compute utilisation from under 10% toward 30–40%, allowing training runs of about 10–11 days. The article says Grok 4.8 (1.7T parameters) releases next week, a looped 1.8T Grok 4.9 follows in about 3–4 weeks, and the looped 3.6T Grok 5 starts training on Christmas Eve.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 45,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 11,
+        "impressions": 3805
+      },
+      "url": "https://x.com/nextbigfuture/status/2134728921463611731"
+    },
+    {
+      "id": "2134723763589845200",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-20T18:53:01.000Z",
+      "text": "Spacex starship still trying to launch today. In 40 minutes or so. $SPCX https://t.co/9AldgbBOkQ",
+      "summary": "Brian Wang wrote that SpaceX was still trying to launch Starship that day, in about 40 minutes, tagging $SPCX. He quoted SpaceX’s post that the 75-minute window opened at 3:00 p.m. CT (22:00 CET) with weather 45% favourable.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 72,
+        "reposts": 0,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 3152
+      },
+      "url": "https://x.com/nextbigfuture/status/2134723763589845200"
+    },
+    {
+      "id": "2134718289553346720",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-20T18:31:16.000Z",
+      "text": "Allowing us to improve Grok Bot would be super appreciated!\n\nOn Wednesday this week, I will do an hour of Q&amp;A with the SpaceX team about what we can do to make Bot more useful. https://t.co/uq0XdhTHIB",
+      "summary": "Elon Musk asked users to let SpaceX use their data to improve Grok Bot and said he will hold an hour of Q&A with the SpaceX team on Wednesday this week about making the Bot more useful. He was quoting a user who explained that sharing a chat ID let Grok Bot engineers quickly fix a rare bug that had stopped him booking hotels.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 15261,
+        "reposts": 0,
+        "replies": 2081,
+        "quotes": 194,
+        "bookmarks": 856,
+        "impressions": 2000367
+      },
+      "url": "https://x.com/elonmusk/status/2134718289553346720"
+    },
+    {
+      "id": "2134709791477952657",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T17:57:29.000Z",
+      "text": "Starship Flight 16 is set to launch later today during a 75-minute launch window that opens at 3:00 p.m. CT. Live coverage of the mission starts ~40 minutes before launch. Teams are monitoring weather conditions which are currently 45% favorable for liftoff → https://t.co/SlIMVziBwU",
+      "summary": "SpaceX said Starship Flight 16 was set to launch later on 20 December in a 75-minute window opening at 3:00 p.m. CT (22:00 CET). Live coverage would start about 40 minutes before launch, and weather was then 45% favourable.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11949,
+        "reposts": 0,
+        "replies": 480,
+        "quotes": 297,
+        "bookmarks": 614,
+        "impressions": 1336709
+      },
+      "url": "https://x.com/SpaceX/status/2134709791477952657"
+    },
+    {
+      "id": "2134704626389708824",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-20T17:36:58.000Z",
+      "text": "Interesting https://t.co/lLE9zYQdwD",
+      "summary": "Elon Musk called “interesting” an a16z chart of average monthly spend per paying household: $54 for Grok, $45 for Claude, $23 for ChatGPT and $20 for Google One/Gemini. a16z added that ChatGPT has kept spend per payer steady all year while adding the most paying households.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5509,
+        "reposts": 0,
+        "replies": 739,
+        "quotes": 64,
+        "bookmarks": 464,
+        "impressions": 1509977
+      },
+      "url": "https://x.com/elonmusk/status/2134704626389708824"
+    },
+    {
+      "id": "2134696429402963995",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-20T17:04:24.000Z",
+      "text": "Spacex starship flight 16 delayed until Monday $spcx https://t.co/RhkJTZkxsR",
+      "summary": "Brian Wang posted that Starship Flight 16 was delayed until Monday, quoting Elon Musk’s post that the flight was preparing for a Monday launch. SpaceX later moved the attempt up to 20 December before standing down that evening.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 50,
+        "reposts": 0,
+        "replies": 26,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 7155
+      },
+      "url": "https://x.com/nextbigfuture/status/2134696429402963995"
+    },
+    {
+      "id": "2134671113447731499",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-20T15:23:48.000Z",
+      "text": "“Training on your data” in the case of Grok @Bot actually just means being able to figure what to fix when Bot makes mistakes. \n\nIt’s like Tesla FSD:\n\nWe don’t need another million easy examples where the AI/SI gets everything right.\n\nWhat we need to improve Grok Bot are cases where it got something wrong or failed to complete a task, so that we can fix the bug.",
+      "summary": "Elon Musk explained that “training on your data” for Grok Bot means being able to see what to fix when the Bot makes mistakes. Comparing it to Tesla FSD, he said what is needed are cases where Grok Bot got something wrong or failed a task, not another million easy examples it gets right.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 25956,
+        "reposts": 0,
+        "replies": 2749,
+        "quotes": 458,
+        "bookmarks": 1395,
+        "impressions": 4191306
+      },
+      "url": "https://x.com/elonmusk/status/2134671113447731499"
+    },
+    {
+      "id": "2134459230656864631",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-20T01:21:51.000Z",
+      "text": "SpaceX Cape team has conducted the first propellant loading operation with Super Heavy Booster 24 on the Starship pad at LC-39A. The booster will now return to the Gigabay in Florida for engine installs ahead of a planned static fire in January https://t.co/13DVCL5V00",
+      "summary": "SpaceX said its Cape team completed the first propellant loading of Super Heavy Booster 24 on the Starship pad at LC-39A in Florida. The booster now returns to the Gigabay for engine installation ahead of a planned static fire in January.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 14194,
+        "reposts": 0,
+        "replies": 368,
+        "quotes": 162,
+        "bookmarks": 539,
+        "impressions": 1150730
+      },
+      "url": "https://x.com/SpaceX/status/2134459230656864631"
+    },
+    {
+      "id": "2134430783687499789",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T23:28:49.000Z",
+      "text": "Regarding Grok Bot usage limits, we are operating under the principle that either revenue must be at least break even or the user must allow Grok to train on the data. \n\nBoth losing money AND not being able to train to make Grok better is obviously unsustainable.",
+      "summary": "Elon Musk said Grok Bot usage limits follow the principle that either revenue must at least break even or the user must allow Grok to train on the data. He added that losing money and also not being able to train to improve Grok is obviously unsustainable.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 85130,
+        "reposts": 0,
+        "replies": 8658,
+        "quotes": 1812,
+        "bookmarks": 5388,
+        "impressions": 8266218
+      },
+      "url": "https://x.com/elonmusk/status/2134430783687499789"
+    },
+    {
+      "id": "2134429297074925976",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T23:22:54.000Z",
+      "text": "There is some chance Starship will fly tomorrow if weather trends positive",
+      "summary": "Elon Musk said there was some chance Starship would fly the next day, Sunday 20 December, if the weather trended positive. He posted it at 00:22 CET on 20 December, about an hour after saying Flight 16 was preparing for a Monday launch.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 67564,
+        "reposts": 0,
+        "replies": 2807,
+        "quotes": 513,
+        "bookmarks": 1004,
+        "impressions": 7322925
+      },
+      "url": "https://x.com/elonmusk/status/2134429297074925976"
+    },
+    {
+      "id": "2134415601892540529",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T22:28:29.000Z",
+      "text": "Starship Flight 16 preparing for launch on Monday https://t.co/WNyTAxpnYy",
+      "summary": "Elon Musk wrote that Starship Flight 16 was preparing for launch on Monday, quoting SpaceX’s video of Starship moving to the pad at Starbase for stacking. The post went out at 23:28 CET on 19 December 2026.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 25024,
+        "reposts": 0,
+        "replies": 1138,
+        "quotes": 294,
+        "bookmarks": 576,
+        "impressions": 2019554
+      },
+      "url": "https://x.com/elonmusk/status/2134415601892540529"
+    },
+    {
+      "id": "2134363928826159404",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T19:03:09.000Z",
+      "text": "Starship moving to the launch pad at Starbase for stacking ahead of Flight 16 https://t.co/9THBVcwi57",
+      "summary": "SpaceX showed Starship moving to the launch pad at Starbase for stacking ahead of Flight 16. The post went out at 20:03 CET on 19 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 15836,
+        "reposts": 0,
+        "replies": 525,
+        "quotes": 271,
+        "bookmarks": 610,
+        "impressions": 2113519
+      },
+      "url": "https://x.com/SpaceX/status/2134363928826159404"
+    },
+    {
+      "id": "2134323945314886002",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T16:24:17.000Z",
+      "text": "Bandwidth upgrades coming to Starlink https://t.co/ClnILUOApf",
+      "summary": "Elon Musk said bandwidth upgrades are coming to Starlink, quoting @michaelnicollsx. That post says Starlink will start providing near-gigabit speeds to consumers and enterprises from 2027, enabled by the wider bandwidth of the V3 satellites now launching on Starship.",
+      "topics": [
+        "Starlink",
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 17923,
+        "reposts": 0,
+        "replies": 1177,
+        "quotes": 143,
+        "bookmarks": 455,
+        "impressions": 2337110
+      },
+      "url": "https://x.com/elonmusk/status/2134323945314886002"
+    },
+    {
+      "id": "2134322845324808310",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T16:19:54.000Z",
+      "text": "Next episode of the @SpaceX documentary: Catching the Ship! https://t.co/0rE9iIhPNi",
+      "summary": "Elon Musk quoted SpaceX’s post for its documentary “Don’t Panic”, about the team working on full and rapid rocket reusability, and wrote that the next episode will be “Catching the Ship!”. The post went out at 17:19 CET on 19 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 19207,
+        "reposts": 0,
+        "replies": 2448,
+        "quotes": 225,
+        "bookmarks": 1173,
+        "impressions": 2087090
+      },
+      "url": "https://x.com/elonmusk/status/2134322845324808310"
+    },
+    {
+      "id": "2134303024361390398",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T15:01:09.000Z",
+      "text": "Full and rapid reusability of rockets is one of the most daunting engineering challenges humanity has ever undertaken, where getting it right will open our pathway to the stars. \n\nWatch \"Don't Panic\" and go alongside the team who is making it possible. https://t.co/epcfM0lcfQ",
+      "summary": "SpaceX released “Don’t Panic”, a documentary film that follows the team working on full and rapid reusability of rockets. SpaceX calls that one of the most daunting engineering challenges humanity has undertaken and the key to opening a pathway to the stars.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 30304,
+        "reposts": 0,
+        "replies": 1284,
+        "quotes": 833,
+        "bookmarks": 6500,
+        "impressions": 27647508
+      },
+      "url": "https://x.com/SpaceX/status/2134303024361390398"
+    },
+    {
+      "id": "2134297783352045915",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-19T14:40:19.000Z",
+      "text": "Mini 2 is going international. Preorders are now open in the UK, Europe, Australia, and New Zealand for all Residential Max customers.\n\nBattery-powered or plugged in, Mini 2 is compact enough to go anywhere a laptop can → https://t.co/UirXPKXYHa https://t.co/XoQniZzHQ1",
+      "summary": "Starlink opened Mini 2 preorders in the UK, Europe, Australia and New Zealand for all Residential Max customers. It says the Mini 2 runs on battery or plugged in and is compact enough to go anywhere a laptop can.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1622,
+        "reposts": 0,
+        "replies": 154,
+        "quotes": 48,
+        "bookmarks": 112,
+        "impressions": 202294
+      },
+      "url": "https://x.com/Starlink/status/2134297783352045915"
+    },
+    {
+      "id": "2134284318491251151",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T13:46:49.000Z",
+      "text": "Falcon 9 launches the @AmazonLeo LF-04 mission to orbit from Florida https://t.co/pFBewAVXUf",
+      "summary": "SpaceX shared video of Falcon 9 launching Amazon Leo’s LF-04 mission from Florida on 19 December. Space.com reported the rocket carried 24 Amazon Leo satellites on SpaceX’s fourth Amazon Leo mission.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5455,
+        "reposts": 0,
+        "replies": 212,
+        "quotes": 102,
+        "bookmarks": 132,
+        "impressions": 923291
+      },
+      "url": "https://x.com/SpaceX/status/2134284318491251151"
+    },
+    {
+      "id": "2134263723246211419",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T12:24:58.000Z",
+      "text": "Successful deployment of all LF-04 satellites confirmed",
+      "summary": "SpaceX confirmed successful deployment of all LF-04 satellites for Amazon Leo. The post went out at 13:24 CET on 19 December, about an hour after liftoff.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8975,
+        "reposts": 0,
+        "replies": 246,
+        "quotes": 48,
+        "bookmarks": 92,
+        "impressions": 1455235
+      },
+      "url": "https://x.com/SpaceX/status/2134263723246211419"
+    },
+    {
+      "id": "2134249162304557263",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T11:27:07.000Z",
+      "text": "Falcon 9’s first stage has landed on the A Shortfall of Gravitas droneship https://t.co/wz8pNbC9ID",
+      "summary": "SpaceX said the Falcon 9 first stage from the LF-04 mission landed on the A Shortfall of Gravitas droneship. The post went out at 12:27 CET on 19 December 2026.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6485,
+        "reposts": 0,
+        "replies": 264,
+        "quotes": 68,
+        "bookmarks": 132,
+        "impressions": 839487
+      },
+      "url": "https://x.com/SpaceX/status/2134249162304557263"
+    },
+    {
+      "id": "2134247092012929032",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T11:18:53.000Z",
+      "text": "Liftoff! https://t.co/04wev81aYy",
+      "summary": "SpaceX announced liftoff of Falcon 9 with the Amazon Leo LF-04 mission at 12:18 CET on 19 December. Space.com put the launch from Cape Canaveral at 6:18 a.m. EST with 24 satellites on board.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11425,
+        "reposts": 0,
+        "replies": 410,
+        "quotes": 146,
+        "bookmarks": 302,
+        "impressions": 1444838
+      },
+      "url": "https://x.com/SpaceX/status/2134247092012929032"
+    },
+    {
+      "id": "2134243835261989337",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T11:05:57.000Z",
+      "text": "Watch Falcon 9 launch the @AmazonLeo LF-04 mission to orbit https://t.co/HYSwLaAuKM",
+      "summary": "SpaceX posted its live webcast of Falcon 9 launching the Amazon Leo LF-04 mission from Florida. The rocket lifted off about 13 minutes later, at 12:18 CET on 19 December.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8439,
+        "reposts": 0,
+        "replies": 358,
+        "quotes": 126,
+        "bookmarks": 486,
+        "impressions": 588392
+      },
+      "url": "https://x.com/SpaceX/status/2134243835261989337"
+    },
+    {
+      "id": "2134101691779686578",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T01:41:07.000Z",
+      "text": "Taxpayer subsidies are not needed for Starlink https://t.co/CPVQqN5H3s",
+      "summary": "Elon Musk wrote that taxpayer subsidies are not needed for Starlink. He was quoting SpaceX’s post that, where states opt in, Starlink will connect hundreds of thousands of BEAD-eligible households without federal subsidies.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 25162,
+        "reposts": 0,
+        "replies": 1225,
+        "quotes": 155,
+        "bookmarks": 588,
+        "impressions": 1621830
+      },
+      "url": "https://x.com/elonmusk/status/2134101691779686578"
+    },
+    {
+      "id": "2134101343388229731",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-19T01:39:44.000Z",
+      "text": "Starlink gigabit connectivity will also be in commercial airliners https://t.co/32COOIBgYt",
+      "summary": "Elon Musk said Starlink gigabit connectivity will also come to commercial airliners. He was quoting Starlink’s post launching the Aviation Performance Kit, which brings 1 Gbps Wi-Fi to business jets.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11330,
+        "reposts": 0,
+        "replies": 685,
+        "quotes": 97,
+        "bookmarks": 267,
+        "impressions": 1366986
+      },
+      "url": "https://x.com/elonmusk/status/2134101343388229731"
+    },
+    {
+      "id": "2134092756008173941",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-19T01:05:37.000Z",
+      "text": "The fastest WiFi in the sky is available for your aircraft today.\n\nThe Starlink Aviation Performance Kit brings 1 Gbps speeds to Business Jets – from takeoff to touchdown everywhere Starlink covers.\n\nLimited number now available and ready to ship → https://t.co/W7bCwCo2vs https://t.co/hj5XT6yXJ5",
+      "summary": "Starlink launched the Aviation Performance Kit, which brings 1 Gbps Wi-Fi to business jets from takeoff to touchdown wherever Starlink covers. It said a limited number of kits are available now and ready to ship.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2562,
+        "reposts": 0,
+        "replies": 141,
+        "quotes": 73,
+        "bookmarks": 118,
+        "impressions": 1014434
+      },
+      "url": "https://x.com/Starlink/status/2134092756008173941"
+    },
+    {
+      "id": "2134077146549158116",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-19T00:03:35.000Z",
+      "text": "Every American deserves access to affordable, reliable high-speed broadband. \n \nNot only is SpaceX providing ubiquitous broadband connectivity in America today, we have agreed to go “above and beyond” and provide it to BEAD-eligible households without taking any taxpayer money. \n\nWhere states opt in, @Starlink will connect hundreds of thousands of BEAD households without federal subsidies and leave those funds for other priorities.",
+      "summary": "SpaceX said that where states opt in, Starlink will connect hundreds of thousands of BEAD-eligible households without federal subsidies, leaving those funds for other priorities. It framed this as going “above and beyond” on its view that every American deserves affordable, reliable broadband.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 13896,
+        "reposts": 0,
+        "replies": 518,
+        "quotes": 264,
+        "bookmarks": 897,
+        "impressions": 2292537
+      },
+      "url": "https://x.com/SpaceX/status/2134077146549158116"
+    },
+    {
+      "id": "2134054864523051380",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T22:35:03.000Z",
+      "text": "Starlink Mini V2 with integrated battery is awesome for any travel or hiking around the world https://t.co/f04KPBqqwr",
+      "summary": "Elon Musk said the Starlink Mini V2 with its integrated battery is great for travel or hiking anywhere in the world. He was quoting Starlink’s post that the first Mini 2 units are being delivered.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 23659,
+        "reposts": 0,
+        "replies": 1153,
+        "quotes": 144,
+        "bookmarks": 1029,
+        "impressions": 18117446
+      },
+      "url": "https://x.com/elonmusk/status/2134054864523051380"
+    },
+    {
+      "id": "2134010261208252431",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-18T19:37:48.000Z",
+      "text": "We wish you a Mini Christmas\n\nThe first Mini 2s are being delivered, and we can’t wait to see where you take yours → https://t.co/UirXPKXYHa https://t.co/HvS3I7K6un",
+      "summary": "Starlink said the first Mini 2 units are being delivered to customers. It quoted an early user who described the Mini 2 as tougher than v1, with a built-in battery lasting 4 to 4.5 hours, battery LEDs and a kickstand.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2503,
+        "reposts": 0,
+        "replies": 199,
+        "quotes": 63,
+        "bookmarks": 205,
+        "impressions": 19067962
+      },
+      "url": "https://x.com/Starlink/status/2134010261208252431"
+    },
+    {
+      "id": "2133995501670592889",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-18T18:39:09.000Z",
+      "text": "Super Heavy moved to the pad at Starbase ahead of Starship Flight 16 https://t.co/PXZgbcP9oy",
+      "summary": "SpaceX said the Super Heavy booster for Starship Flight 16 moved to the pad at Starbase. The post went out at 19:39 CET on 18 December 2026.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 10781,
+        "reposts": 0,
+        "replies": 344,
+        "quotes": 178,
+        "bookmarks": 421,
+        "impressions": 893990
+      },
+      "url": "https://x.com/SpaceX/status/2133995501670592889"
+    },
+    {
+      "id": "2133993902692548961",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T18:32:48.000Z",
+      "text": "In case you’re wondering why Starship is made of stainless steel, which most people normally think of as too heavy for flying objects https://t.co/Md7mla1Xl1",
+      "summary": "Elon Musk shared a video explaining why Starship is made of stainless steel, a material most people think of as too heavy for flying objects. The quoted post from @dogetothemoon offers a detailed explanation of why Musk switched Starship from carbon fibre to stainless steel.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 18596,
+        "reposts": 0,
+        "replies": 1269,
+        "quotes": 132,
+        "bookmarks": 2865,
+        "impressions": 2856594
+      },
+      "url": "https://x.com/elonmusk/status/2133993902692548961"
+    },
+    {
+      "id": "2133976209784766717",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-18T17:22:30.000Z",
+      "text": "This is the right way to view it https://t.co/pCO5VzpIBt",
+      "summary": "Elon Musk said “this is the right way to view it” about a post on SpaceX’s planned Louisiana spaceport. The quoted post says the $100 billion project would bring Vermilion Parish $25 million a year from land that previously generated $83,000, plus 51,000 projected jobs and $100 million for coastal protection.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 17910,
+        "reposts": 0,
+        "replies": 539,
+        "quotes": 72,
+        "bookmarks": 434,
+        "impressions": 1610025
+      },
+      "url": "https://x.com/elonmusk/status/2133976209784766717"
+    },
     {
       "id": "2133820737563898215",
       "username": "nextbigfuture",

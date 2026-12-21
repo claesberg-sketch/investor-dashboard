@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T16:07:48Z",
+  "updated": "2026-12-21T07:08:12Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -21,6 +21,108 @@
     }
   },
   "items": [
+    {
+      "id": "media-cnbc-starship-flight16-abort-fuel-leak-2026-12-20",
+      "type": "media",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T20:24:42Z",
+      "title": "SpaceX aborts Starship test flight due to fuel leak - CNBC",
+      "source": "CNBC",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBxTmdNeDIzYUhSRjVveHpkMEtrQXJzM2lKdXljek1pbHVSaW5OM0RjcVNiN1RNajBqM1I5UGd0MFFFOXQ5QzBMbGh4ZmtYZi1VOFI4clRKNTVjT3pSN051OG1wQ1FUVmJmQTB0c0dCNjFORWYtMlJkYTlJa1pReTTSAYQBQVVfeXFMUGRKVDNFUHI0cGtrSzd0b0FKWlRza2hxQ3dWRmhybFVpM3g0U0ctRTVkdWR1WnE0VUdIbGdublIyMEN6djhRYUxXdU5BWWh3U0RqOVJ6N2VBNFhRcU5PSExLSW5IUlRDNno4ZllmSFpZdmhIdzVvS0thRHNfSExwQjlUVUFp?oc=5",
+      "snippet": "SpaceX aborts Starship test flight due to fuel leak CNBC",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "SpaceX scrubbed Starship Flight 16 on 20 December about 20 minutes before launch after a leak in its ground-side propellant loading system, spokesperson Dan Huot said on the webcast. SpaceX plans to try again on Monday 21 December with better weather, with Tuesday the last day in the window before a holiday stand-down (summary from Space.com’s report and SpaceX’s post, as the CNBC page itself could not be opened)."
+    },
+    {
+      "id": "media-axios-democrats-target-spacex-2026-12-20",
+      "type": "media",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T12:27:21Z",
+      "title": "Democrats target SpaceX in final days of Congress - Axios",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQaDhQWG14YVIwUEREME1vTkdZX1dpNHBTb3RHWjcyeF80N0NYSUk1cDBNMmE3Z1owcG9CX1BpbE1pUEswSExzWEFwRndOYUUteDF2MlB1QUEzY0RkWEFuNFh2d1duQUV2X3UzYnJkVDgwU3F2TGhJOG5peU1iOFgxUk13?oc=5",
+      "snippet": "Democrats target SpaceX in final days of Congress Axios",
+      "topics": [],
+      "summary": "Axios reported that Democrats are stepping up scrutiny of SpaceX in the final days of this Congress, an early sign of the probes Musk’s companies may face when Democrats control both chambers next year. Thirteen Democratic senators wrote to Commerce Secretary Howard Lutnick alleging BEAD broadband rules were changed to favour SpaceX, and Rep. Sam Liccardo introduced a bill to cut federal support for satellite providers to Ukraine pending a review of any service restrictions."
+    },
+    {
+      "id": "media-spacex-dont-panic-documentary-2026-12-20",
+      "type": "media",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T04:57:11Z",
+      "title": "Don't Panic - SpaceX",
+      "source": "SpaceX",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWnVVcHVQRmVBUVhGZTJmckhGZVdRMzZZQWlkTWNJWk5JU1lZbmNnX3RFYUQ3c3o1U3R4ZEpjaUEtQkFLWFVGb3pfUG5aTkZSN05GajMtUHFhZEtvbFpJ?oc=5",
+      "snippet": "Don't Panic SpaceX",
+      "topics": [],
+      "summary": "“Don’t Panic” is a SpaceX documentary film about the team working on full and rapid reusability of rockets, which SpaceX calls one of the most daunting engineering challenges humanity has undertaken. The video page could not be opened, so this summary is based on SpaceX’s X post announcing the film."
+    },
+    {
+      "id": "media-space-starship-flight16-stacked-2026-12-19",
+      "type": "media",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T17:45:09Z",
+      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pKbWNxWFpqNlFDMHUtNDN6OUtHSVZETS1RMFdXdlNJRXJHMnZCU3lSOTljZ0lUUFppS3dHMjU2THU1YkdrY1h6cjVtRTc2cGt4d29uOVZRZ1JQZG5PSEZXRXcwRGg2RmhNbm5OQXFUMDRGR0FxRlBiVUxtV2VkMGZyYnVGY3ZyM2sxS1plZjR0UW1BNmYtejN3M2w0TV8zdm9FalNOUFcyUEVnVGNmWWticnoxcFFxRVEzTlNEWHZ4WTdORS16LXR1TXR5WkRaNnUzNVJQQQ?oc=5",
+      "snippet": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) Space",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "SpaceX stacked Starship for Flight 16 at Pad 2 at Starbase on 19 December, using the tower’s chopstick arms to place the Ship upper stage on the Super Heavy booster, Space.com reported with photos. The flight plans a booster catch about 6.5 minutes after launch, deployment of 24 Starlink V3 satellites, and a Ship catch about 22.5 hours after liftoff."
+    },
+    {
+      "id": "media-latimes-spacex-millionaires-coast-2026-12-19",
+      "type": "media",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T16:48:00Z",
+      "title": "SpaceX’s new rich are taking over the California coast - Los Angeles Times",
+      "source": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPZGlxVEFmVHgxaUprQmlxLUV6TFpoeTY3VUVfRGZLTHdTRjIxU2dpREJkR3NZN2gzdHRQSlp2cHA3UzlmT0x5NUxxMnZsbGE0X0tTYXJKN1RDTXVlVkx5czVmaENnYlBXR1RJVDdkMVIzMnBrUXZCenBsUFZBTjFuU2xwTGJiYTJjQzdRdXlPRUlmbjJZV2ZNbS1OSEZtRk8yX25tMlNPNFdOV0hLUjJnWGNBOTN4WUpkQWRGazgzbmpfWnp5aDRDT0pYQzhVWFlFbXl3?oc=5",
+      "snippet": "SpaceX’s new rich are taking over the California coast Los Angeles Times",
+      "topics": [],
+      "summary": "The Los Angeles Times reported that newly minted SpaceX millionaires are bidding against each other for ocean-view homes in Manhattan Beach, Hermosa Beach and Palos Verdes, often with cash and off-market deals. Manhattan Beach prices are up 12% and Rolling Hills’ median price rose 27% in November from a year earlier, while Los Angeles County’s fell 4%."
+    },
+    {
+      "id": "media-space-amazon-leo-lf04-launch-2026-12-19",
+      "type": "media",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T15:07:51Z",
+      "title": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOVEIyTU5WYWx3VThZdTJKdFJTMmg0Y0FUVW15MDNoVGlhd2tmYVFjX0JIUkp5TlItbktQbTZZcVZWY1J1SXAzb0xjeWprMEUyX0VKZTc3R21JaFl0cTdudGowSk9CakxUSWtmZDR4MGVwUFhkZTNZN25mSWpjS2VCd2FKTGN5VjhIRC1vcDNiZ0xQVndwVUhlNGw1M1BucXJVWEkxOGxkTkRWcFBudFduUHhUajJpZGEybVE?oc=5",
+      "snippet": "SpaceX launches 24 Amazon internet satellites to orbit from Florida (video, photos) Space",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "A Falcon 9 launched 24 Amazon Leo internet satellites from Cape Canaveral on 19 December at 6:18 a.m. EST (12:18 CET), SpaceX’s fourth of 13 planned Amazon Leo missions, Space.com reported. Amazon Leo, a Starlink competitor, now has about 450 satellites in orbit out of more than 7,000 planned."
+    },
+    {
+      "id": "media-yahoo-cramer-own-spacex-2026-12-19",
+      "type": "media",
+      "date": "2026-12-19",
+      "datetime": "2026-12-19T01:30:00Z",
+      "title": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’ - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPalZPenhfZ2NUcTRJMEZEU3c1Q3NqU0dmWlpudWoxWUZaRjdTNm1BMXFXWjBOclRjYUtjSmtSaEo5bVBzREgyb0FBZmhGSDdidzREMDZZalkxU0JQS1hzTXEzOHR4bjdTR3ktRDZFeGNSb2xCVmV3eWtOMDlEUFljVGtZZUtIRFQ5UGx0UUZqRk9lQzdUX0E?oc=5",
+      "snippet": "‘Own SpaceX’: Jim Cramer Says SPCX Stock Is His Top 10-Year Pick, Calls It an ‘Amazing Company’ and CEO Elon Musk a ‘Visionary’ Yahoo Finance",
+      "topics": [],
+      "summary": "Jim Cramer told Sky News’ Wilfred Frost that SpaceX is the stock he would own for the next 10 years, calling it an “amazing company” and Elon Musk a “visionary” even though he disagrees with Musk’s politics. On Mad Money he also said the failed SpaceX–Tesla merger could prove a blessing in disguise for SpaceX shareholders (summary from the same Benzinga story syndicated on Yahoo Finance)."
+    },
+    {
+      "id": "media-motleyfool-merger-off-10000-2030-2026-12-18",
+      "type": "media",
+      "date": "2026-12-18",
+      "datetime": "2026-12-18T18:01:02Z",
+      "title": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030. - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQXRXS1dneDVVeUxmUmg2cWNWUDdveFpCbEl2THV5cFBqSmlEMDBuZFd4Z0pLaVI2Slp4RTlJS01sMElVZFg2cFkwN0ctYzh3YkJsQ1BldEpYUEVOQUNDRlpERHk0VlNDRUo3bmpvZ2RGaENSMmktMWhXamJSSXplTHRPOU9lMlJCR2Z1REZKdW1rWHY5UmQxTmUxTlFNNG9YOXN2NU15ZFdiRzJPTWwxdTdweXRhTWdrZEp6REdPSFhzWGdYdm9Cd09POWVFLVRDc3pmcVk1NjFXby1kV05vaDdOZw?oc=5",
+      "snippet": "SpaceX and Tesla Just Called Off Their Merger. Here's What $10,000 in SpaceX Stock Could Be Worth by 2030. The Motley Fool",
+      "topics": [],
+      "summary": "With Tesla merger talks ended on 7 December, the Motley Fool argues SpaceX must earn its valuation on its own: Q3 revenue rose 161% to $14.6 billion with $4.4 billion profit, but it lost $413 million over the first nine months and trades at 43 times 2027 earnings estimates. If earnings grow 50% a year to $11.24 per share in 2030 at 30 times earnings, $10,000 becomes $23,280, while 10% growth at 20 times would leave $6,120."
+    },
     {
       "id": "media-spacenews-starlink-starshield-sdn-2026-12-18",
       "type": "media",
