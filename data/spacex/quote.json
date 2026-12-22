@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T01:30:30Z",
+  "updated": "2026-12-22T07:02:14Z",
   "symbol": "SPCX",
   "yahoo": {
     "ok": true,
@@ -19,9 +19,9 @@
     "chartPreviousClose": 146.95,
     "fiftyTwoWeekHigh": 225.64,
     "fiftyTwoWeekLow": 104.83,
-    "fulldayPrice": 153.67,
-    "fulldayChange": -0.33,
-    "fulldayChangePercent": -0.214,
+    "fulldayPrice": 153.24,
+    "fulldayChange": -0.76,
+    "fulldayChangePercent": -0.494,
     "hasPrePostMarketData": true,
     "timezone": "EST",
     "gmtoffset": -18000,
@@ -29,20 +29,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797843600,
-        "end": 1797863400,
+        "end": 1797949800,
+        "start": 1797930000,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797863400,
-        "end": 1797886800,
+        "end": 1797973200,
+        "start": 1797949800,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797886800,
-        "end": 1797901200,
+        "end": 1797987600,
+        "start": 1797973200,
         "gmtoffset": -18000
       }
     },
@@ -24174,20 +24174,25 @@
     {
       "t": 1797604200,
       "c": 154.0,
-      "v": 383562500
+      "v": 383868900
+    },
+    {
+      "t": 1797863400,
+      "c": 151.77000427246094,
+      "v": 96906700
     }
   ],
   "hyperliquid": {
     "ok": true,
     "symbol": "xyz:SPCX",
     "dex": "xyz",
-    "midPx": 153.65,
-    "markPx": 153.65,
-    "oraclePx": 153.66,
-    "prevDayPx": 155.01,
-    "funding": "0.00000625",
-    "dayNtlVlm": 63406992.73340002,
-    "premium": "-0.0000136665",
+    "midPx": 153.195,
+    "markPx": 153.28,
+    "oraclePx": 153.31,
+    "prevDayPx": 155.77,
+    "funding": "0.0000031346",
+    "dayNtlVlm": 61652671.280399986,
+    "premium": "-0.0007292414",
     "cors": "access-control-allow-origin: * (browser fetch works)"
   },
   "fundamentals": {

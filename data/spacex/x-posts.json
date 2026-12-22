@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21T17:04:10+01:00",
+  "updated": "2026-12-22T08:02:13+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,1067 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2135256345037185403",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T06:09:18.000Z",
+      "text": "@anomsiiwa So many amazing people at SpaceX",
+      "summary": "Elon Musk replied to a user that there are so many amazing people at SpaceX. It is a short comment of praise for the company's staff.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 1576,
+        "reposts": 91,
+        "replies": 150,
+        "quotes": 13,
+        "bookmarks": 27,
+        "impressions": 32187
+      },
+      "url": "https://x.com/elonmusk/status/2135256345037185403"
+    },
+    {
+      "id": "2135252921277177887",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T05:55:42.000Z",
+      "text": "Made on Earth by humans https://t.co/ZfeLuHfIg3",
+      "summary": "Elon Musk quoted another post with the line \"Made on Earth by humans\". The quoted content was not readable, so the context is only the quote.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 4859,
+        "reposts": 490,
+        "replies": 561,
+        "quotes": 69,
+        "bookmarks": 131,
+        "impressions": 559178
+      },
+      "url": "https://x.com/elonmusk/status/2135252921277177887"
+    },
+    {
+      "id": "2135247217934176670",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T05:33:02.000Z",
+      "text": "@XFreeze It think that’s quite likely at this point, but the rest of the communications industry will grow too, just much slower than SpaceX",
+      "summary": "Replying to @XFreeze, Elon Musk said it is quite likely at this point that SpaceX becomes the dominant communications company. He added that the rest of the communications industry will grow too, just much slower than SpaceX.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 1495,
+        "reposts": 109,
+        "replies": 115,
+        "quotes": 8,
+        "bookmarks": 39,
+        "impressions": 48888
+      },
+      "url": "https://x.com/elonmusk/status/2135247217934176670"
+    },
+    {
+      "id": "2135246488980639990",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T05:30:08.000Z",
+      "text": "@beffjezos The 1.8T looped model finishes training this week. It’s legit.\n\nThe 3.6T looped starts training end of week. Too big to serve efficiently, but it will be a great teacher / RL evaluator.",
+      "summary": "Replying to @beffjezos, Elon Musk said the 1.8T-parameter looped model finishes training this week and is \"legit\". A 3.6T looped model starts training at the end of the week, which he said is too big to serve efficiently but will be a great teacher and RL evaluator.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3103,
+        "reposts": 174,
+        "replies": 191,
+        "quotes": 53,
+        "bookmarks": 152,
+        "impressions": 113003
+      },
+      "url": "https://x.com/elonmusk/status/2135246488980639990"
+    },
+    {
+      "id": "2135227328619819122",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T04:14:00.000Z",
+      "text": "Team has polled go to proceed past the mid-Chile checkpoint. Starship remains healthy on orbit and on track for a return to Starbase tomorrow https://t.co/QmJG7qLSCr",
+      "summary": "SpaceX said the team polled go to proceed past the mid-Chile checkpoint. Starship remains healthy on orbit and is on track to return to Starbase tomorrow.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7161,
+        "reposts": 667,
+        "replies": 202,
+        "quotes": 79,
+        "bookmarks": 163,
+        "impressions": 270975
+      },
+      "url": "https://x.com/SpaceX/status/2135227328619819122"
+    },
+    {
+      "id": "2135226124686991535",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T04:09:13.000Z",
+      "text": "Spacex starship costs likely will\nDrop to $15 million per launch with a booster and starship catch https://t.co/Vq5uCEVohv",
+      "summary": "Brian Wang wrote that Starship launch costs will likely drop to $15 million per launch with a booster and Starship catch. He quoted another post, which was not readable.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 75,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 2565
+      },
+      "url": "https://x.com/nextbigfuture/status/2135226124686991535"
+    },
+    {
+      "id": "2135210947665125883",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T03:08:54.000Z",
+      "text": "Increases in both Starship payload capacity and Starlink satellite bandwidth will take this to ~100Tb/flight in 2028 https://t.co/eEXWVmUbiL",
+      "summary": "Elon Musk quoted a post and said increases in Starship payload capacity and Starlink satellite bandwidth will take the figure to about 100 Tb per flight in 2028. The quoted post was not readable, so the baseline is not shown here.",
+      "topics": [
+        "Starship",
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8462,
+        "reposts": 800,
+        "replies": 700,
+        "quotes": 80,
+        "bookmarks": 205,
+        "impressions": 988727
+      },
+      "url": "https://x.com/elonmusk/status/2135210947665125883"
+    },
+    {
+      "id": "2135169835537469642",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T00:25:32.000Z",
+      "text": "Liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for catch https://t.co/A0xVIIPper",
+      "summary": "SpaceX posted the liftoff and return of Super Heavy Booster 23, the first V3 booster to launch and return for a catch.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 10480,
+        "reposts": 1279,
+        "replies": 287,
+        "quotes": 140,
+        "bookmarks": 470,
+        "impressions": 577790
+      },
+      "url": "https://x.com/SpaceX/status/2135169835537469642"
+    },
+    {
+      "id": "2135164269738295721",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T00:03:25.000Z",
+      "text": "@vladtenev @SpaceX @TrumpAccounts Nice work getting this done!",
+      "summary": "Replying to @vladtenev, @SpaceX and @TrumpAccounts, Elon Musk wrote \"Nice work getting this done!\". It appears to relate to SpaceX shares for children's accounts, which SpaceX posted about the same day.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 4413,
+        "reposts": 177,
+        "replies": 219,
+        "quotes": 12,
+        "bookmarks": 32,
+        "impressions": 79667
+      },
+      "url": "https://x.com/elonmusk/status/2135164269738295721"
+    },
+    {
+      "id": "2135148038163190229",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T22:58:56.000Z",
+      "text": "What make catching both Starship and its booster so profoundly important is that full reusability is the fundamental breakthrough necessary for humanity to become a multiplanet species",
+      "summary": "Elon Musk wrote that catching both Starship and its booster is profoundly important because full reusability is the fundamental breakthrough needed for humanity to become a multiplanet species.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 57723,
+        "reposts": 4933,
+        "replies": 2360,
+        "quotes": 357,
+        "bookmarks": 1194,
+        "impressions": 4032591
+      },
+      "url": "https://x.com/elonmusk/status/2135148038163190229"
+    },
+    {
+      "id": "2135141196024430752",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T22:31:44.000Z",
+      "text": "Starship is now in a long coast phase around Earth. Teams will monitor Starship’s systems as it orbits Earth for the next ~21 hours. The flight control team has several options to end the mission early and return Starship to precleared areas of the Pacific Ocean if needed, but",
+      "summary": "SpaceX said Starship is in a long coast phase around Earth, with teams monitoring its systems for about the next 21 hours. The flight control team has several options to end the mission early and return Starship to precleared areas of the Pacific Ocean if needed.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 15704,
+        "reposts": 1085,
+        "replies": 225,
+        "quotes": 62,
+        "bookmarks": 239,
+        "impressions": 681131
+      },
+      "url": "https://x.com/SpaceX/status/2135141196024430752"
+    },
+    {
+      "id": "2135140756843069584",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T22:30:00.000Z",
+      "text": "Payload deploy complete. All 24 @Starlink V3 satellites are in orbit https://t.co/sUH9bq9PJj",
+      "summary": "SpaceX said payload deploy is complete and all 24 Starlink V3 satellites are in orbit.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8984,
+        "reposts": 935,
+        "replies": 190,
+        "quotes": 104,
+        "bookmarks": 215,
+        "impressions": 779202
+      },
+      "url": "https://x.com/SpaceX/status/2135140756843069584"
+    },
+    {
+      "id": "2135137980184707386",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-21T22:18:58.000Z",
+      "text": "Starlink enabling real-time video streaming from orbit 🛰️🚀 https://t.co/iu3q6xvXwC",
+      "summary": "Starlink quoted a post to say Starlink is enabling real-time video streaming from orbit.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3114,
+        "reposts": 395,
+        "replies": 165,
+        "quotes": 16,
+        "bookmarks": 107,
+        "impressions": 354077
+      },
+      "url": "https://x.com/Starlink/status/2135137980184707386"
+    },
+    {
+      "id": "2135137118473035847",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T22:15:32.000Z",
+      "text": "Views from orbit powered by @Starlink https://t.co/DrjZgYouCY",
+      "summary": "SpaceX shared views from orbit powered by Starlink, with a video attached.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9015,
+        "reposts": 984,
+        "replies": 217,
+        "quotes": 102,
+        "bookmarks": 425,
+        "impressions": 740462
+      },
+      "url": "https://x.com/SpaceX/status/2135137118473035847"
+    },
+    {
+      "id": "2135133959663296664",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-21T22:02:59.000Z",
+      "text": "Today’s Starlink payload will add up to 24 Terabits of capacity to the constellation https://t.co/YaWBPzo9T2",
+      "summary": "Starlink quoted a post saying that day's Starlink payload will add up to 24 Terabits of capacity to the constellation.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2166,
+        "reposts": 212,
+        "replies": 70,
+        "quotes": 16,
+        "bookmarks": 57,
+        "impressions": 551493
+      },
+      "url": "https://x.com/Starlink/status/2135133959663296664"
+    },
+    {
+      "id": "2135133225840472487",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T22:00:04.000Z",
+      "text": "Each Starlink V3 satellite has >10X the bandwidth of V2 https://t.co/usIA08Dpil",
+      "summary": "Elon Musk quoted a post and stated that each Starlink V3 satellite has more than 10X the bandwidth of V2. This came during Starship Flight 16, which deployed 24 V3 satellites.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11421,
+        "reposts": 1119,
+        "replies": 672,
+        "quotes": 75,
+        "bookmarks": 243,
+        "impressions": 1171034
+      },
+      "url": "https://x.com/elonmusk/status/2135133225840472487"
+    },
+    {
+      "id": "2135132957543161906",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:59:00.000Z",
+      "text": "Deployment of 24 @Starlink V3 satellites underway https://t.co/aVXdExlCON",
+      "summary": "SpaceX said deployment of 24 Starlink V3 satellites was underway.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5868,
+        "reposts": 570,
+        "replies": 137,
+        "quotes": 74,
+        "bookmarks": 174,
+        "impressions": 971578
+      },
+      "url": "https://x.com/SpaceX/status/2135132957543161906"
+    },
+    {
+      "id": "2135128828116611551",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:42:36.000Z",
+      "text": "Starship now in orbit https://t.co/Vy5GAVEa3T",
+      "summary": "Elon Musk quoted a post and wrote \"Starship now in orbit\" during Flight 16. SpaceX itself reported the orbital insertion burn at about the same time.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 13846,
+        "reposts": 1359,
+        "replies": 853,
+        "quotes": 83,
+        "bookmarks": 211,
+        "impressions": 1179461
+      },
+      "url": "https://x.com/elonmusk/status/2135128828116611551"
+    },
+    {
+      "id": "2135128499014787518",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:41:17.000Z",
+      "text": "Starship performs its orbital insertion burn and is now orbiting Earth https://t.co/p1FQZWPc4W",
+      "summary": "SpaceX said Starship performed its orbital insertion burn and is now orbiting Earth.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9366,
+        "reposts": 938,
+        "replies": 214,
+        "quotes": 116,
+        "bookmarks": 230,
+        "impressions": 1450066
+      },
+      "url": "https://x.com/SpaceX/status/2135128499014787518"
+    },
+    {
+      "id": "2135128367041233392",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T21:40:46.000Z",
+      "text": "22 hours until starship catch if all goes as planned",
+      "summary": "Brian Wang replied that there were 22 hours until the Starship catch if all goes as planned.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 581
+      },
+      "url": "https://x.com/nextbigfuture/status/2135128367041233392"
+    },
+    {
+      "id": "2135127761740050755",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:38:21.000Z",
+      "text": "Fourth catch today https://t.co/PmgtlqIhGy",
+      "summary": "Elon Musk quoted a post and wrote \"Fourth catch today\". The context is Flight 16, where the Super Heavy booster was caught by the tower.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 39610,
+        "reposts": 4163,
+        "replies": 1909,
+        "quotes": 269,
+        "bookmarks": 781,
+        "impressions": 1541495
+      },
+      "url": "https://x.com/elonmusk/status/2135127761740050755"
+    },
+    {
+      "id": "2135127636913377552",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:37:52.000Z",
+      "text": "Go for orbit! Starship will soon perform a short burn with a single Raptor engine to enter an ~275 km orbit of Earth https://t.co/tL2WAJfGHa",
+      "summary": "SpaceX said Starship was go for orbit and would soon perform a short single-Raptor burn to enter an orbit of about 275 km.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6378,
+        "reposts": 669,
+        "replies": 135,
+        "quotes": 54,
+        "bookmarks": 168,
+        "impressions": 506951
+      },
+      "url": "https://x.com/SpaceX/status/2135127636913377552"
+    },
+    {
+      "id": "2135126646072168483",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:33:55.000Z",
+      "text": "K3 or bust! https://t.co/jahV8RNR8a",
+      "summary": "Elon Musk quoted a post with \"K3 or bust!\". The quoted content was not readable, so the meaning is not confirmed here.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 6823,
+        "reposts": 714,
+        "replies": 343,
+        "quotes": 41,
+        "bookmarks": 229,
+        "impressions": 968890
+      },
+      "url": "https://x.com/elonmusk/status/2135126646072168483"
+    },
+    {
+      "id": "2135126524030558563",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T21:33:26.000Z",
+      "text": "Booster catch video https://t.co/FlBHv2GseX",
+      "summary": "Brian Wang quoted a post sharing booster catch video from Starship Flight 16.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 80,
+        "reposts": 3,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 2212
+      },
+      "url": "https://x.com/nextbigfuture/status/2135126524030558563"
+    },
+    {
+      "id": "2135124839447081390",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T21:26:45.000Z",
+      "text": "With the booster success and hopefully a starship catch we will have history with the first fully reusable rocket $SPCX https://t.co/JcJFaG7C6d",
+      "summary": "Brian Wang wrote that with the booster success and a hoped-for Starship catch, there will be history with the first fully reusable rocket, tagging $SPCX.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 92,
+        "reposts": 9,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2345
+      },
+      "url": "https://x.com/nextbigfuture/status/2135124839447081390"
+    },
+    {
+      "id": "2135124498743464277",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:25:23.000Z",
+      "text": "Starship launch livestream https://t.co/TO1mtzTDnU",
+      "summary": "Elon Musk quoted a post to share the Starship launch livestream for Flight 16.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9012,
+        "reposts": 917,
+        "replies": 619,
+        "quotes": 57,
+        "bookmarks": 220,
+        "impressions": 1505953
+      },
+      "url": "https://x.com/elonmusk/status/2135124498743464277"
+    },
+    {
+      "id": "2135124257197773185",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:24:26.000Z",
+      "text": "Starship’s ascent burn is complete. Starship is now on a planned suborbital trajectory as teams check systems to confirm we are good to proceed to orbit today https://t.co/L4HuWcjiNZ",
+      "summary": "SpaceX said Starship's ascent burn is complete and it is on a planned suborbital trajectory while teams check systems before proceeding to orbit.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6589,
+        "reposts": 681,
+        "replies": 138,
+        "quotes": 51,
+        "bookmarks": 173,
+        "impressions": 518766
+      },
+      "url": "https://x.com/SpaceX/status/2135124257197773185"
+    },
+    {
+      "id": "2135124215925707195",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:24:16.000Z",
+      "text": "We caught the Booster!! 🚀🚀❤️❤️ https://t.co/NnEtPIrI2j",
+      "summary": "Elon Musk quoted a post and wrote that the booster was caught, with rocket and heart emojis. SpaceX confirmed Super Heavy was caught by the tower on Flight 16.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 136465,
+        "reposts": 11196,
+        "replies": 5577,
+        "quotes": 828,
+        "bookmarks": 2501,
+        "impressions": 4149328
+      },
+      "url": "https://x.com/elonmusk/status/2135124215925707195"
+    },
+    {
+      "id": "2135123748856746223",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T21:22:25.000Z",
+      "text": "Spacex starship flight 16 booster was caught \n$SPCX https://t.co/8BgXUSoid9 https://t.co/JcJFaG7C6d",
+      "summary": "Brian Wang posted that Starship Flight 16's booster was caught, tagging $SPCX, with a link to coverage.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 36,
+        "reposts": 4,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 1801
+      },
+      "url": "https://x.com/nextbigfuture/status/2135123748856746223"
+    },
+    {
+      "id": "2135123539711697034",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:21:35.000Z",
+      "text": "Super Heavy has been caught by Mechazilla! https://t.co/lqsrIwiS50",
+      "summary": "SpaceX announced that Super Heavy was caught by Mechazilla, the launch tower arms.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 73049,
+        "reposts": 10476,
+        "replies": 2012,
+        "quotes": 2434,
+        "bookmarks": 3605,
+        "impressions": 6587249
+      },
+      "url": "https://x.com/SpaceX/status/2135123539711697034"
+    },
+    {
+      "id": "2135122586644189635",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:17:47.000Z",
+      "text": "Hot-staging separation! Starship’s Raptor engines have ignited, and the Super Heavy is boosting back toward Starbase for a catch https://t.co/YmFf7JxJdW",
+      "summary": "SpaceX reported hot-staging separation, with Starship's Raptor engines ignited and the Super Heavy booster heading back toward Starbase for a catch.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7895,
+        "reposts": 979,
+        "replies": 158,
+        "quotes": 65,
+        "bookmarks": 263,
+        "impressions": 564925
+      },
+      "url": "https://x.com/SpaceX/status/2135122586644189635"
+    },
+    {
+      "id": "2135121847352004900",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:14:51.000Z",
+      "text": "Liftoff of Starship! https://t.co/yumdoNmyGE",
+      "summary": "SpaceX announced the liftoff of Starship on Flight 16.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 15815,
+        "reposts": 2374,
+        "replies": 412,
+        "quotes": 302,
+        "bookmarks": 718,
+        "impressions": 794517
+      },
+      "url": "https://x.com/SpaceX/status/2135121847352004900"
+    },
+    {
+      "id": "2135121444560388385",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:13:15.000Z",
+      "text": "Clock has resumed counting down",
+      "summary": "SpaceX said the countdown clock had resumed after the hold.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 4394,
+        "reposts": 232,
+        "replies": 63,
+        "quotes": 10,
+        "bookmarks": 66,
+        "impressions": 707763
+      },
+      "url": "https://x.com/SpaceX/status/2135121444560388385"
+    },
+    {
+      "id": "2135120670585754087",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:10:11.000Z",
+      "text": "T-60 seconds and holding. Teams are using this time for final checks. All systems continue to look good for today’s flight test",
+      "summary": "SpaceX said the countdown was at T-60 seconds and holding while teams did final checks. All systems continued to look good for the flight test.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 2933,
+        "reposts": 229,
+        "replies": 60,
+        "quotes": 11,
+        "bookmarks": 53,
+        "impressions": 505428
+      },
+      "url": "https://x.com/SpaceX/status/2135120670585754087"
+    },
+    {
+      "id": "2135120199313657889",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-21T21:08:18.000Z",
+      "text": "Starship T-0 in 2 minutes",
+      "summary": "Elon Musk posted that Starship was two minutes from T-0 on Flight 16.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 16239,
+        "reposts": 931,
+        "replies": 1055,
+        "quotes": 97,
+        "bookmarks": 219,
+        "impressions": 3372708
+      },
+      "url": "https://x.com/elonmusk/status/2135120199313657889"
+    },
+    {
+      "id": "2135119342614245502",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:04:54.000Z",
+      "text": "Today’s flight will deploy 24 @Starlink V3 satellites, furthering our goal of Starlink becoming 51% of the internet https://t.co/AW4xlzPkqA",
+      "summary": "SpaceX said Flight 16 would deploy 24 Starlink V3 satellites, furthering its goal of Starlink becoming 51% of the internet.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5348,
+        "reposts": 587,
+        "replies": 116,
+        "quotes": 39,
+        "bookmarks": 157,
+        "impressions": 495680
+      },
+      "url": "https://x.com/SpaceX/status/2135119342614245502"
+    },
+    {
+      "id": "2135119189954449479",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:04:18.000Z",
+      "text": "The mission profile for Starship Flight 16 https://t.co/5rgTraIINP",
+      "summary": "SpaceX posted the mission profile for Starship Flight 16.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4706,
+        "reposts": 509,
+        "replies": 63,
+        "quotes": 40,
+        "bookmarks": 297,
+        "impressions": 457255
+      },
+      "url": "https://x.com/SpaceX/status/2135119189954449479"
+    },
+    {
+      "id": "2135119159746851230",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:04:10.000Z",
+      "text": "Our Starlink production facility in Bastrop, Texas, is home to the production of @Starlink user terminals and where our future SI satellites, Starmind, will be built https://t.co/3iz9UPloZj",
+      "summary": "SpaceX highlighted its Starlink production facility in Bastrop, Texas, where Starlink user terminals are made. It said its future SI satellites, Starmind, will be built there.",
+      "topics": [
+        "Starlink",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3133,
+        "reposts": 349,
+        "replies": 72,
+        "quotes": 39,
+        "bookmarks": 219,
+        "impressions": 875483
+      },
+      "url": "https://x.com/SpaceX/status/2135119159746851230"
+    },
+    {
+      "id": "2135118597634789557",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:01:56.000Z",
+      "text": "Join the team working to build the infrastructure to help us understand the true nature of the universe → https://t.co/3LUwSLlboL",
+      "summary": "SpaceX invited people to join the team building infrastructure to help understand the true nature of the universe, with a careers link.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 830,
+        "reposts": 83,
+        "replies": 18,
+        "quotes": 0,
+        "bookmarks": 37,
+        "impressions": 115976
+      },
+      "url": "https://x.com/SpaceX/status/2135118597634789557"
+    },
+    {
+      "id": "2135118325709426849",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T21:00:52.000Z",
+      "text": "At our supercomputer sites, we are committed to creating jobs and hiring locally, investing in critical infrastructure, expanding local tax bases, and working alongside communities to build a future that benefits the people who live there → https://t.co/vLsyeGEVOF https://t.co/oue9J7DDBG",
+      "summary": "SpaceX said that at its supercomputer sites it is committed to creating jobs, hiring locally, investing in critical infrastructure and expanding local tax bases. It linked to a page with more detail.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3089,
+        "reposts": 331,
+        "replies": 63,
+        "quotes": 11,
+        "bookmarks": 104,
+        "impressions": 305805
+      },
+      "url": "https://x.com/SpaceX/status/2135118325709426849"
+    },
+    {
+      "id": "2135117899509776810",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T20:59:10.000Z",
+      "text": "$spcx will 1000x payload to space by 2030 or 2031 https://t.co/7uOldz9ZOW",
+      "summary": "Brian Wang wrote that $SPCX will increase payload to space 1000x by 2030 or 2031. He linked a post as support.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 121,
+        "reposts": 13,
+        "replies": 1,
+        "quotes": 1,
+        "bookmarks": 8,
+        "impressions": 3103
+      },
+      "url": "https://x.com/nextbigfuture/status/2135117899509776810"
+    },
+    {
+      "id": "2135116430555091436",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:53:20.000Z",
+      "text": "Starship is changing how humanity launches to space. Full and rapid reusability will make space access look like air travel—thousands of vehicles moving safely through the skies. After Flight 15’s first return and tower catch, a new era is underway https://t.co/rHcgxC5aiN",
+      "summary": "SpaceX said full and rapid reusability will make space access look like air travel, with thousands of vehicles moving through the skies. It pointed to Flight 15's first return and tower catch as the start of a new era.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5418,
+        "reposts": 599,
+        "replies": 151,
+        "quotes": 39,
+        "bookmarks": 197,
+        "impressions": 609004
+      },
+      "url": "https://x.com/SpaceX/status/2135116430555091436"
+    },
+    {
+      "id": "2135112233546108970",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:36:39.000Z",
+      "text": "Propellant load is underway for today’s launch",
+      "summary": "SpaceX said propellant load was underway for the day's Starship launch.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4428,
+        "reposts": 390,
+        "replies": 110,
+        "quotes": 30,
+        "bookmarks": 70,
+        "impressions": 555013
+      },
+      "url": "https://x.com/SpaceX/status/2135112233546108970"
+    },
+    {
+      "id": "2135110994649370726",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T20:31:44.000Z",
+      "text": "The launch show is about to start https://t.co/JcJFaG7C6d",
+      "summary": "Brian Wang quoted a post saying the launch show was about to start.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 30,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2622
+      },
+      "url": "https://x.com/nextbigfuture/status/2135110994649370726"
+    },
+    {
+      "id": "2135110788457414910",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T20:30:55.000Z",
+      "text": "Weather looks good for launch of spacex starship flight 16 https://t.co/kBfPTXcF76",
+      "summary": "Brian Wang quoted a post saying weather looked good for the launch of Starship Flight 16.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 35,
+        "reposts": 2,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 1672
+      },
+      "url": "https://x.com/nextbigfuture/status/2135110788457414910"
+    },
+    {
+      "id": "2135109818964717922",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:27:03.000Z",
+      "text": "Watch Starship Flight 16 https://t.co/Hn6kdGP8w2",
+      "summary": "SpaceX shared the link to watch Starship Flight 16.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 43610,
+        "reposts": 5765,
+        "replies": 2765,
+        "quotes": 959,
+        "bookmarks": 3735,
+        "impressions": 2582765
+      },
+      "url": "https://x.com/SpaceX/status/2135109818964717922"
+    },
+    {
+      "id": "2135106194687570190",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T20:12:39.000Z",
+      "text": "Go for propellant load. Liftoff is targeted for 3:10 p.m. CT https://t.co/PfzJ3KCHsr",
+      "summary": "SpaceX said it was go for propellant load, with liftoff targeted for 3:10 p.m. CT.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8189,
+        "reposts": 920,
+        "replies": 271,
+        "quotes": 164,
+        "bookmarks": 269,
+        "impressions": 1147034
+      },
+      "url": "https://x.com/SpaceX/status/2135106194687570190"
+    },
+    {
+      "id": "2135091171445903834",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T19:12:58.000Z",
+      "text": "Starship Flight 16 is targeted to lift off from Starbase later today during a 75-minute window that opens at 3:00 p.m. CT. Live coverage of the mission begins ~40 minutes before launch → https://t.co/Hn6kdGPGlA https://t.co/AQ9ka8ouji",
+      "summary": "SpaceX said Starship Flight 16 was targeted to lift off from Starbase later that day in a 75-minute window opening at 3:00 p.m. CT. Live coverage was to begin about 40 minutes before launch.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9995,
+        "reposts": 1305,
+        "replies": 289,
+        "quotes": 210,
+        "bookmarks": 627,
+        "impressions": 605243
+      },
+      "url": "https://x.com/SpaceX/status/2135091171445903834"
+    },
+    {
+      "id": "2135090250452173173",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-21T19:09:18.000Z",
+      "text": "Safe superintelligence takes rigorous engineering and standards that hold up across models and the systems that run them.\n\nWe’ve joined the Frontier Model Forum to help identify risks early and strengthen safeguards across the industry. https://t.co/5shSEAKEJh",
+      "summary": "SpaceX Super Intelligence said safe superintelligence takes rigorous engineering and standards that hold up across models and systems. It said it has joined the Frontier Model Forum to help identify risks early and strengthen industry safeguards.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 4316,
+        "reposts": 361,
+        "replies": 77,
+        "quotes": 20,
+        "bookmarks": 273,
+        "impressions": 125921
+      },
+      "url": "https://x.com/SpaceXSI/status/2135090250452173173"
+    },
+    {
+      "id": "2135084154891173900",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-21T18:45:05.000Z",
+      "text": "Every child receiving these shares owns a piece of the company building their future.\n \nEvery launch, every @Starlink satellite, every advancement of super intelligence with @Grok, and every step toward making life multiplanetary — they have a stake in it.\n \nThe next generation https://t.co/pCzlEMJJdu",
+      "summary": "SpaceX quoted a post and said every child receiving these shares owns a piece of the company building their future, including launches, Starlink satellites, Grok and multiplanetary life. The quoted post was not readable, but it appears to concern SpaceX shares for children.",
+      "topics": [
+        "Starlink",
+        "Grok",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 25534,
+        "reposts": 3047,
+        "replies": 1097,
+        "quotes": 285,
+        "bookmarks": 755,
+        "impressions": 719695
+      },
+      "url": "https://x.com/SpaceX/status/2135084154891173900"
+    },
+    {
+      "id": "2135052464453734782",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-21T16:39:09.000Z",
+      "text": "Spacex starship flight 16 is lokkkbg good for launch today https://t.co/1QcMURvGof https://t.co/eOFB9X7ZRe",
+      "summary": "Brian Wang wrote that Starship Flight 16 was looking good for launch that day, with links to supporting posts.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 71,
+        "reposts": 5,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 2563
+      },
+      "url": "https://x.com/nextbigfuture/status/2135052464453734782"
+    },
     {
       "id": "2135037740597285268",
       "username": "nextbigfuture",
