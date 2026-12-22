@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T08:02:13+01:00",
+  "updated": "2026-12-22T17:01:49+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,25 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2135404936447889785",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T15:59:45.000Z",
+      "text": "Arizona Attorney General Kris Mayes continues to mislead Arizonans about SpaceX’s proposed supercomputer project in Cochise County.\n\nThe project represents a $50 billion investment, thousands of good paying jobs, and significant tax revenue for local schools and public services. https://t.co/3UmQaUdvzD https://t.co/zJGtLHtlGQ",
+      "summary": "SpaceX said Arizona Attorney General Kris Mayes keeps misleading Arizonans about its proposed supercomputer project in Cochise County. It describes the project as a $50 billion investment bringing thousands of jobs and tax revenue for local schools and public services.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 308,
+        "reposts": 52,
+        "replies": 10,
+        "quotes": 4,
+        "bookmarks": 13,
+        "impressions": 40416
+      },
+      "url": "https://x.com/SpaceX/status/2135404936447889785"
+    },
     {
       "id": "2135256345037185403",
       "username": "elonmusk",
