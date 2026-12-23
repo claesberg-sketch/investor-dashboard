@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T01:30:40Z",
+  "updated": "2026-12-23T07:02:22Z",
   "symbol": "SPCX",
   "yahoo": {
     "ok": true,
@@ -19,9 +19,9 @@
     "chartPreviousClose": 149.25,
     "fiftyTwoWeekHigh": 225.64,
     "fiftyTwoWeekLow": 104.83,
-    "fulldayPrice": 151.34,
-    "fulldayChange": -0.43,
-    "fulldayChangePercent": -0.283,
+    "fulldayPrice": 151.57,
+    "fulldayChange": -0.2,
+    "fulldayChangePercent": -0.132,
     "hasPrePostMarketData": true,
     "timezone": "EST",
     "gmtoffset": -18000,
@@ -29,20 +29,20 @@
     "currentTradingPeriod": {
       "pre": {
         "timezone": "EST",
-        "start": 1797930000,
-        "end": 1797949800,
+        "end": 1798036200,
+        "start": 1798016400,
         "gmtoffset": -18000
       },
       "regular": {
         "timezone": "EST",
-        "start": 1797949800,
-        "end": 1797973200,
+        "end": 1798059600,
+        "start": 1798036200,
         "gmtoffset": -18000
       },
       "post": {
         "timezone": "EST",
-        "start": 1797973200,
-        "end": 1797987600,
+        "end": 1798074000,
+        "start": 1798059600,
         "gmtoffset": -18000
       }
     },
@@ -24266,13 +24266,13 @@
     "ok": true,
     "symbol": "xyz:SPCX",
     "dex": "xyz",
-    "midPx": 151.325,
-    "markPx": 151.34,
-    "oraclePx": 151.34,
-    "prevDayPx": 153.62,
+    "midPx": 151.625,
+    "markPx": 151.63,
+    "oraclePx": 151.6,
+    "prevDayPx": 153.49,
     "funding": "0.00000625",
-    "dayNtlVlm": 86706578.5432,
-    "premium": "-0.0000991146",
+    "dayNtlVlm": 90513520.89659996,
+    "premium": "0.0001649077",
     "cors": "access-control-allow-origin: * (browser fetch works)"
   },
   "fundamentals": {

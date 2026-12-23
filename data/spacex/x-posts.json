@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T17:01:49+01:00",
+  "updated": "2026-12-23T08:05:49+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,1070 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2135584446636286290",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-23T03:53:03.000Z",
+      "text": "@SciGuySpace Heat shield worked. Spacex was right.",
+      "summary": "Brian Wang replied to a SpaceX-related post saying the heat shield worked and SpaceX was right. It is a short comment on the Starship Flight 16 re-entry.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 10,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 202
+      },
+      "url": "https://x.com/nextbigfuture/status/2135584446636286290"
+    },
+    {
+      "id": "2135565993967546422",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T02:39:44.000Z",
+      "text": "RT @ItsAllPoliticss: Musk makes American History: Reusable spaceships, 20 billion to American kids through SpaceX shares, Blindsight for th…",
+      "summary": "Elon Musk reposted a clip arguing he made American history with reusable spaceships and SpaceX shares for American children. The post text is cut off in the feed.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 479,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 476598
+      },
+      "url": "https://x.com/elonmusk/status/2135565993967546422"
+    },
+    {
+      "id": "2135564478880125399",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T02:33:43.000Z",
+      "text": "RT @arstechnica: SpaceX just seized the \"holy grail\" of rocketry on the mudflats of South Texas https://t.co/vdv3NS6uP5",
+      "summary": "Musk reposted Ars Technica's story that SpaceX seized the \"holy grail\" of rocketry at its South Texas site. It refers to the full recovery of Starship and its booster.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 147,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 427551
+      },
+      "url": "https://x.com/elonmusk/status/2135564478880125399"
+    },
+    {
+      "id": "2135563076351185127",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T02:28:08.000Z",
+      "text": "SpaceX began with a Mariachi Band party https://t.co/rKDwtkAsMT",
+      "summary": "Musk posted that SpaceX began with a Mariachi Band party, with an attached video. It is a light personal look back at the company's early days.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 10196,
+        "reposts": 887,
+        "replies": 905,
+        "quotes": 79,
+        "bookmarks": 320,
+        "impressions": 1037428
+      },
+      "url": "https://x.com/elonmusk/status/2135563076351185127"
+    },
+    {
+      "id": "2135553934643392729",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T01:51:49.000Z",
+      "text": "RT @sourceryy: Starcloud CEO @PhilipJohnston expects SpaceX to have a \"near monopoly on launch\" for the next 5–10 years:\n\n\"Starship is way…",
+      "summary": "Musk reposted a quote from Starcloud CEO Philip Johnston expecting SpaceX to hold a near monopoly on launch for the next 5-10 years. The quote begins by saying Starship is far ahead; the rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 153,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 416768
+      },
+      "url": "https://x.com/elonmusk/status/2135553934643392729"
+    },
+    {
+      "id": "2135550635559010609",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T01:38:42.000Z",
+      "text": "RT @ProfSteveKeen: SpaceX caught Starship with chopsticks on its very first try.\n\nSome people called it a $60 million waste because the boo…",
+      "summary": "Musk reposted Steve Keen noting SpaceX caught Starship with chopsticks on its first try. The post recalls that some called the tower a $60 million waste.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 154,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 449838
+      },
+      "url": "https://x.com/elonmusk/status/2135550635559010609"
+    },
+    {
+      "id": "2135549794382676299",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T01:35:22.000Z",
+      "text": "RT @CBSEveningNews: Wrapping up a successful test flight, a SpaceX Starship rocket dropped out of orbit Tuesday and plunged back to Earth b…",
+      "summary": "Musk reposted CBS Evening News on a successful Starship test flight that dropped out of orbit on Tuesday and returned to Earth. The remainder of the post is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 191,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 415498
+      },
+      "url": "https://x.com/elonmusk/status/2135549794382676299"
+    },
+    {
+      "id": "2135522303119368644",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T23:46:07.000Z",
+      "text": "In 2013, Richard Bowles Ariane space said reusability of rockets is dream. Partial reusability with boosters and farings reused (80%) has existed for over 600 falcon 9 launches. Now full reusable rocket catches has happened with SpaceX Starship. Ariane can try to catch the supermen and superwomen of SpaceX. $SPCX.  https://t.co/yNCq46tPfE",
+      "summary": "Brian Wang recalled that in 2013 an Ariane executive called rocket reusability a dream, while Falcon 9 has since reused boosters and fairings over 600 times. He says Starship has now achieved a full reusable catch and tags $SPCX.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 126,
+        "reposts": 11,
+        "replies": 12,
+        "quotes": 0,
+        "bookmarks": 11,
+        "impressions": 4643
+      },
+      "url": "https://x.com/nextbigfuture/status/2135522303119368644"
+    },
+    {
+      "id": "2135517064538226884",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T23:25:18.000Z",
+      "text": "RT @TrungTPhan: Elon calling the Starship chopsticks catch almost exactly 5 years ago today:\n\n\"Instead of putting landing legs on the boost…",
+      "summary": "Musk reposted Trung Phan noting Elon predicted the chopsticks catch almost exactly five years ago, saying a booster would not need landing legs. The rest of the quote is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 168,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 404512
+      },
+      "url": "https://x.com/elonmusk/status/2135517064538226884"
+    },
+    {
+      "id": "2135492132551196674",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T21:46:14.000Z",
+      "text": "Three starships deployed 76 Spacex starlink v3 satellites with over 10 % of the capacity of the v2 mini satellites deployed with 400 falcon 9 launches https://t.co/PSLxTKXWJo",
+      "summary": "Brian Wang wrote that three Starships have deployed 76 Starlink V3 satellites carrying over 10% of the capacity of the V2 mini satellites launched on about 400 Falcon 9 flights. A link is attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 72,
+        "reposts": 9,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 6,
+        "impressions": 2063
+      },
+      "url": "https://x.com/nextbigfuture/status/2135492132551196674"
+    },
+    {
+      "id": "2135491927021932996",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T21:45:25.000Z",
+      "text": "Humanity now has a fully reusable rocket.\n \nStarship Flight 16 marked the first time that an orbital rocket has been recovered in its entirety, the fundamental breakthrough needed to make life multiplanetary → https://t.co/nMgQ5gtfUi https://t.co/GisEzMkHH4",
+      "summary": "SpaceX said humanity now has a fully reusable rocket, as Starship Flight 16 was the first time an orbital rocket was recovered in its entirety. It called this the fundamental breakthrough needed for a multiplanetary life.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 60708,
+        "reposts": 10582,
+        "replies": 1622,
+        "quotes": 1685,
+        "bookmarks": 4450,
+        "impressions": 2553869
+      },
+      "url": "https://x.com/SpaceX/status/2135491927021932996"
+    },
+    {
+      "id": "2135483504854991335",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T21:11:57.000Z",
+      "text": "RT @Not_the_Bee: SpaceX accomplishes double catch of Starship and Super Heavy booster 🥳\nhttps://t.co/VD0hqP1eXi",
+      "summary": "Musk reposted Not the Bee reporting SpaceX's double catch of Starship and the Super Heavy booster. A video is attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 195,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 486254
+      },
+      "url": "https://x.com/elonmusk/status/2135483504854991335"
+    },
+    {
+      "id": "2135483144447168877",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T21:10:31.000Z",
+      "text": "RT @billlee: +1 humanity.  well done @elonmusk @spacex",
+      "summary": "Musk reposted Bill Lee praising the achievement as a plus for humanity and congratulating Musk and SpaceX.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 110,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 482750
+      },
+      "url": "https://x.com/elonmusk/status/2135483144447168877"
+    },
+    {
+      "id": "2135482370329600205",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T21:07:27.000Z",
+      "text": "RT @FutureJurvetson: For the first time in human history, an orbital rocket was fully recovered.\n\nThe booster, and now the upper starship s…",
+      "summary": "Musk reposted Steve Jurvetson saying that for the first time an orbital rocket was fully recovered, both booster and the Starship upper stage. The rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 233,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 502674
+      },
+      "url": "https://x.com/elonmusk/status/2135482370329600205"
+    },
+    {
+      "id": "2135481266715685130",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T21:03:03.000Z",
+      "text": "RT @sciam: SpaceX just did what no one has done before: return an entire orbital rocket to Earth. Starship’s Flight 16 was a historic succe…",
+      "summary": "Musk reposted Scientific American saying SpaceX returned an entire orbital rocket to Earth on the historic Starship Flight 16. The rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 353,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 503894
+      },
+      "url": "https://x.com/elonmusk/status/2135481266715685130"
+    },
+    {
+      "id": "2135475266306691300",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:39:13.000Z",
+      "text": "RT @cb_doge: Liftoff, booster catch, Starship catch, all in one incredible flight. 🔥 https://t.co/itk0sZbD5w",
+      "summary": "Musk reposted a clip calling the flight one incredible sequence of liftoff, booster catch and Starship catch.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 614,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 465816
+      },
+      "url": "https://x.com/elonmusk/status/2135475266306691300"
+    },
+    {
+      "id": "2135474993312264221",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:38:08.000Z",
+      "text": "RT @NASASpaceflight: Starship Flight 16 - Ship 43 has been CAUGHT after Booster 23 was also CAUGHT. The entire orbital-class launch vehicle…",
+      "summary": "Musk reposted NASASpaceflight saying Starship Flight 16 Ship 43 was caught after Booster 23 was also caught. It notes the entire orbital-class launch vehicle was recovered.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 625,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 478830
+      },
+      "url": "https://x.com/elonmusk/status/2135474993312264221"
+    },
+    {
+      "id": "2135474880154136860",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:37:41.000Z",
+      "text": "RT @cspan: \"The holy grail!\"\n \n@SpaceX starship is caught/recovered. https://t.co/HeljFpzQmN",
+      "summary": "Musk reposted C-SPAN coverage quoting \"The holy grail!\" as SpaceX's Starship is caught and recovered.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 203,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 469440
+      },
+      "url": "https://x.com/elonmusk/status/2135474880154136860"
+    },
+    {
+      "id": "2135474617397739889",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:36:38.000Z",
+      "text": "RT @ABC: JUST IN: SpaceX has achieved a historic \"double catch.\" Starship returned to the launch site in Texas and was successfully caught…",
+      "summary": "Musk reposted ABC News reporting a historic SpaceX double catch, with Starship returning to its Texas launch site and being caught.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 184,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 475446
+      },
+      "url": "https://x.com/elonmusk/status/2135474617397739889"
+    },
+    {
+      "id": "2135472700198211732",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T20:29:01.000Z",
+      "text": "Spacex caught starship. And caught booster yesterday. Full reusability. Will be easy to reuse booster. No high speed re-entry. 35 booster reuses would save 1000 engines\n\nRe using upper stage 5 times and reusing 35 boosters would mean 39 engines would do the work of 1070\nEngines. $SPCX",
+      "summary": "Brian Wang said SpaceX caught Starship after catching the booster a day earlier, giving full reusability. He estimates 35 booster reuses plus five ship reuses would let 39 engines do the work of 1,070.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 72,
+        "reposts": 8,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 1962
+      },
+      "url": "https://x.com/nextbigfuture/status/2135472700198211732"
+    },
+    {
+      "id": "2135470131757412724",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T20:18:49.000Z",
+      "text": "Reusability costs.  Should be as easy to reuse the booster as it is to reuse the Falcon 9 booster. No highspeed reentry issues. 32 engines reused. Some reuse of the Starship upper stage helps costs. More older upper stages can be converted into space stations. They can also finish off with a non-return payload. $SPCX",
+      "summary": "Brian Wang argued booster reuse should be as easy as Falcon 9's since there is no high-speed re-entry, with 32 engines reused. He adds that some upper-stage reuse helps costs and old stages could become space stations.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 42,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 5,
+        "impressions": 2715
+      },
+      "url": "https://x.com/nextbigfuture/status/2135470131757412724"
+    },
+    {
+      "id": "2135469500736983099",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T20:16:18.000Z",
+      "text": "Estimated internal cost per kg to LEO for the versions you listed falls in the roughly $20–$170/kg range under reasonable mid-case assumptions, dropping toward the low tens of dollars per kg with higher reuse, larger payloads, and mature marginal costs. These are model-based projections (not SpaceX-published figures). Actual results depend heavily on manufacturing cost, refurbishment intensity, flight cadence, and realized payload.\nKey Assumptions (Base Case)\n\n    Booster build cost: $60 million (near the widely cited ~$63M Payload Research-style estimate for Super Heavy).\n    Ship build cost: $30 million.\n\n https://t.co/9XcjEVsqGj",
+      "summary": "Brian Wang posted a model-based estimate that Starship internal cost per kg to LEO falls around $20-$170 under mid-case assumptions, lower with higher reuse. He stresses these are projections, not SpaceX figures, using assumed build costs of $60 million for the booster and $30 million for the ship.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 76,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 4,
+        "impressions": 2571
+      },
+      "url": "https://x.com/nextbigfuture/status/2135469500736983099"
+    },
+    {
+      "id": "2135468295092342931",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:11:31.000Z",
+      "text": "RT @SpaceX: This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the e…",
+      "summary": "Musk reposted SpaceX's statement that this flight was the first time an orbital launch vehicle was fully recovered on the launch pad. It congratulates the whole SpaceX team.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 3406,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 543511
+      },
+      "url": "https://x.com/elonmusk/status/2135468295092342931"
+    },
+    {
+      "id": "2135466949371117994",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T20:06:10.000Z",
+      "text": "Starship catch after yesterdays booster catch.  https://t.co/CFRPtRhgIw",
+      "summary": "Brian Wang posted a video of the Starship catch, coming a day after the booster catch. It marks the full-reusability milestone for Starship.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 32,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 1514
+      },
+      "url": "https://x.com/nextbigfuture/status/2135466949371117994"
+    },
+    {
+      "id": "2135466623406649775",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T20:04:52.000Z",
+      "text": "@SpaceX Full Reusable SpaceX Starship and booster.\n\nCosts with one full reuse are down to about $50 million for two launches of 200 tons total. $250 per kilogram.\n\nIf they have five full reuses then the cost goes to $50 per kilogram.\n\nspaceX will make a new version 4 starship late in",
+      "summary": "Brian Wang replied to SpaceX that with one full reuse, two launches of 200 tons cost about $50 million, or $250 per kg. With five full reuses it falls to $50 per kg, and he expects a new version of Starship later.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 36,
+        "reposts": 3,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 3021
+      },
+      "url": "https://x.com/nextbigfuture/status/2135466623406649775"
+    },
+    {
+      "id": "2135466557094711459",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T20:04:36.000Z",
+      "text": "Full Reusable SpaceX Starship and booster.\n\nCosts with one full reuse are down to about $50 million for two launches of 200 tons total. $250 per kilogram.\n\nIf they have five full reuses then the cost goes to $50 per kilogram.\n\nspaceX will make a new version 4 starship late in https://t.co/Xu1yAoLe4j",
+      "summary": "Brian Wang posted that with one full reuse, two Starship launches carrying 200 tons cost about $50 million, or $250 per kg. With five reuses he gets $50 per kg and mentions a new Starship version coming later.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 131,
+        "reposts": 14,
+        "replies": 7,
+        "quotes": 1,
+        "bookmarks": 5,
+        "impressions": 4847
+      },
+      "url": "https://x.com/nextbigfuture/status/2135466557094711459"
+    },
+    {
+      "id": "2135466422507892758",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T20:04:04.000Z",
+      "text": "RT @Gwynne_Shotwell: This team deserved this.  Congratulations, thank you and GO SPACEX!",
+      "summary": "SpaceX reposted Gwynne Shotwell's note congratulating the team on Starship Flight 16, saying it deserved this.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1458,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 75600
+      },
+      "url": "https://x.com/SpaceX/status/2135466422507892758"
+    },
+    {
+      "id": "2135465970013499459",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T20:02:16.000Z",
+      "text": "Today marks the first time in history that an orbital rocket has been recovered in its entirety!!\n\nBoth ship and booster are in good shape and will be reflown. Reusability is the fundamental breakthrough needed to make life multiplanetary, as it is, for practical purposes,",
+      "summary": "Musk said it was the first time an orbital rocket was recovered in its entirety, with ship and booster in good shape and to be reflown. He calls reusability the fundamental breakthrough needed for making life multiplanetary.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 224870,
+        "reposts": 27766,
+        "replies": 9859,
+        "quotes": 2829,
+        "bookmarks": 6800,
+        "impressions": 4982201
+      },
+      "url": "https://x.com/elonmusk/status/2135465970013499459"
+    },
+    {
+      "id": "2135464961610833923",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T19:58:16.000Z",
+      "text": "Historic double catch. Fully reusable rockets achieved by $SPCX 🚀 https://t.co/0oS3cbIqn5",
+      "summary": "Brian Wang posted that the historic double catch means fully reusable rockets have been achieved by $SPCX. A video is attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 106,
+        "reposts": 8,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 2224
+      },
+      "url": "https://x.com/nextbigfuture/status/2135464961610833923"
+    },
+    {
+      "id": "2135462838684860821",
+      "username": "Gwynne_Shotwell",
+      "name": "Gwynne Shotwell",
+      "created_at": "2026-12-22T19:49:50.000Z",
+      "text": "This team deserved this.  Congratulations, thank you and GO SPACEX! https://t.co/gYuKDQA2U7",
+      "summary": "SpaceX president Gwynne Shotwell congratulated the team on Starship Flight 16, saying it deserved this and thanking it. She ended with \"GO SPACEX!\".",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 18314,
+        "reposts": 1458,
+        "replies": 493,
+        "quotes": 69,
+        "bookmarks": 283,
+        "impressions": 270490
+      },
+      "url": "https://x.com/Gwynne_Shotwell/status/2135462838684860821"
+    },
+    {
+      "id": "2135462210201907359",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:47:20.000Z",
+      "text": "This flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. Congratulations to the entire SpaceX team!",
+      "summary": "SpaceX said this flight marks the first time an orbital launch vehicle was fully recovered back on the launch pad. It congratulated the entire SpaceX team.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 29265,
+        "reposts": 3406,
+        "replies": 690,
+        "quotes": 381,
+        "bookmarks": 647,
+        "impressions": 737521
+      },
+      "url": "https://x.com/SpaceX/status/2135462210201907359"
+    },
+    {
+      "id": "2135462114399494413",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:46:57.000Z",
+      "text": "Mechazilla catches Starship! https://t.co/LkOmRfawyQ",
+      "summary": "SpaceX posted video of the Mechazilla tower catching Starship.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 71507,
+        "reposts": 12151,
+        "replies": 2679,
+        "quotes": 3614,
+        "bookmarks": 3635,
+        "impressions": 5425511
+      },
+      "url": "https://x.com/SpaceX/status/2135462114399494413"
+    },
+    {
+      "id": "2135461413741011085",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:44:10.000Z",
+      "text": "Starship is executing a banking maneuver and final approach as it returns to Starbase for a catch https://t.co/mFplzYBnoM",
+      "summary": "SpaceX said Starship was executing a banking maneuver and final approach as it returned to Starbase for a catch. Video is attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 10261,
+        "reposts": 916,
+        "replies": 221,
+        "quotes": 84,
+        "bookmarks": 318,
+        "impressions": 520959
+      },
+      "url": "https://x.com/SpaceX/status/2135461413741011085"
+    },
+    {
+      "id": "2135460280796602662",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T19:39:40.000Z",
+      "text": "RT @zerohedge: Watch Live: SpaceX Goes For \"Holy Grail Of Rocketry\" With Historic Starship Catch Attempt https://t.co/aPpEjOHNlj",
+      "summary": "Musk reposted ZeroHedge's live-watch link as SpaceX went for the \"holy grail of rocketry\" with a historic Starship catch attempt.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 163,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 580025
+      },
+      "url": "https://x.com/elonmusk/status/2135460280796602662"
+    },
+    {
+      "id": "2135458009702666748",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T19:30:39.000Z",
+      "text": "Starship entering the atmosphere  https://t.co/XEhvIlaet7",
+      "summary": "Musk posted a video of Starship entering the atmosphere during Flight 16's return.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 43151,
+        "reposts": 3974,
+        "replies": 1892,
+        "quotes": 335,
+        "bookmarks": 1542,
+        "impressions": 2571786
+      },
+      "url": "https://x.com/elonmusk/status/2135458009702666748"
+    },
+    {
+      "id": "2135456917824696570",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:26:18.000Z",
+      "text": "Starship is reentering Earth’s atmosphere https://t.co/jqgkNmItvK",
+      "summary": "SpaceX said Starship was reentering Earth's atmosphere on its return to Starbase. A video is attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 10836,
+        "reposts": 1262,
+        "replies": 218,
+        "quotes": 164,
+        "bookmarks": 445,
+        "impressions": 2225008
+      },
+      "url": "https://x.com/SpaceX/status/2135456917824696570"
+    },
+    {
+      "id": "2135456356845138092",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T19:24:04.000Z",
+      "text": "Watch Starship return to Starbase https://t.co/ELVIHQx96f",
+      "summary": "SpaceX invited viewers to watch Starship return to Starbase, with a link to the livestream.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 6719,
+        "reposts": 700,
+        "replies": 247,
+        "quotes": 77,
+        "bookmarks": 210,
+        "impressions": 536860
+      },
+      "url": "https://x.com/SpaceX/status/2135456356845138092"
+    },
+    {
+      "id": "2135452281596264616",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T19:07:53.000Z",
+      "text": "RT @Nate_Esparza: Starlink Mini with a built-in battery is wild, you can literally post on 𝕏 from anywhere on earth now 🚀",
+      "summary": "Musk reposted a user praising the Starlink Mini with a built-in battery, saying you can post on X from anywhere on Earth.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 106,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 505271
+      },
+      "url": "https://x.com/elonmusk/status/2135452281596264616"
+    },
+    {
+      "id": "2135451171955638405",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T19:03:28.000Z",
+      "text": "50 minutes to a possible starship catch https://t.co/TGF6lE4BWG",
+      "summary": "Brian Wang noted that a possible Starship catch was 50 minutes away and linked to the stream.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 35,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2016
+      },
+      "url": "https://x.com/nextbigfuture/status/2135451171955638405"
+    },
+    {
+      "id": "2135448007923401142",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T18:50:54.000Z",
+      "text": "Deorbit burn complete. Starship is on course to reenter Earth’s atmosphere ahead of a planned catch at Starbase in ~1 hour https://t.co/VPWGBnAhNj",
+      "summary": "SpaceX said the deorbit burn was complete and Starship was on course for reentry ahead of a planned catch at Starbase in about an hour. A video is attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 7863,
+        "reposts": 833,
+        "replies": 156,
+        "quotes": 124,
+        "bookmarks": 219,
+        "impressions": 623176
+      },
+      "url": "https://x.com/SpaceX/status/2135448007923401142"
+    },
+    {
+      "id": "2135447387959394533",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:48:26.000Z",
+      "text": "RT @sourceryy: Elon biographer @ashleevance says @elonmusk is the only one building at China-level scale:\n\n“Between Tesla, SpaceX, even Neu…",
+      "summary": "Musk reposted a clip where biographer Ashlee Vance says Musk is the only one building at China-level scale across Tesla, SpaceX and more. The rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 208,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 580741
+      },
+      "url": "https://x.com/elonmusk/status/2135447387959394533"
+    },
+    {
+      "id": "2135446819958394970",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T18:46:11.000Z",
+      "text": "Historic full spacex starship reusable milestone. https://t.co/uhluMCzqu9",
+      "summary": "Brian Wang called the upcoming Starship return a historic full-reusability milestone and linked to the stream.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 53,
+        "reposts": 1,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 1831
+      },
+      "url": "https://x.com/nextbigfuture/status/2135446819958394970"
+    },
+    {
+      "id": "2135446607025885505",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-22T18:45:20.000Z",
+      "text": "Starship is coming back for a catch $SPCX https://t.co/uhluMCySEB",
+      "summary": "Brian Wang said Starship was coming back for a catch and tagged $SPCX, with a link to the stream.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 61,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2048
+      },
+      "url": "https://x.com/nextbigfuture/status/2135446607025885505"
+    },
+    {
+      "id": "2135446597085352292",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:45:18.000Z",
+      "text": "RT @SpaceX: After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at…",
+      "summary": "Musk reposted SpaceX saying that after about 21 hours in orbit Starship was preparing its deorbit burn and a return-to-launch-site catch at Starbase.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 603,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 506069
+      },
+      "url": "https://x.com/elonmusk/status/2135446597085352292"
+    },
+    {
+      "id": "2135446308127203414",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T18:44:09.000Z",
+      "text": "After being in orbit for ~21 hours, Starship is preparing for its deorbit burn and reentry for a return to launch site catch at Starbase https://t.co/ELVIHQwBgH",
+      "summary": "SpaceX said that after about 21 hours in orbit Starship was preparing its deorbit burn and reentry for a return-to-launch-site catch at Starbase. A stream link is included.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 5160,
+        "reposts": 603,
+        "replies": 152,
+        "quotes": 47,
+        "bookmarks": 117,
+        "impressions": 553781
+      },
+      "url": "https://x.com/SpaceX/status/2135446308127203414"
+    },
+    {
+      "id": "2135444956068372780",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:38:46.000Z",
+      "text": "RT @RapidResponse47: \"A Christmas present for our nation's youngest Americans. @SpaceX shares officially landed in your kids' @TrumpAccount…",
+      "summary": "Musk reposted Rapid Response 47 quoting a Christmas present for the nation's youngest Americans as SpaceX shares landed in children's TrumpAccounts. The rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 400,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 543187
+      },
+      "url": "https://x.com/elonmusk/status/2135444956068372780"
+    },
+    {
+      "id": "2135436244632953307",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:04:09.000Z",
+      "text": "RT @SpaceX: Watch Starship Flight 16 https://t.co/Hn6kdGP8w2",
+      "summary": "Musk reposted SpaceX's link to watch Starship Flight 16 live.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 9770,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 582195
+      },
+      "url": "https://x.com/elonmusk/status/2135436244632953307"
+    },
+    {
+      "id": "2135436235976143086",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:04:07.000Z",
+      "text": "RT @elonmusk: Starship is about to reentry the atmosphere and attempt to be caught by the tower!",
+      "summary": "Musk reposted his own post saying Starship was about to re-enter and attempt a tower catch.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1878,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 12
+      },
+      "url": "https://x.com/elonmusk/status/2135436235976143086"
+    },
+    {
+      "id": "2135436168946676112",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:03:51.000Z",
+      "text": "Starship is about to reentry the atmosphere and attempt to be caught by the tower! https://t.co/TO1mtzTDnU",
+      "summary": "Musk said Starship was about to reenter the atmosphere and attempt to be caught by the tower, with a video attached.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 18744,
+        "reposts": 1878,
+        "replies": 1118,
+        "quotes": 159,
+        "bookmarks": 498,
+        "impressions": 1539601
+      },
+      "url": "https://x.com/elonmusk/status/2135436168946676112"
+    },
+    {
+      "id": "2135435830412063015",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T18:02:31.000Z",
+      "text": "RT @DJSnM: SpaceX just confirmed we're go for a tower catch: https://t.co/uRsMxHHVH3",
+      "summary": "Musk reposted a user saying SpaceX confirmed Starship was go for a tower catch, with a stream link.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 202,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 550428
+      },
+      "url": "https://x.com/elonmusk/status/2135435830412063015"
+    },
+    {
+      "id": "2135431949602717767",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-22T17:47:05.000Z",
+      "text": "Starship is proceeding past the final checkpoint and is go for return to launch site. Tune in as coverage resumes for Starship’s catch in ~60 minutes → https://t.co/Hn6kdGP8w2 https://t.co/8ZxXYRgb9m",
+      "summary": "SpaceX said Starship passed the final checkpoint and was go for return to launch site. Coverage would resume for the catch in about 60 minutes.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 8245,
+        "reposts": 964,
+        "replies": 202,
+        "quotes": 141,
+        "bookmarks": 313,
+        "impressions": 637233
+      },
+      "url": "https://x.com/SpaceX/status/2135431949602717767"
+    },
+    {
+      "id": "2135421267972915544",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T17:04:39.000Z",
+      "text": "RT @dkmitc: $SPCX Stock Certificates printed and framed! Thank you again @SpaceX and @elonmusk.\n\nI had Grok Bot take my Screenshots and imp…",
+      "summary": "Musk reposted a user showing framed $SPCX stock certificates and thanking SpaceX and Musk. The user says Grok Bot took the screenshots; the rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 160,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 568189
+      },
+      "url": "https://x.com/elonmusk/status/2135421267972915544"
+    },
+    {
+      "id": "2135421033389633912",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T17:03:43.000Z",
+      "text": "RT @cb_doge: All 16 Starship Launches\n\nFlight 1: Apr 20 2023\nFlight 2: Nov 18 2023\nFlight 3: Mar 14 2024\nFlight 4: Jun 6 2024\nFlight 5: Oct…",
+      "summary": "Musk reposted a list of all 16 Starship launches by date, starting with Flight 1 on 20 April 2023. The list is cut off after Flight 5.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 640,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 521042
+      },
+      "url": "https://x.com/elonmusk/status/2135421033389633912"
+    },
+    {
+      "id": "2135413992436748494",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T16:35:44.000Z",
+      "text": "Tesla went from zero to 2M cars/year, SpaceX delivers ~90% of total Earth payload to orbit and will soon exceed 2M phased array Starlink terminals per month https://t.co/y5R2zmqY96",
+      "summary": "Musk said Tesla went from zero to 2M cars per year and SpaceX delivers about 90% of Earth's payload to orbit. He adds SpaceX will soon exceed 2M phased-array Starlink terminals per month.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 17110,
+        "reposts": 1833,
+        "replies": 677,
+        "quotes": 83,
+        "bookmarks": 441,
+        "impressions": 1536855
+      },
+      "url": "https://x.com/elonmusk/status/2135413992436748494"
+    },
+    {
+      "id": "2135410311121285334",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T16:21:06.000Z",
+      "text": "RT @SawyerMerritt: In about 4.5 hours, SpaceX will attempt to catch Starship. Huge moment for SpaceX, humanity and our ambitions to become…",
+      "summary": "Musk reposted Sawyer Merritt noting SpaceX would attempt to catch Starship in about 4.5 hours, calling it a huge moment. The rest is cut off.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 340,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 575395
+      },
+      "url": "https://x.com/elonmusk/status/2135410311121285334"
+    },
+    {
+      "id": "2135408235431514258",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-22T16:12:51.000Z",
+      "text": "RT @SpaceX: Arizona Attorney General Kris Mayes continues to mislead Arizonans about SpaceX’s proposed supercomputer project in Cochise Cou…",
+      "summary": "Musk reposted SpaceX's statement that Arizona Attorney General Kris Mayes keeps misleading Arizonans about its proposed supercomputer project in Cochise County.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1428,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 592589
+      },
+      "url": "https://x.com/elonmusk/status/2135408235431514258"
+    },
     {
       "id": "2135404936447889785",
       "username": "SpaceX",
