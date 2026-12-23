@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T07:02:23Z",
+  "updated": "2026-12-23T16:01:07Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,6 +22,50 @@
   },
   "items": [
     {
+      "id": "media-37",
+      "type": "media",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T15:25:09Z",
+      "title": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPbnRQRUJFMEZuaC0yTjBESHd4QjdMeFd0TkEzQ0hnSFRfZlhmS2JqaWZvb0lxaVQ1YWMtVUdMaVlXOWNoUWJJR0dtMHBDTWh1NzBBUm9hOWowV0gzamt2X3ExVWtPd3pvMy04aWt3M0NrdDFBNjFfdnhTUExhSjVzaEVNMUxDNXZGaVNsUjhEcjN1MVRyYjBpel81VjRpLWxXb2V6RUkxMVpZMDZJOEJYUVFZQ2tSMnVLVEtvVzR1ZjVuNFpVRVNiekYta1lqNUdCZk94X1VXRFI2MlM5X2VDR18zZm9zRl9PZFE?oc=5",
+      "snippet": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry Yahoo Finance",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "SpaceX catches both Starship and Super Heavy booster in major milestone for space industry Yahoo Finance",
+      "summaryFallback": true
+    },
+    {
+      "id": "media-30",
+      "type": "media",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T11:00:00Z",
+      "title": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast - Space",
+      "source": "Space",
+      "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNZG9kQWVIUW9xRkdLMnJqQWlQbEVsUlNuTHdJY3oyM0tRV0d4MWY5c1VsRWZSTUZrQnVndm5XUDRrbWFNSGZiOTRWbHUtMlh4QUFqWjM5YmUzMTFHY2RWcnJhRkV0VU9LQ1BuWWVIZzh6S2VsQzVzYkJOYll0UTBCQmZwdWwtR1hVVXNlQnNFQkdodXdPTVROQlVzTEVab3daZHpmOGtJdUFDRWxxUklISXBKeXJhVTh1RVQzVG1Yem9pSERZUmwtMkJ2R0tyWmRf?oc=5",
+      "snippet": "What's next for Starship? SpaceX rocket is headed to the historic Space Coast Space",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Space.com reports that after Starship Flight 16's first-ever full recovery of booster and ship, SpaceX is now preparing its first Starship launch from Launch Complex 39A at Kennedy Space Center in Florida, targeted for early 2027. It adds that SpaceX is also building two more Starship pads at Cape Canaveral and that NASA plans a Starship rendezvous test on Artemis III next summer."
+    },
+    {
+      "id": "media-36",
+      "type": "media",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T23:26:38Z",
+      "title": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher - Spaceflight Now",
+      "source": "Spaceflight Now",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbW5qbWdxS1E0c0lvLW9wQWRlZlhUbDlPT19HZy1ZM1FSb2tORnhUakhOU3pXRk1YTmRVcFdSN1NjMWN5cldEWWdXYTE1TUpxQ3c5SGtRb2U2d3hQRjlVSWlDSjZOV29IYi1qRTkyYWZ0ZzdZSHE4VTY5elJTUkt0Y1R1WWNRamF2T0oxWE1NbkRUYkNxQTNxNUd5TlJiMGlSdmExQ1RtelRhZmNlNFRxanY5VlM?oc=5",
+      "snippet": "Double catch: historic milestone for SpaceX’s revolutionary Starship launcher Spaceflight Now",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Spaceflight Now headline on the Starship Flight 16 double catch; the article page could not be fetched, so this is based on the headline and on Universe Today's report. That report says the Super Heavy booster and then Ship 43 were both caught by the Starbase tower arms about 22.5 hours apart, the first full recovery of an orbital rocket."
+    },
+    {
       "id": "media-29",
       "type": "media",
       "date": "2026-12-22",
@@ -34,31 +78,7 @@
       "summary": "Ars Technica reports that SpaceX's Starship made a hypersonic reentry and was caught by the launch tower's chopsticks at Starbase on Tuesday, completing a decades-long quest for a fully reusable rocket. It calls this the \"holy grail\" of rocketry."
     },
     {
-      "id": "media-33",
-      "type": "media",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T22:15:12Z",
-      "title": "SpaceX completes historic 'double catch' - ABC News - Breaking News, Latest News and Videos",
-      "source": "ABC News - Breaking News, Latest News and Videos",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQZ3RLdTA2aXRPOWMtTlB2MXhaRnZMME1RblRIMmNhN1kwbVpvZTN0dlBka21CZURvY0VkX0JCMlp1UTJpZUg5NThyTUlJcExhZDJ0Q0pwUV9OMEs4Tl9VeUpYR2djZ0gzYWRHUlB0Z29aX20zV2k2T1dxeVZJLTl3RVB4TnYxS2_SAYwBQVVfeXFMT1FhNVBUandoMVhtYWtaMWdHcGwzdFZYbXRFbTVBd1dELXNkR2Z6OXVUMEgySTRGSkNnU3RjWU9Mb1hfOVhnc1BjTHFDMU1oaHZJV0s2bGptTWI5cHFyX052dDdiSDJYclJCaFZ5TWhBOVhUdUNJdjRUbTRlbk5UOVRwNjdidFV1OF9XOHA?oc=5",
-      "snippet": "SpaceX completes historic 'double catch' ABC News - Breaking News, Latest News and Videos",
-      "topics": [],
-      "summary": "ABC News reports SpaceX completed its first \"double catch\", recovering Starship's upper stage after catching the Super Heavy booster a day earlier. The ABC page could not be fetched, so this follows BBC live coverage: the ship was caught around 19:45 GMT on 22 December."
-    },
-    {
-      "id": "media-27",
-      "type": "media",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T21:09:00Z",
-      "title": "SpaceX Makes History With ‘Double Catch.’ How It Helps the Stock. - Barron's",
-      "source": "Barron's",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJCNTc0Y1hOdWoyRldMckhPTDMzUzJ5QlZLN2FhdHVZcERka3FkUkJ4cklEZGxOdjlhcVRESE5zQ2UxR0E1RlRvU09DZ3NEOWI1dDBYeUl0QkFSV05qLVdJMlQ2UHVnY0JTbVZXdTFDcEVzLW91eHkwUi1BbzhpOFZNUQ?oc=5",
-      "snippet": "SpaceX Makes History With ‘Double Catch.’ How It Helps the Stock. Barron's",
-      "topics": [],
-      "summary": "Barron's headline says the double catch is a historic moment that helps SpaceX stock. The paywalled article could not be read, so this relies on the headline and Benzinga's report that Musk called it \"24 years of incredibly hard work\" after the booster catch on Monday and ship catch on Tuesday."
-    },
-    {
-      "id": "media-38",
+      "id": "media-14",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T20:41:27Z",
@@ -72,35 +92,7 @@
       "summary": "The New York Times reports SpaceX completed the first double catch of a Starship and its Super Heavy booster. The NYT page could not be read; Universe Today's report says the Ship 43 upper stage was caught 22½ hours after liftoff, minutes after the booster catch on 21 December."
     },
     {
-      "id": "media-26",
-      "type": "media",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T20:23:52Z",
-      "title": "SpaceX makes historic Starship double-catch - Axios",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WUUJPM2w2Zkh0V1Zsd253bWF1dzdFM2NSZ0ZrN25HcWdNdWtrRWI5VUJjQnRaV09qQnlKVll0akJKVll4M0xJUGlWbTFfODlHa3N1dmNCNUdYdVBrbTVYWTdyY21lMXE0azN5MG9teUpfaE8w?oc=5",
-      "snippet": "SpaceX makes historic Starship double-catch Axios",
-      "topics": [
-        "Starship"
-      ],
-      "summary": "Axios reports SpaceX made the first double catch of Starship and Super Heavy. The Axios page was not read; AeroTime reports the catches came about 22 hours apart, with Starship circling Earth 14 times and deploying 24 Starlink satellites in between."
-    },
-    {
-      "id": "media-8",
-      "type": "media",
-      "date": "2026-12-22",
-      "datetime": "2026-12-22T20:13:34Z",
-      "title": "Watch: SpaceX makes historic double catch of Starship rocket - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA0VF9meVphY2lBOEs0UWdjYnE2NU9kUWJwTHlEYVhqSWFyQlB6TlVSaFJKS3cyblp4OHVBUzFacHo4Z0tka0FCTTh3dGtXNkJCZHZFTkJ3TjQ?oc=5",
-      "snippet": "Watch: SpaceX makes historic double catch of Starship rocket BBC",
-      "topics": [
-        "Starship"
-      ],
-      "summary": "BBC reports SpaceX completed its first-ever double catch by catching Starship Flight 16's upper stage on Tuesday afternoon, after recovering the Super Heavy booster minutes after liftoff on Monday. It is the first time both stages of an orbital rocket have been recovered."
-    },
-    {
-      "id": "media-14",
+      "id": "media-12",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T19:49:54Z",
@@ -114,7 +106,7 @@
       "summary": "CNBC reports SpaceX recovered both Starship's booster and spacecraft for the first time in a test flight. The CNBC page could not be read; BBC live coverage says the upper stage was caught at about 19:45 GMT on 22 December after the booster catch earlier in the mission."
     },
     {
-      "id": "media-28",
+      "id": "media-25",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T19:46:00Z",
@@ -128,7 +120,21 @@
       "summary": "Scientific American's headline says SpaceX caught an entire Starship for the first time. The article could not be fetched, so this is from the headline only; other outlets report the ship was caught on 22 December after the booster catch the day before."
     },
     {
-      "id": "media-3",
+      "id": "media-24",
+      "type": "media",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T19:34:56Z",
+      "title": "SpaceX makes historic Starship double-catch - Axios",
+      "source": "Axios",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5WUUJPM2w2Zkh0V1Zsd253bWF1dzdFM2NSZ0ZrN25HcWdNdWtrRWI5VUJjQnRaV09qQnlKVll0akJKVll4M0xJUGlWbTFfODlHa3N1dmNCNUdYdVBrbTVYWTdyY21lMXE0azN5MG9teUpfaE8w?oc=5",
+      "snippet": "SpaceX makes historic Starship double-catch Axios",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Axios reports SpaceX made the first double catch of Starship and Super Heavy. The Axios page was not read; AeroTime reports the catches came about 22 hours apart, with Starship circling Earth 14 times and deploying 24 Starlink satellites in between."
+    },
+    {
+      "id": "media-2",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T14:40:00Z",
@@ -140,7 +146,19 @@
       "summary": "The New York Times reports Musk and SpaceX began transferring what could exceed $20 billion of SpaceX shares into Trump Accounts for children. The NYT page was not read; the Boston Globe version says each account gets two shares, fulfilling a pledge Musk made on X in October."
     },
     {
-      "id": "media-2",
+      "id": "media-27",
+      "type": "media",
+      "date": "2026-12-22",
+      "datetime": "2026-12-22T11:52:15Z",
+      "title": "SpaceX Makes History With ‘Double Catch.’ How It Helps the Stock. - Barron's",
+      "source": "Barron's",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMTJCNTc0Y1hOdWoyRldMckhPTDMzUzJ5QlZLN2FhdHVZcERka3FkUkJ4cklEZGxOdjlhcVRESE5zQ2UxR0E1RlRvU09DZ3NEOWI1dDBYeUl0QkFSV05qLVdJMlQ2UHVnY0JTbVZXdTFDcEVzLW91eHkwUi1BbzhpOFZNUQ?oc=5",
+      "snippet": "SpaceX Makes History With ‘Double Catch.’ How It Helps the Stock. Barron's",
+      "topics": [],
+      "summary": "Barron's headline says the double catch is a historic moment that helps SpaceX stock. The paywalled article could not be read, so this relies on the headline and Benzinga's report that Musk called it \"24 years of incredibly hard work\" after the booster catch on Monday and ship catch on Tuesday."
+    },
+    {
+      "id": "media-3",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T07:19:02Z",
@@ -152,7 +170,7 @@
       "summary": "NPR's headline says two SpaceX shares arrived in millions of Trump Accounts for children. NPR was not read; SpaceX's own release says one share was distributed to each of 9.2 million claimed accounts as of 17 December, with Musk matching with another."
     },
     {
-      "id": "media-37",
+      "id": "media-38",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T03:49:39Z",
@@ -163,10 +181,11 @@
       "topics": [
         "Starship"
       ],
-      "summary": "Ars Technica asks whether Starship is finally operational and answers yes with caveats. It quotes SpaceX launch VP Kiko Dontchev saying during Flight 16's broadcast: \"This vehicle, it's operational, and it's time to really start to scale.\""
+      "summary": "Is SpaceX’s Starship finally “operational”? Yes, with a few caveats.",
+      "summaryFallback": true
     },
     {
-      "id": "media-25",
+      "id": "media-26",
       "type": "media",
       "date": "2026-12-22",
       "datetime": "2026-12-22T03:30:59Z",
@@ -178,7 +197,7 @@
       "summary": "BBC's headline says SpaceX's Musk gave millions of shares to kids through Trump Accounts. The BBC page was not read; the Trump Accounts announcement says two shares were deposited into more than 9 million accounts, bringing deposits to $13 billion since 4 July 2026."
     },
     {
-      "id": "media-4",
+      "id": "media-7",
       "type": "media",
       "date": "2026-12-21",
       "datetime": "2026-12-21T22:56:45Z",
@@ -192,7 +211,7 @@
       "summary": "PBS/AP reports Starship returned from orbit into the launch tower's arms on Tuesday, the first full reusability of an orbital rocket. The catch came 22 hours after the booster flew back to the Texas pad following Monday's liftoff."
     },
     {
-      "id": "media-32",
+      "id": "media-33",
       "type": "media",
       "date": "2026-12-21",
       "datetime": "2026-12-21T22:25:09Z",
@@ -206,7 +225,7 @@
       "summary": "CNBC's headline says SpaceX aimed to cap the Starship flight with an unprecedented rocket recovery. The CNBC page was not read, and the Light Reading result found was an older October article, so this is from the headline only."
     },
     {
-      "id": "media-7",
+      "id": "media-5",
       "type": "media",
       "date": "2026-12-21",
       "datetime": "2026-12-21T21:30:00Z",
@@ -230,6 +249,19 @@
       "summary": "Axios reports SpaceX shares donated by Musk and the company reached 9.2 million Trump Accounts on Monday, months earlier than expected. It adds that only a relatively small share of families have claimed accounts so far."
     },
     {
+      "id": "media-39",
+      "type": "media",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T16:55:01Z",
+      "title": "If You Bought $1,000 of SpaceX at Its $150 Opening Trade, Here's What You'd Have Now -- and What I'd Do Next - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxNQV9DbVVvZTlsdl8yNjlfX19ITnRlSkhhRmdwLUlOdzQwUk1sekg2Sjk5cHhOYlFCS3E0cjFvVkl4bUZVNjAwVVdHQWNFR2tpR0xoYkJCZGVUa3JDUHV2MFcxVE51a1FTZFZMeklBX2hTdTJKRnlmUUxfSWNvaVlTaGdHOEtpMTRIM21DaE1LdTJCaGZSSUZCeXNhd0VaY0dlVDFhQ1lEY3R4SzdLV1pjTGkyLTZJdkVtTThzdy0xQ1ItT3FRdFRhdGhhbjFYQUdGNGotLVRpS1Zibm01Z2tRdkZmLUg3dw?oc=5",
+      "snippet": "If You Bought $1,000 of SpaceX at Its $150 Opening Trade, Here's What You'd Have Now -- and What I'd Do Next The Motley Fool",
+      "topics": [],
+      "summary": "If You Bought $1,000 of SpaceX at Its $150 Opening Trade, Here's What You'd Have Now -- and What I'd Do Next The Motley Fool",
+      "summaryFallback": true
+    },
+    {
       "id": "media-6",
       "type": "media",
       "date": "2026-12-21",
@@ -240,6 +272,36 @@
       "snippet": "SpaceX shares hit Trump Accounts on Monday, earlier than expected CNBC",
       "topics": [],
       "summary": "CNBC reports Trump Account holders began receiving SpaceX shares on Monday, earlier than expected, under a pledge from the company with Musk matching it. Separately, COO Gwynne Shotwell and her husband donated more than 2 million SpaceX shares to the accounts."
+    },
+    {
+      "id": "media-28",
+      "type": "media",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T13:55:01Z",
+      "title": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNUjlQTE1jMGhqYXN6ODdGRGcyX2h6SUtWYkhrUk9GSHZTaVE3aU5QN2NseWhqS2ozR1BCcjluRnJJc2tyU0k4UWhGYlQ3YVZjWXRfamswMk1HYmVDRG16MkR2YmVCRURrWTZGcVdhLThaQU5oNmQyODF5YlBDUEVZZXhRRnVsbk91M0ZWWG96Uk1yaEhfUFpOMFdKcmkyeWh2NThFLV9vTF91aU1MWE9jODR2RGZrYndqM256bDN2NGozS2x2MS1zR3pmTEdqdkVJbWlBTFZBeHA0UQ?oc=5",
+      "snippet": "Here's the Price Where I'd Buy SpaceX Stock Now That Its $104 Billion Insider Unlock Is Behind It The Motley Fool",
+      "topics": [
+        "Lock-up"
+      ],
+      "summary": "Motley Fool writer Ryan Vanzo says the 8 December lock-up expiry freed about 798 million shares (around $104 billion), so roughly 4.7 billion of SpaceX’s 13.6 billion shares can now trade and the supply overhang is mostly behind it. He values Starlink plus launch at about $36 a share, sketches $61 bear, $111 base and $211 bull cases depending on AI, and names about $65 as his clear buy price versus a stock near $150."
+    },
+    {
+      "id": "media-34",
+      "type": "media",
+      "date": "2026-12-20",
+      "datetime": "2026-12-20T21:36:57Z",
+      "title": "SpaceX postpones Starship test flight over launchpad glitch - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
+      "snippet": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "SpaceX postpones Starship test flight over launchpad glitch Reuters",
+      "summaryFallback": true
     },
     {
       "id": "media-17",
@@ -270,7 +332,7 @@
       "summary": "Spaceflight Now reports SpaceX caught the first Version 3 Super Heavy booster (B23) with the tower arms on Starship Flight 16 on 21 December. The flight had been scrubbed on 20 December for a ground-side issue."
     },
     {
-      "id": "media-12",
+      "id": "media-9",
       "type": "media",
       "date": "2026-12-20",
       "datetime": "2026-12-20T12:01:13Z",
@@ -294,20 +356,6 @@
       "summary": "“Don’t Panic” is a SpaceX documentary film about the team working on full and rapid reusability of rockets, which SpaceX calls one of the most daunting engineering challenges humanity has undertaken. The video page could not be opened, so this summary is based on SpaceX’s X post announcing the film."
     },
     {
-      "id": "media-36",
-      "type": "media",
-      "date": "2026-12-19",
-      "datetime": "2026-12-19T17:45:09Z",
-      "title": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) - Space",
-      "source": "Space",
-      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOd3pKbWNxWFpqNlFDMHUtNDN6OUtHSVZETS1RMFdXdlNJRXJHMnZCU3lSOTljZ0lUUFppS3dHMjU2THU1YkdrY1h6cjVtRTc2cGt4d29uOVZRZ1JQZG5PSEZXRXcwRGg2RmhNbm5OQXFUMDRGR0FxRlBiVUxtV2VkMGZyYnVGY3ZyM2sxS1plZjR0UW1BNmYtejN3M2w0TV8zdm9FalNOUFcyUEVnVGNmWWticnoxcFFxRVEzTlNEWHZ4WTdORS16LXR1TXR5WkRaNnUzNVJQQQ?oc=5",
-      "snippet": "SpaceX stacks Starship megarocket ahead of Flight 16 double-catch mission (photos) Space",
-      "topics": [
-        "Starship"
-      ],
-      "summary": "SpaceX stacked Starship for Flight 16 at Pad 2 at Starbase on 19 December, using the tower’s chopstick arms to place the Ship upper stage on the Super Heavy booster, Space.com reported with photos. The flight plans a booster catch about 6.5 minutes after launch, deployment of 24 Starlink V3 satellites, and a Ship catch about 22.5 hours after liftoff."
-    },
-    {
       "id": "media-19",
       "type": "media",
       "date": "2026-12-19",
@@ -320,7 +368,7 @@
       "summary": "SpaceX's mission page says Falcon 9 launched LF-04 on 19 December at 6:18 a.m. ET from Cape Canaveral SLC-40. The first stage, on its 30th flight, landed on the A Shortfall of Gravitas droneship."
     },
     {
-      "id": "media-39",
+      "id": "media-31",
       "type": "media",
       "date": "2026-12-19",
       "datetime": "2026-12-19T01:30:00Z",
@@ -332,7 +380,7 @@
       "summary": "Jim Cramer told Sky News’ Wilfred Frost that SpaceX is the stock he would own for the next 10 years, calling it an “amazing company” and Elon Musk a “visionary” even though he disagrees with Musk’s politics. On Mad Money he also said the failed SpaceX–Tesla merger could prove a blessing in disguise for SpaceX shareholders (summary from the same Benzinga story syndicated on Yahoo Finance)."
     },
     {
-      "id": "media-22",
+      "id": "media-18",
       "type": "media",
       "date": "2026-12-18",
       "datetime": "2026-12-18T02:38:00Z",
@@ -344,7 +392,7 @@
       "summary": "Reuters reports that Elon Musk said on 17 December that SpaceX and he will donate additional shares every month as more parents activate their children’s Trump Accounts. It follows his pledge to give one SpaceX share from his own stake to each eligible child with one of the new tax-advantaged accounts (Reuters’ own page was blocked, so this was read from a syndicated copy of the short wire story)."
     },
     {
-      "id": "media-24",
+      "id": "media-21",
       "type": "media",
       "date": "2026-12-17",
       "datetime": "2026-12-17T21:40:31Z",
@@ -356,61 +404,31 @@
       "summary": "CNBC reported that Rep. William Timmons, a South Carolina Republican who chairs a House military oversight subcommittee, disclosed that he sold his entire disclosed SpaceX stake, worth between $50,001 and $100,000, on 17 November, after buying a stake in the same range on 15 June, the day of SpaceX’s IPO. It said the Space Force awarded SpaceX $1.6 billion in military satellite launch orders during the five months he owned the shares, that there is no evidence he influenced contracting decisions, and that his office did not immediately respond to a request for comment."
     },
     {
-      "id": "media-31",
+      "id": "media-22",
       "type": "media",
       "date": "2026-12-17",
       "datetime": "2026-12-17T14:25:44Z",
       "title": "SpaceX shares could reach Trump Accounts Tuesday, Musk says - CNBC",
       "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbGREd3V4ajFrbTZ3LTNTMEVIMXpjQm9SUkdiYWNpNVEyZi1tZXQ3RWxJME56NzVNMHV1UzdfLWRlRC1FQWt5WGY2djlYUkZaVkRtYnFkaXNTQnlaVjctUjA3LXdQYm5PUmpfcVlKX0hnTE0?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1MbGREd3V4ajFrbTZ3LTNTMEVIMXpjQm9SUkdiYWNpNVEyZi1tZXQ3RWxJME56NzVNMHV1UzdfLWRlRC1FQWt5WGY2djlYUkZaVkRtYnFkaXNTQnlaVjctUjA3LXdQYm5PUmpfcVlKX0hnTE3SAXhBVV95cUxQcDNsX0hoNVhoYU9GZWJ6QzZmN2dFdDk0UVZDWGRGSjNVSUQxVWRwVmx3TTZxeWZXcWc2Y0wyU3d2UmVsbko0Y2p3NFhtLTdUSFpqdnFjT0UyX1ZJbnplOUphbUMzajdHUy11OU1lYjNQUUEyY0tKSWs?oc=5",
       "snippet": "SpaceX shares could reach Trump Accounts Tuesday, Musk says CNBC",
       "topics": [],
       "summary": "CNBC reported that Trump Account holders are expected to start receiving SpaceX shares next week, after CEO Elon Musk wrote on X late Wednesday that it “looks like @USTreasury will most likely distribute the shares on Tuesday,” though it is unclear whether the shares would come from Musk, SpaceX or both. It noted that SpaceX announced in November it would give one Class A share to all active Trump Accounts, with Musk matching the donation, that SpaceX announced a lock-up waiver on Wednesday allowing Musk to donate shares before 31 December, and that shares will be deposited automatically into active accounts."
     },
     {
-      "id": "media-18",
+      "id": "media-32",
       "type": "media",
-      "date": "2026-12-17",
-      "datetime": "2026-12-17T04:46:41Z",
-      "title": "SpaceX says Musk can gift shares to children after lock-up waiver - Reuters",
+      "date": "2026-12-16",
+      "datetime": "2026-12-16T21:05:00Z",
+      "title": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say - Reuters",
       "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPejg5NmpQWE16LUo4NmVqaHMwa1hKM21vRXVJUFBMUW44Wk1rZHQ5anFXdTRRYnBvQVZobnNRRjZ0bUNxNG1nUm1uMnYtS1lRbHVHbkxRNUg4RldZSzY0QWlqVUM2b0hfc2p6ZHprWG42RGlwNUpnQUpyLVczdmM3TGRiV24zYUJMdmVTS1ZoY1N6clBXQVczb3ozSko4SjV2VGdqSnRJWnFWOFRleGRFcXZ6WGotWXJqVlZiMnM5YXdJT0RhR2lqbXlqQU1wQQ?oc=5",
-      "snippet": "SpaceX says Musk can gift shares to children after lock-up waiver Reuters",
-      "topics": [
-        "Lock-up"
-      ],
-      "summary": "Reuters reported that SpaceX said CEO Elon Musk received a lock-up waiver allowing him to give one Class A share from his stake to each child born on or before 31 December this year whose Trump Account has been claimed, even though his shares are locked up until mid-2027; underwriter Goldman Sachs granted the waiver, which takes effect on Friday. Reuters noted that both SpaceX and Musk have pledged one share each to each child with an active Trump Account, that SpaceX shares closed at $147.21 on Wednesday, valuing the combined two-share pledge at over $20.6 billion, and that Musk posted that the US Treasury will most likely distribute the shares on Tuesday; Reuters’ own site blocked automated access, so this summary was written from Reuters’ report as republished by the New York Post."
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdFFINHVCZm4zcDFHbHc1UjQ5a1lrNDRVLXZXbHlzc0RQaXhNMWxVV3k2TVZIMFdWRi15aXl2dkNKa0V4U21heEZCZUpXNjg5MS1LdE1RTm5nVDVycENWY196N0NEUkcxVzhTVXlIMHZ4RlZvaWQwdmdOVl90Q0JxZGlGQTlTLWR3SW5mdFhEVzVJWndjaGkwdnFNMHAxYm1SQkdSYXJhcDdZR0ZSbVdwRWpUb0tfRVdPZ1Aw?oc=5",
+      "snippet": "EXCLUSIVE: SpaceX developing in-house AI chip with Broadcom, sources say Reuters",
+      "topics": [],
+      "summary": "Reuters reported, citing two people briefed on the plans, that SpaceX is developing an AI chip with Broadcom, a move that could reduce SpaceX’s reliance on Nvidia, with one source saying SpaceX plans to produce the chip as early as mid-2028 while both said the design might not be ready for fabrication until 2029. The sources said the chip would be used in data centers on Earth and that plans include contracting fabrication to TSMC rather than the Terafab plant, and Reuters noted that Elon Musk replied on X shortly after publication that the story was “not true,” without giving details; Reuters’ own site blocked automated access, so this summary was written from Reuters’ report as republished by AOL."
     },
     {
-      "id": "media-9",
-      "type": "media",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T22:51:00Z",
-      "title": "SpaceX to deorbit 1,000 Starlink satellites, sending them to a fiery end in Earth's atmosphere - FOX Weather",
-      "source": "FOX Weather",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOOTJySTljVnhnc3dOWFVrVUhjUHg5cUlfZEh2aGg5RUx2M2g1TTlDbHBQaTZXRmNib0x5Z3dMZEVYS3h1NTk3d0UySTdvOTNoTDJWODUxakNiTTNCOFpyMGlYM1AyMmY2VFljNVp4QXYwUmV0Qy0yS05oa2VBVWxVV3Uyb0dTNjBiWTdrdjZ2SXUyWGpJZWtZSldqN1PSAaIBQVVfeXFMTmRGZmJVX2FJOHY1aXlYUTQ3dlJZTUhfXzl6OVljcUhkSkRlcFcwQ0FLU3R1bldPbVJnY0hsNW9IX2l3T0FHQW1hYTBjdGZlZUdMTFNKTnZaWkRFN2ZHcFNfYXp0c1ViSVNqeE92SUNBaWJXQ0h5bkstbld3UlAxeGp0eVFqR0lpZFNXalcyby1UMUUtRXZ4QW5BbDlTRzlLREFB?oc=5",
-      "snippet": "SpaceX to deorbit 1,000 Starlink satellites, sending them to a fiery end in Earth's atmosphere FOX Weather",
-      "topics": [
-        "Starlink"
-      ],
-      "summary": "Fox Weather reports SpaceX will retire about 1,000 Starlink satellites through controlled de-orbits. SpaceX said in a 1 December update that it tightened its satellite safety criteria."
-    },
-    {
-      "id": "media-21",
-      "type": "media",
-      "date": "2026-12-16",
-      "datetime": "2026-12-16T12:00:01Z",
-      "title": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete - CNBC",
-      "source": "CNBC",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOclJKaUdBWGNHWWxmSG5fcmZMaWxKZ3pfczNDVW1HQW9teGtjWGd3VHZzUU9yRDNwaDFya1dPMXByUmF2X1BBWU82eC1XM2p1cjdSVGgwNkIwdGZZcmMzRTBTQnBMbHV6SXFENmUzUmNSajJhLXhnRVFoVEIzLUlYbUJwU01Ea1JYUzhzMDJsMElKVm1WbnkzWVJyXzdiZ0dUYjFNRF9yanJWQdIBrwFBVV95cUxQbWUxQTcxb0xqanExcURFUkhqNWExOEh3NnEzODNlUnRfMl95SFlIMDB3dEtSdEhZUGZ6UkVCVnBfbTItUmlvbU0ya0NIRHpkZzRLS3JaSWZqSHR4d1Qtd3MtYmJvUmJyNG5uOTNrRFRoMndVOXlHY0dvNTN6cjdWY2tVek94b3J4MXdYaTZxdnY2NW95ZTlmMTdsRjdOdmoyTGhlSGF6SWwtR3VLX1N3?oc=5",
-      "snippet": "House Democrats seek to pause SpaceX federal funds until Ukraine Starlink probes are complete CNBC",
-      "topics": [
-        "Starlink"
-      ],
-      "summary": "CNBC reports that Democratic lawmakers led by Rep. Sam Liccardo of California are introducing a House bill, the Ukraine Satellite Communications Accountability Act, that would freeze new government funding and FAA and FCC launch licences for SpaceX until a federal investigation into Starlink and Starshield restrictions in Ukraine is completed. Under the bill NASA would also have to freeze new deals with SpaceX, with few exceptions, and an independent commission would determine who made or approved each restriction and whether any federal official was involved."
-    },
-    {
-      "id": "media-30",
+      "id": "media-15",
       "type": "media",
       "date": "2026-12-16",
       "datetime": "2026-12-16T10:19:02Z",
@@ -436,24 +454,10 @@
       "summary": "SpaceX's mission page says Falcon 9 launched USSF-491 on 16 December at 10:19 p.m. PT from Vandenberg. The booster, on its 19th flight, landed on the Of Course I Still Love You droneship."
     },
     {
-      "id": "media-34",
+      "id": "media-13",
       "type": "media",
       "date": "2026-12-15",
-      "datetime": "2026-12-15T18:15:01Z",
-      "title": "SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027. - The Motley Fool",
-      "source": "The Motley Fool",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPS1hpZ3dwVkJscFFuUlpsWUdJRFVITDNHMWhuQUt2RUU1MlNoRVBRVDRjejRodG5QV1ZNQTBkRFVfOW5HWWxHamFyTDEwVzVfeGg5ZmxvRERNdDFrRlRGeGZrLXA0SnU2UXdJaGFtYUMxRnlPazhCcy1sZDk5SEp2X3QzQy1wYWhYX3JXZ3lHTEI5OWU4cnNXdEt2UzBfQnAzdFE1YS1tNGZZQklxMThTU1NFdUNFWjBBeUt3SXFtOVRUZkZkbExrbkFuaFZZSHRiTGc?oc=5",
-      "snippet": "SpaceX Is Ending 2026 Just Above Its $135 IPO Price. Here's the Price Where I'd Buy for 2027. The Motley Fool",
-      "topics": [
-        "IPO"
-      ],
-      "summary": "Motley Fool analyst Leo Sun writes that SpaceX, which went public at $135 on 12 June and closed at a record $201.80 four days later, now trades at about $148, and he considers it worth accumulating between $135 and $150 per share. He notes revenue rose 97.5% year over year to $27.08 billion in the first nine months of 2026, led by SI (up 380.2%) and Connectivity (up 56.8%), but says the stock trades at nearly 470 times the $0.32 full-year EPS analysts expect and that planned 2026 capex of $83–88 billion could weigh on it if interest rates keep rising."
-    },
-    {
-      "id": "media-15",
-      "type": "media",
-      "date": "2026-12-15",
-      "datetime": "2026-12-15T12:41:23Z",
+      "datetime": "2026-12-15T08:00:00Z",
       "title": "Syria grants Musk's SpaceX licence to provide Starlink internet services, state media reports - Reuters",
       "source": "Reuters",
       "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPSWVuWk94b3FsRGZCY3JGLTZLa2dFT0ZUYjJjczNMQ3hwRU5ReUNLS3Zjb1dWa29jdUNwT3hXQU1OTkFNZUtPT0hCS0lyZVlqU3JlN1FHeG9FMEpNXy1GTVNfQ3Jjb0tvVVNrbmt5cFIwOGR2RXFGZ3dkRFpQVXpsWUdUN3JyYnc2QlBzQkhWeEJCZFRCWHR2QThFb3FBelpHYnkzTWJQeTh3dDdQelhxV3VzS0Y0N2syeWdiQXVQek5Lb1FYWGc?oc=5",
@@ -464,7 +468,7 @@
       "summary": "Reuters reports that Syria’s telecommunications regulator has granted SpaceX a licence to provide Starlink satellite internet services in the country, according to state media on Tuesday, 15 December. The National reports that the agreement was signed in Damascus in the presence of Communications and Technology Minister Abdulsalam Haykal, and quotes the regulator as saying the licence “allows access to broadband internet and expands Syria’s telecoms options.”"
     },
     {
-      "id": "media-10",
+      "id": "media-8",
       "type": "media",
       "date": "2026-12-14",
       "datetime": "2026-12-14T08:00:00Z",
@@ -489,10 +493,11 @@
       "topics": [
         "Starship"
       ],
-      "summary": "The headline says SpaceX fired a Super Heavy booster ahead of Starship Flight 16 and welcomed a different booster to Florida. The Space.com article was not read; a NASASpaceflight video from 7 December says Booster 24 was shipped by barge to Florida and Ship 43 static fires were moving Flight 16 closer."
+      "summary": "SpaceX fires Super Heavy ahead of Starship Flight 16, welcomes different booster to Florida Space",
+      "summaryFallback": true
     },
     {
-      "id": "media-13",
+      "id": "media-11",
       "type": "media",
       "date": "2026-12-13",
       "datetime": "2026-12-13T08:00:00Z",
@@ -506,7 +511,7 @@
       "summary": "SpaceX's USSF-321 page was not read directly; a third-party report says Falcon 9 launched the classified USSF-321 (TH-4) mission from Vandenberg on 13 December. It was SpaceX's second national security launch in three days."
     },
     {
-      "id": "media-5",
+      "id": "media-4",
       "type": "media",
       "date": "2026-12-12",
       "datetime": "2026-12-12T08:00:00Z",
@@ -518,7 +523,7 @@
       "summary": "In this Verge Decoder podcast episode, Nilay Patel talks with Wall Street Journal Tesla reporter Sean O’Kane about why the proposed SpaceX–Tesla merger was abruptly called off, which O’Kane says mostly came down to the numbers as the two companies’ market values converged. They also discuss what happens to Tesla now, as its struggling car business funds robotaxi, Optimus and AI ambitions."
     },
     {
-      "id": "media-11",
+      "id": "media-10",
       "type": "media",
       "date": "2026-12-12",
       "datetime": "2026-12-12T08:00:00Z",

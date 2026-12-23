@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T08:05:49+01:00",
+  "updated": "2026-12-23T17:05:00+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,67 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2135767403476734381",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:00:04.000Z",
+      "text": "It’s important to clarify SpaceX’s involvement and support for Ukraine, and to directly address misinformation about Starlink and Starshield in Ukraine.\n\nTo begin, no corporation in the world has done more to support Ukraine than SpaceX → https://t.co/BynhkFAQo9",
+      "summary": "SpaceX published a statement on Starlink and Starshield in Ukraine, saying it has supported Ukraine since 2022 and that Ukraine has whitelisted more than 350,000 commercial terminals through November 2026. It says about 3,500 Starshield Roaming lines are contracted by the US Air Force and are limited to land and sea use, not aircraft or drones.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 38,
+        "reposts": 5,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 0
+      },
+      "url": "https://x.com/SpaceX/status/2135767403476734381"
+    },
+    {
+      "id": "2135766137745137863",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T15:55:02.000Z",
+      "text": "True https://t.co/F33JzpINLM",
+      "summary": "Elon Musk replied “True” while quoting a Fermat's Library post saying SpaceX has just recovered an orbital rocket in its entirety for the first time. That post says full reusability opens a new era by cutting launch costs and asks how cheap per kg it can get.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 801,
+        "reposts": 109,
+        "replies": 180,
+        "quotes": 8,
+        "bookmarks": 34,
+        "impressions": 354177
+      },
+      "url": "https://x.com/elonmusk/status/2135766137745137863"
+    },
+    {
+      "id": "2135758869318320404",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-23T15:26:09.000Z",
+      "text": "$tsla with over 3500 Robotaxi. Texas 2862 and about 700 in Florida. Soon to add larger fleets in Houston, Orlando and Tampa. Need to get to 8000  to 9000 to pass Waymo that has 7000 and is adding about 1000 every month or two. China has https://t.co/EnD8APOS14 and weride each https://t.co/nGbGxxOZs0",
+      "summary": "Brian Wang says Tesla has over 3,500 robotaxis, about 2,862 in Texas and 700 in Florida, with larger fleets coming in Houston, Orlando and Tampa. He says Tesla needs 8,000 to 9,000 to pass Waymo, which he puts at about 7,000 and adding roughly 1,000 every month or two.",
+      "topics": [],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 0
+      },
+      "url": "https://x.com/nextbigfuture/status/2135758869318320404"
+    },
     {
       "id": "2135584446636286290",
       "username": "nextbigfuture",
@@ -248,6 +309,27 @@
         "impressions": 2553869
       },
       "url": "https://x.com/SpaceX/status/2135491927021932996"
+    },
+    {
+      "id": "2135486869874081979",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-22T21:25:19.000Z",
+      "text": "SpaceXSI is a Leader in The Forrester Wave™ for Agentic Development Platforms, Q4 2026.\n\nWe received the highest overall scores for both the Current Offering and Strategy categories. This included top scores for criteria such as Security, Privacy, and Compliance Controls; https://t.co/jjHHbwhJQC",
+      "summary": "SpaceXSI announced it was named a Leader in The Forrester Wave for Agentic Development Platforms, Q4 2026. It says it received the highest overall scores in both the Current Offering and Strategy categories, including top scores for security, privacy and compliance controls (from the post text; report not opened).",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 0
+      },
+      "url": "https://x.com/SpaceXSI/status/2135486869874081979"
     },
     {
       "id": "2135483504854991335",
