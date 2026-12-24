@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:05:00+01:00",
+  "updated": "2026-12-24T08:06:00+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,473 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2135991043585949712",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T06:48:44.000Z",
+      "text": "RT @AsFoundX: Elon on controlling superintelligence:\n\n\"It would be an exercise in vanity for me to think that I would be controlling the su…",
+      "summary": "Elon Musk reposted a quote from himself on controlling superintelligence, saying it would be \"an exercise in vanity\" to believe he could control a vastly smarter AI. The quoted remarks argue that being maximally truth-seeking and curious is the most important priority for AI safety.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 345350
+      },
+      "url": "https://x.com/elonmusk/status/2135991043585949712"
+    },
+    {
+      "id": "2135989856316870962",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T06:44:01.000Z",
+      "text": "RT @firesidealpha: SPACEX: Grok @Bot can now watch the web for you: blog posts, filings, security alerts, price drops and restocks\n\n\"And th…",
+      "summary": "Elon Musk reposted @firesidealpha highlighting a new Grok @Bot web-watch feature that can monitor blog posts, public docs, filings, security alerts, price drops, and restocks automatically. The post quotes the product update saying native web watches replace frequent manual scheduled checks.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 328935
+      },
+      "url": "https://x.com/elonmusk/status/2135989856316870962"
+    },
+    {
+      "id": "2135979076766818639",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T06:01:11.000Z",
+      "text": "RT @KanekoaTheGreat: SpaceX launched Falcon 9 165 times in 2025.\n\nHow many brand-new boosters? 8.\n\nHow many brand-new upper stages? 165.\n\nN…",
+      "summary": "Elon Musk reposted @KanekoaTheGreat noting that SpaceX launched Falcon 9 165 times in 2025 using only 8 brand-new boosters while still needing 165 brand-new upper stages. The post links to a 20-minute SpaceX documentary framing the Starship catch as the breakthrough to full reusability.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 403168
+      },
+      "url": "https://x.com/elonmusk/status/2135979076766818639"
+    },
+    {
+      "id": "2135933759795122352",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T03:01:06.000Z",
+      "text": "Grok @Bot rocks https://t.co/sk0u0O4XKQ",
+      "summary": "Elon Musk wrote \"Grok @Bot rocks\" while quoting Raoul Pal's post predicting 2027 will be the breakout year for self-driving taxis and personal AI agents. Pal said he has been using his Grok bot for everyday tasks including Christmas shopping, orders, and shipping.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4211,
+        "reposts": 0,
+        "replies": 907,
+        "quotes": 45,
+        "bookmarks": 254,
+        "impressions": 996284
+      },
+      "url": "https://x.com/elonmusk/status/2135933759795122352"
+    },
+    {
+      "id": "2135928205945221402",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-24T02:39:02.000Z",
+      "text": "Starlink Mobile will deliver its next-gen service with @sbg_news, enabling high-speed data services so customers can stay connected no matter where they are. \n\nThe V2 satellite network will expand upon its V1 capabilities with 100x the data density, and will enable native calls, high-speed apps, streaming and more 📱🛰️",
+      "summary": "Starlink announced an agreement with SoftBank (@sbg_news) to deliver next-generation Starlink Mobile V2 direct-to-cell service in Japan once commercial rollout begins. Starlink says V2 delivers 100x the data density of V1 to enable native calls, high-speed apps, and streaming, while SoftBank's press release notes about 20x the throughput of its current Gen 1 Starlink Direct service.",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 713,
+        "reposts": 0,
+        "replies": 52,
+        "quotes": 22,
+        "bookmarks": 36,
+        "impressions": 55050
+      },
+      "url": "https://x.com/Starlink/status/2135928205945221402"
+    },
+    {
+      "id": "2135872561263280290",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T22:57:55.000Z",
+      "text": "Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/zE0QHc7vRO",
+      "summary": "SpaceX posted a live broadcast link for a Falcon 9 launch carrying 27 Starlink satellites to orbit from California. No additional mission statistics were included in the post text.",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6783,
+        "reposts": 798,
+        "replies": 560,
+        "quotes": 80,
+        "bookmarks": 426,
+        "impressions": 658582
+      },
+      "url": "https://x.com/SpaceX/status/2135872561263280290"
+    },
+    {
+      "id": "2135832918341845202",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-23T20:20:24.000Z",
+      "text": "Starlink Mobile is now available in Seychelles with Airtel. Airtel customers can stay connected with SMS and messaging apps on their phones, even in cellular dead zones 📱🛰️ https://t.co/KDYx7cjH8F",
+      "summary": "Starlink announced that Starlink Mobile is now available in Seychelles in partnership with Airtel. Airtel customers can send SMS and use messaging apps on existing phones even in cellular dead zones.",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 515,
+        "reposts": 73,
+        "replies": 61,
+        "quotes": 12,
+        "bookmarks": 30,
+        "impressions": 60565
+      },
+      "url": "https://x.com/Starlink/status/2135832918341845202"
+    },
+    {
+      "id": "2135826489371431223",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T19:54:51.000Z",
+      "text": "RT @jayplemons: Joe Rogan celebrates SpaceX catching both the booster and Starship: “This is the thing that no one’s been able to achieve b…",
+      "summary": "Elon Musk reposted a clip of Joe Rogan praising SpaceX for catching both the Super Heavy booster and the Starship upper stage. Rogan called full reusability the \"holy grail\" of rocket propulsion.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 612085
+      },
+      "url": "https://x.com/elonmusk/status/2135826489371431223"
+    },
+    {
+      "id": "2135811067368399285",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-23T18:53:34.000Z",
+      "text": "Another angle on the spacex starship catch https://t.co/3WACegB4FR",
+      "summary": "Brian Wang (@nextbigfuture) shared another video angle of SpaceX's Starship catch, linking to @JennyHPhoto's footage. The post adds no further commentary or data.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 430,
+        "reposts": 50,
+        "replies": 14,
+        "quotes": 4,
+        "bookmarks": 74,
+        "impressions": 12968
+      },
+      "url": "https://x.com/nextbigfuture/status/2135811067368399285"
+    },
+    {
+      "id": "2135807600482742397",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:39:47.000Z",
+      "text": "Be sure to claim accounts for your kids! https://t.co/rGRHm372LK",
+      "summary": "Elon Musk urged parents to \"claim accounts for your kids\" while quoting Brad Gerstner (@altcap), who reported a record 2.3 million Trump Accounts claimed in the prior 48 hours. Gerstner highlighted families seeing their donated SpaceX shares inside those accounts.",
+      "topics": [],
+      "highlight": true,
+      "metrics": {
+        "likes": 16376,
+        "reposts": 0,
+        "replies": 2009,
+        "quotes": 147,
+        "bookmarks": 530,
+        "impressions": 3088431
+      },
+      "url": "https://x.com/elonmusk/status/2135807600482742397"
+    },
+    {
+      "id": "2135806627433631981",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:35:56.000Z",
+      "text": "RT @parisingh: Sergey Brin, GG, Jamie, Miyuki and I saw Starship's Flight 15 ship catch at Starbase.\n\nHonestly, we all teared up when ship…",
+      "summary": "Elon Musk reposted @parisingh, who wrote about watching Starship's Flight 15 ship catch with Sergey Brin and congratulated SpaceX on Flight 16's double catch. The post includes a photo taken inside a Starship Human Landing System cabin mockup.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 556446
+      },
+      "url": "https://x.com/elonmusk/status/2135806627433631981"
+    },
+    {
+      "id": "2135805341401329983",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:30:49.000Z",
+      "text": "Just three Starship early production flights, carrying about half standard load, exceeded payload to orbit of all other rockets, apart from Falcon https://t.co/6uofRaDQ9f",
+      "summary": "Elon Musk said that just three early-production Starship flights, carrying roughly half a standard load, exceeded the payload to orbit of all other rockets apart from Falcon. He quoted @apostructura citing the same payload comparison.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 14526,
+        "reposts": 0,
+        "replies": 784,
+        "quotes": 96,
+        "bookmarks": 629,
+        "impressions": 1655518
+      },
+      "url": "https://x.com/elonmusk/status/2135805341401329983"
+    },
+    {
+      "id": "2135804390527377479",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:27:02.000Z",
+      "text": "RT @anomsiiwa: Of the five vice presidents leading different parts of SpaceX's Starship and Raptor programmes, you might expect at least so…",
+      "summary": "Elon Musk reposted @anomsiiwa's profile of five SpaceX vice presidents leading Starship and Raptor programs, noting that leaders such as Bill Riley and Mark Juncosa came through Cornell Formula SAE and automotive/manufacturing backgrounds rather than legacy aerospace. Musk replied separately praising the SpaceX team.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 568261
+      },
+      "url": "https://x.com/elonmusk/status/2135804390527377479"
+    },
+    {
+      "id": "2135799633855352910",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:08:08.000Z",
+      "text": "RT @PeterDiamandis: Someone born in 1925 could have seen a Model T on the road and lived to watch Starship fly. Ray Kurzweil thinks we coul…",
+      "summary": "Elon Musk reposted Peter Diamandis comparing the pace of progress from the Model T to Starship with Ray Kurzweil's view of 2025–2035. Diamandis added that even ten years is starting to feel long for that scale of technological change.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 510435
+      },
+      "url": "https://x.com/elonmusk/status/2135799633855352910"
+    },
+    {
+      "id": "2135799415663382711",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T18:07:16.000Z",
+      "text": "RT @TimBuzza64: Congratulations @elonmusk on creating the world’s first rapid reusable launch vehicle. BTW best boss ever! https://t.co/9cR…",
+      "summary": "Elon Musk reposted former SpaceX launch leader Tim Buzza congratulating him on creating the world's first rapid reusable launch vehicle. Musk thanked him in a reply.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 528019
+      },
+      "url": "https://x.com/elonmusk/status/2135799415663382711"
+    },
+    {
+      "id": "2135785628608733406",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T17:12:29.000Z",
+      "text": "RT @shaunmmaguire: @DarioCpx *** THIS IS NOT INVESTMENT ADVICE ***\n\nThe world has never seen a company like SpaceX. I think you're underest…",
+      "summary": "Elon Musk reposted investor Shaun Maguire arguing that observers underestimate SpaceX's EBITDA profitability, 2027 revenue ramp, and fast GPU payback periods. Maguire claimed connectivity satellites and terrestrial compute each have roughly one-year paybacks followed by ~99% and ~80% EBITDA margins, though this is an external investor opinion rather than company guidance.",
+      "topics": [
+        "AI compute",
+        "Earnings"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 638919
+      },
+      "url": "https://x.com/elonmusk/status/2135785628608733406"
+    },
+    {
+      "id": "2135780924340228108",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:53:47.000Z",
+      "text": "Catching Starship 43 and completing the first full recovery of an orbital launch system https://t.co/pq4iM4Ped3",
+      "summary": "SpaceX shared footage of catching Starship 43, describing it as completing the first full recovery of an orbital launch system. The clip follows Flight 16's double catch of both Super Heavy and the Starship upper stage at Starbase.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 12234,
+        "reposts": 1343,
+        "replies": 295,
+        "quotes": 113,
+        "bookmarks": 658,
+        "impressions": 1008508
+      },
+      "url": "https://x.com/SpaceX/status/2135780924340228108"
+    },
+    {
+      "id": "2135780179980992920",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:50:50.000Z",
+      "text": "Starship 43 landing burn and catch on Flight 16 https://t.co/zOn1p9yTOx",
+      "summary": "SpaceX posted video of Starship 43's landing burn and tower catch on Flight 16. No further technical figures accompanied the clip.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 27859,
+        "reposts": 4680,
+        "replies": 838,
+        "quotes": 920,
+        "bookmarks": 4421,
+        "impressions": 3118177
+      },
+      "url": "https://x.com/SpaceX/status/2135780179980992920"
+    },
+    {
+      "id": "2135777174116589917",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T16:38:53.000Z",
+      "text": "Catching Super Heavy https://t.co/pQ4aUhCe99",
+      "summary": "Elon Musk posted a short video clip titled \"Catching Super Heavy\" showing the Flight 16 booster catch at Starbase. No additional technical details were given in the text.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 12231,
+        "reposts": 1335,
+        "replies": 820,
+        "quotes": 83,
+        "bookmarks": 351,
+        "impressions": 1278269
+      },
+      "url": "https://x.com/elonmusk/status/2135777174116589917"
+    },
+    {
+      "id": "2135776917307744552",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-23T16:37:52.000Z",
+      "text": "RT @SawyerMerritt: SpaceX has just released a statement clarifying its involvement and support for Ukraine, and to address misinformation a…",
+      "summary": "Elon Musk reposted Sawyer Merritt's summary of SpaceX's 23 Dec statement on Starlink and Starshield in Ukraine. The quoted excerpt opens with SpaceX stating that no corporation has done more to support Ukraine and reviewing its commercial terminal donations since February 2022.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 554523
+      },
+      "url": "https://x.com/elonmusk/status/2135776917307744552"
+    },
+    {
+      "id": "2135776521587409221",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:36:18.000Z",
+      "text": "Super Heavy Booster 23 returning to the pad at Starbase for catch https://t.co/B575TEW5TA",
+      "summary": "SpaceX shared footage of Super Heavy Booster 23 returning to the Starbase launch pad for its catch on Flight 16. The post shows the booster approach sequence without additional commentary.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8931,
+        "reposts": 999,
+        "replies": 124,
+        "quotes": 42,
+        "bookmarks": 587,
+        "impressions": 484316
+      },
+      "url": "https://x.com/SpaceX/status/2135776521587409221"
+    },
+    {
+      "id": "2135775985538830724",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-23T16:34:10.000Z",
+      "text": "Catching the Super Heavy booster on Starship Flight 16 https://t.co/jPns9oACWV",
+      "summary": "SpaceX posted video of the Super Heavy booster catch on Starship Flight 16. Together with the Ship 43 catch, it highlights the flight's full rocket recovery.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 10418,
+        "reposts": 1562,
+        "replies": 262,
+        "quotes": 124,
+        "bookmarks": 1158,
+        "impressions": 1045458
+      },
+      "url": "https://x.com/SpaceX/status/2135775985538830724"
+    },
     {
       "id": "2135767403476734381",
       "username": "SpaceX",
@@ -1430,6 +1897,27 @@
         "impressions": 681131
       },
       "url": "https://x.com/SpaceX/status/2135141196024430752"
+    },
+    {
+      "id": "2135140950091682254",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-21T22:30:46.000Z",
+      "text": "RT @SpaceX: Payload deploy complete. All 24 @Starlink V3 satellites are in orbit https://t.co/sUH9bq9PJj",
+      "summary": "Starlink reposted SpaceX's confirmation that payload deployment was complete, placing all 24 Starlink V3 satellites into orbit. It serves as an official deployment update from the 21 Dec launch.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 1156,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 11606
+      },
+      "url": "https://x.com/Starlink/status/2135140950091682254"
     },
     {
       "id": "2135140756843069584",

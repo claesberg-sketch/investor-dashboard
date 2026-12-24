@@ -1,7 +1,52 @@
 {
-  "updated": "2026-12-09T07:55:00+01:00",
+  "updated": "2026-12-24T08:06:00+01:00",
   "source": "data.sec.gov submissions CIK 0001181412, retrieved 11 Nov 2026. Re-fetched in GitHub Actions when the SEC allows the runner User-Agent.",
   "items": [
+    {
+      "id": "filing-0001104659-26-140710",
+      "type": "filing",
+      "date": "2026-12-23",
+      "datetime": "2026-12-24T02:45:09Z",
+      "timeSource": "SEC submissions acceptanceDateTime (2026-12-24T02:45:09Z)",
+      "title": "4 — Shotwell Gwynne (President and COO), gift & 10b5-1 sale",
+      "source": "SEC EDGAR",
+      "form": "4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926140710/xslF345X06/tm2632362-2_4seq1.xml",
+      "topics": [
+        "Filings"
+      ],
+      "summary": "SpaceX President and COO Gwynne Shotwell converted 652,598 Class B shares to Class A on 21 Dec 2026 and gifted them as charitable donations, including toward her July 2026 pledge for Trump Accounts. Under a Rule 10b5-1 plan adopted 23 June 2026, she also exercised options for 123,970 Class A shares and sold them on 21 Dec at weighted-average prices of $151.66–$156.28 (about $18.87M gross, avg ~$152.22), leaving 2,472,035 shares held directly."
+    },
+    {
+      "id": "filing-0001104659-26-139807",
+      "type": "filing",
+      "date": "2026-12-21",
+      "datetime": "2026-12-22T02:45:35Z",
+      "timeSource": "SEC submissions acceptanceDateTime (2026-12-22T02:45:35Z)",
+      "title": "4 — Musk Elon (CEO, CTO & Chairman), 10M-share charitable gift",
+      "source": "SEC EDGAR",
+      "form": "4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926139807/xslF345X06/tm2632362-1_4seq1.xml",
+      "topics": [
+        "Filings"
+      ],
+      "summary": "Elon Musk reported a charitable gift of 10,000,000 SpaceX Class A shares on 18 Dec 2026 toward his pledge to gift shares to Trump Accounts under the Invest America program. Following the transfer, the filing lists 832,091,670 Class A shares held indirectly."
+    },
+    {
+      "id": "filing-0001950047-26-012541",
+      "type": "filing",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T21:18:32Z",
+      "timeSource": "SEC submissions acceptanceDateTime (2026-12-21T21:18:32Z)",
+      "title": "144 — Shotwell Gwynne, notice of proposed sale (123,970 shares)",
+      "source": "SEC EDGAR",
+      "form": "144",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000195004726012541/xsl144X01/primary_doc.xml",
+      "topics": [
+        "Filings"
+      ],
+      "summary": "Gwynne Shotwell filed a Form 144 notice for the proposed sale of 123,970 SpaceX common shares through Morgan Stanley Smith Barney on or about 21 Dec 2026, with an estimated aggregate market value of $19.09M. The notice corresponds to the option-exercise sales subsequently detailed in her 23 Dec Form 4."
+    },
     {
       "id": "filing-0001628280-26-077534",
       "type": "filing",
