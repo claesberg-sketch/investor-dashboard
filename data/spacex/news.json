@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T07:07:30Z",
+  "updated": "2026-12-24T16:00:48Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
-      "updated": "2026-12-11T08:02:27+01:00"
+      "updated": "2026-12-24T17:00:48+01:00"
     },
     "media": {
       "label": "Google News RSS (SpaceX OR Starlink OR SPCX, 14 days)",
@@ -23,6 +23,53 @@
   },
   "items": [
     {
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T10:01:00Z",
+      "timeSource": "Google News RSS pubDate",
+      "title": "The night sky will change dramatically if SpaceX launches 1 million AI data centers - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQS2xEamE2Q0V4cjd1N3l0TDJXMHZhN2dJd2ZYcV9lVlN1d291OHJZQkpVdENoWFExSWkzeWhRQUEzSWJXU0RGOERxVmM2cXlUSEhkMWxoZHlmeEtvUS13N3lFRkprYXVMMG1QTVk0VjQwYUNXWkdHSy1BaTJWclBEbHY5M0s1RHM?oc=5",
+      "topics": [
+        "AI compute",
+        "Starmind"
+      ],
+      "summary": "NPR reports that astronomers are alarmed by last month's FCC approval for SpaceX's proposed Starmind constellation of up to 1 million orbiting AI data center satellites, adding to about 17,000 active satellites already in orbit (roughly 65% belonging to SpaceX). Researchers cited in the piece estimate ground-based astronomy data loss accelerates above roughly 100,000 satellites and warn that orbital rings of bright satellites could miss fleeting asteroids or supernovae and raise background sky brightness by as much as 1,000% in extreme cases.",
+      "id": "gn-675f9ebd",
+      "snippet": ""
+    },
+    {
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T06:16:12Z",
+      "timeSource": "Google News RSS pubDate",
+      "title": "SpaceX says it slowed Starlink in Ukraine over unauthorized drone use - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOeVZMOVJzaVlpNUZ5MTRlaFRLRHdBRjBNcjllcXVKTjZFdFdYaEpaSDJNS1VkbmVsTGJPR1NucHhwVlhvQmprR1A4aEpnRkNSSFA3RUhkTlItc3VER0hrNW1aY3pGZVhFR0lrWFRXc2JTaF9jLVFKNHItaS0zODdpeWp1OGNLa3poclRxMUJzajhkNUppWTNOUElEMno1MEwyS1FPTXBWeFU2ZmJCWVJ2eEhHTUM5NVdJeFhfS3hReTBjQQ?oc=5",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "From the Google News headline only (Reuters blocked automated fetching with HTTP 401): Reuters reports that SpaceX said it slowed Starlink in Ukraine over unauthorized drone use. See SpaceX's 23 December 2026 official update on Starshield and Starlink in Ukraine for the company's full statement.",
+      "id": "gn-d0752b11",
+      "snippet": ""
+    },
+    {
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T02:48:00Z",
+      "timeSource": "Google News RSS pubDate",
+      "title": "SpaceX rocket launch is halted with seconds to spare as aircraft intrudes, according to feed - Los Angeles Times",
+      "source": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMy1qdGJySjdLOGtPWVAzUU1XMlk3M1hLWHJmV0FzTUpsR25fZFczX3JxVXgyeUwxQlE2OWZLMkR0Sl85N0F1clpST3Vsa21yYUdvVmpQY3JPVnFmeG5UY1NiWFBjeGxjRncwaUxqR2Z5X0xuM3FabTNLNWNwQmIxOVQwWFpNWjFuZ203WF9vMzBjMVlDdFZCV3JoQ0prejRyREJLd2ZqMGtfMmYzVFE?oc=5",
+      "topics": [
+        "Launch",
+        "Starlink"
+      ],
+      "summary": "The Los Angeles Times reports that SpaceX aborted a Falcon 9 Starlink launch from Vandenberg Space Force Base on Wednesday afternoon at T-27 seconds after an unauthorized aircraft entered the launch vicinity. The mission was postponed to Thursday with a launch window between 11:47 a.m. and 3:47 p.m. local time.",
+      "id": "gn-55fe0d03",
+      "snippet": ""
+    },
+    {
       "id": "filing-0001104659-26-140710",
       "type": "filing",
       "date": "2026-12-23",
@@ -36,6 +83,36 @@
         "Filings"
       ],
       "summary": "SpaceX President and COO Gwynne Shotwell converted 652,598 Class B shares to Class A on 21 Dec 2026 and gifted them as charitable donations, including toward her July 2026 pledge for Trump Accounts. Under a Rule 10b5-1 plan adopted 23 June 2026, she also exercised options for 123,970 Class A shares and sold them on 21 Dec at weighted-average prices of $151.66–$156.28 (about $18.87M gross, avg ~$152.22), leaving 2,472,035 shares held directly."
+    },
+    {
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T02:19:55Z",
+      "timeSource": "Google News RSS pubDate",
+      "title": "SpaceX says it slowed Starlink in Ukraine over ‘unauthorized drone use’ - Al Jazeera",
+      "source": "Al Jazeera",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQREpHRnB5RXcyNGljclhaODZBYjF0bEtGdHdLMFd3Nkp3bHVhQ2hRbkJfbnJwWWxIUlZpbW02MG1LY1R4ZjBIeEVqUW96REVVY1lWTzgzRTg2dkl5bF9jdXVTLUFBTlhLWU1vc1kyZEFHSVV6VXIta0JCRTNLRUF6OFJfS05KLXN5YnpWeENTcm92ei1Fa0NTTTdSWnZtbUdQeWRDakMwUFNQcUp6YWp3YdIBtgFBVV95cUxOSjM3TGxDUnAzSlFNUzlZSFg4UEtCM0ZCbTJvNGhEVlVETUNNNVdPODAyT0VjYm52Z3Z0czdublMzdHFreGMtZ05EVXlPYVJaVUxyVjdld05xNU5UQXRETlRiYUlVLXl0N3ZEZGlhelZFVGg1T2pmSnJRTmdkLXE5blVOZDFxcXJzOEFWbmt4cExNZEphelkxTTF0SmtadnR2NmhWbGNOY0pzVVRheHlSLXp6eW1rZw?oc=5",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Al Jazeera reports that SpaceX formally acknowledged imposing speed limits on Ukraine's Starlink connections in mid-October after suspecting unauthorized drone warfare use, citing contract language barring aircraft use and saying the U.S. Air Force confirmed the restrictions complied with the contract. Ukraine rejected the explanation, arguing drones were incorporated into its contracts and that the slowdown hindered efforts to intercept Russian drones.",
+      "id": "gn-54daee14",
+      "snippet": ""
+    },
+    {
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T01:50:06Z",
+      "timeSource": "Google News RSS pubDate",
+      "title": "SpaceX offers new details on why it restricted Starlink in Ukraine over drone warfare use - CBS News",
+      "source": "CBS News",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQdGxERUtUSWRuWFRoUmdDNi13RUJUOWNJU1JZVnk3dGprN01yM3NOZjI0ZzczYkEySnRnNVl5OGtnMm04LTh2eHl0V3k2MlRWbkRXSjNBQlJFcFBhT0o0WFlfNkRGbC1wLVF2c3hORmVyNlNjWDJkSzBCMk12LXhTZmZJNA?oc=5",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "CBS News reports that SpaceX explained it capped Starlink speeds in Ukraine in mid-October over unauthorized drone use and later lifted the limits in Ukrainian government-controlled territory while keeping them in Russian-occupied areas. Ukrainian officials thanked SpaceX and the U.S. Air Force for restoring service in government-controlled areas while rejecting the claim of misuse and noting operations in occupied areas are defensive.",
+      "id": "gn-82a57722",
+      "snippet": ""
     },
     {
       "id": "media-8",
@@ -182,6 +259,20 @@
         "Starship"
       ],
       "summary": "Yahoo Finance reports that SPCX shares jumped over 4% in midday trading Wednesday after SpaceX completed its first double catch of both Super Heavy and Starship on Flight 16, with analysts TD Cowen and Dan Ives highlighting Starship's path toward weekly launches in 2027. The article also cites a New York Times report that SpaceX is on track to buy about $250 billion of Nvidia chips next year."
+    },
+    {
+      "id": "pr-starshield-starlink-ukraine",
+      "type": "press",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T16:00:04Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post publishing the update (the updates page gives only the date 23 Dec 2026)",
+      "title": "Starshield and Starlink in Ukraine",
+      "summary": "SpaceX says its commercial Starlink network prohibits military use and that about 3,500 Air Force–contracted Starshield Roaming lines for Ukraine were explicitly restricted to land and sea uses, not aircraft. After learning in mid-October 2026 of possible drone use, SpaceX set default speeds in Ukraine to 80 mph (while keeping civilian lines at 35 mph), later lifted that limit in Ukrainian-controlled territory, and says it expects the separate U.S. Government-owned Space Data Network to be fully capable in Ukraine in the coming weeks.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates",
+      "topics": [
+        "Starlink"
+      ]
     },
     {
       "id": "media-33",
@@ -354,6 +445,20 @@
       "snippet": "Musk and SpaceX Donate $20 Billion to Children’s Investment Accounts &nbsp;&nbsp; The New York Times",
       "topics": [],
       "summary": "The New York Times reports Musk and SpaceX began transferring what could exceed $20 billion of SpaceX shares into Trump Accounts for children. The NYT page was not read; the Boston Globe version says each account gets two shares, fulfilling a pledge Musk made on X in October."
+    },
+    {
+      "id": "pr-trump-accounts-9-2m",
+      "type": "press",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T18:45:05Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post announcing the share distribution (the IR page gives only the date 21 Dec 2026)",
+      "title": "SpaceX Shares Now in the Hands of 9.2 Million American Children",
+      "summary": "SpaceX announced it has distributed one Class A share into each of 9.2 million Trump Accounts claimed as of December 17, 2026, matched by CEO Elon Musk personally contributing one additional share per account. All eligible American children born on or before December 31, 2026 can claim two shares through December 2028, building on a separate personal gift from President and COO Gwynne Shotwell and her husband Robert to approximately 2 million children ages 11 to 17.",
+      "source": "SpaceX IR",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+      "topics": [
+        "Leadership"
+      ]
     },
     {
       "id": "media-5",

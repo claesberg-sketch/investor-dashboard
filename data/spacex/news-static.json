@@ -1,18 +1,46 @@
 {
-  "updated": "2026-12-11T08:02:27+01:00",
+  "updated": "2026-12-24T17:00:48+01:00",
   "items": [
     {
-      "id": "pr-sharing-the-sky",
+      "id": "pr-starshield-starlink-ukraine",
       "type": "press",
-      "date": "2026-12-10",
-      "datetime": "2026-12-10T17:07:59Z",
-      "timeSource": "Timestamp of SpaceX’s @SpaceX post linking to the update (the updates page gives only the date 10 Dec 2026)",
-      "title": "Sharing the Sky",
-      "summary": "SpaceX’s official update “Sharing the Sky” says Starship is changing how humanity launches to space and, after Starship’s first return and tower catch on Flight 15, sets out goals to share the sky safely with aviation, give real-time launch information to controllers, pilots and airlines, minimise disruption to travellers, and fly far more often while using less airspace. It describes Cleared, a free real-time launch and airspace data service already provided to most major U.S. airlines, notes the FAA reopened airspace within 11 minutes after Starship Flight 15, and says SpaceX has recommended to the FAA permanently charted launch and reentry corridors that are active only while a vehicle passes through, ahead of more than 10,000 U.S. launches and reentries a year as soon as 2030.",
+      "date": "2026-12-23",
+      "datetime": "2026-12-23T16:00:04Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post publishing the update (the updates page gives only the date 23 Dec 2026)",
+      "title": "Starshield and Starlink in Ukraine",
+      "summary": "SpaceX says its commercial Starlink network prohibits military use and that about 3,500 Air Force–contracted Starshield Roaming lines for Ukraine were explicitly restricted to land and sea uses, not aircraft. After learning in mid-October 2026 of possible drone use, SpaceX set default speeds in Ukraine to 80 mph (while keeping civilian lines at 35 mph), later lifted that limit in Ukrainian-controlled territory, and says it expects the separate U.S. Government-owned Space Data Network to be fully capable in Ukraine in the coming weeks.",
       "source": "SpaceX",
-      "url": "https://www.spacex.com/updates#sharing-the-sky",
+      "url": "https://www.spacex.com/updates",
       "topics": [
-        "Starship"
+        "Starlink"
+      ]
+    },
+    {
+      "id": "pr-trump-accounts-9-2m",
+      "type": "press",
+      "date": "2026-12-21",
+      "datetime": "2026-12-21T18:45:05Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post announcing the share distribution (the IR page gives only the date 21 Dec 2026)",
+      "title": "SpaceX Shares Now in the Hands of 9.2 Million American Children",
+      "summary": "SpaceX announced it has distributed one Class A share into each of 9.2 million Trump Accounts claimed as of December 17, 2026, matched by CEO Elon Musk personally contributing one additional share per account. All eligible American children born on or before December 31, 2026 can claim two shares through December 2028, building on a separate personal gift from President and COO Gwynne Shotwell and her husband Robert to approximately 2 million children ages 11 to 17.",
+      "source": "SpaceX IR",
+      "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
+      "topics": [
+        "Leadership"
+      ]
+    },
+    {
+      "id": "pr-nrol53",
+      "type": "press",
+      "date": "2026-12-11",
+      "datetime": "2026-12-11T04:50:15Z",
+      "timeSource": "Google News RSS pubDate for the updated official SpaceX NROL-53 mission page",
+      "title": "NROL-53 mission",
+      "summary": "SpaceX’s official NROL-53 mission page, updated after the 10 December attempt was scrubbed, now says the company is targeting Friday, 11 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:00 a.m. PT and a backup opportunity on Saturday, 12 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, and that after stage separation the first stage will land on Landing Zone 4 at Vandenberg.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/nrol53",
+      "topics": [
+        "Launch"
       ]
     },
     {
@@ -27,6 +55,20 @@
       "url": "https://www.spacex.com/launches/ussf321",
       "topics": [
         "Launch"
+      ]
+    },
+    {
+      "id": "pr-sharing-the-sky",
+      "type": "press",
+      "date": "2026-12-10",
+      "datetime": "2026-12-10T17:07:59Z",
+      "timeSource": "Timestamp of SpaceX’s @SpaceX post linking to the update (the updates page gives only the date 10 Dec 2026)",
+      "title": "Sharing the Sky",
+      "summary": "SpaceX’s official update “Sharing the Sky” says Starship is changing how humanity launches to space and, after Starship’s first return and tower catch on Flight 15, sets out goals to share the sky safely with aviation, give real-time launch information to controllers, pilots and airlines, minimise disruption to travellers, and fly far more often while using less airspace. It describes Cleared, a free real-time launch and airspace data service already provided to most major U.S. airlines, notes the FAA reopened airspace within 11 minutes after Starship Flight 15, and says SpaceX has recommended to the FAA permanently charted launch and reentry corridors that are active only while a vehicle passes through, ahead of more than 10,000 U.S. launches and reentries a year as soon as 2030.",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/updates#sharing-the-sky",
+      "topics": [
+        "Starship"
       ]
     },
     {
@@ -135,20 +177,6 @@
       "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-to-Participate-in-the-Wells-Fargo-10th-Annual-TMT-Summit-2026-JNMqCcn2KT/default.aspx",
       "topics": [
         "Leadership"
-      ]
-    },
-    {
-      "id": "pr-nrol53",
-      "type": "press",
-      "date": "2026-12-11",
-      "datetime": "2026-12-11T04:50:15Z",
-      "timeSource": "Google News RSS pubDate for the updated official SpaceX NROL-53 mission page",
-      "title": "NROL-53 mission",
-      "summary": "SpaceX’s official NROL-53 mission page, updated after the 10 December attempt was scrubbed, now says the company is targeting Friday, 11 December 2026 for a Falcon 9 launch of the NROL-53 mission from Space Launch Complex 4E at Vandenberg Space Force Base in California, with an 80-minute window opening at 6:00 a.m. PT and a backup opportunity on Saturday, 12 December at the same time. It says this will be the 15th flight for the first-stage booster, which previously launched Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136 and eight Starlink missions, and that after stage separation the first stage will land on Landing Zone 4 at Vandenberg.",
-      "source": "SpaceX",
-      "url": "https://www.spacex.com/launches/nrol53",
-      "topics": [
-        "Launch"
       ]
     },
     {

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T08:06:00+01:00",
+  "updated": "2026-12-24T17:00:48+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,175 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2136110214374187023",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T14:42:16.000Z",
+      "text": "RT @XFreeze: I told my friend to try Grok Bot just once, and she was a little hesitant at first\n\nNow she absolutely loves it and uses it ev…",
+      "summary": "Elon Musk reposted @XFreeze sharing an anecdote about a friend adopting Grok Bot for daily work, including booking flights and handling travel arrangements. The post calls Grok Bot \"amazing for my work.\"",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 98,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 466017
+      },
+      "url": "https://x.com/elonmusk/status/2136110214374187023"
+    },
+    {
+      "id": "2136013407388352518",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T08:17:36.000Z",
+      "text": "RT @andst7: I was in a cab in NYC, and the driver didn’t know anything about Elon donating SpaceX shares to children. It’s a bit embarrassi…",
+      "summary": "Elon Musk reposted @andst7 saying a New York City cab driver had not heard about Musk donating SpaceX shares to children, criticizing mainstream media coverage of the initiative. The author said they helped ensure the driver's child would receive SpaceX shares.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 310,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 602255
+      },
+      "url": "https://x.com/elonmusk/status/2136013407388352518"
+    },
+    {
+      "id": "2136013041548579239",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T08:16:08.000Z",
+      "text": "RT @XFreeze: Anthropic and OpenAI have some incredible models, but when it comes to personal SI agents, Grok Bot is in a league of its own…",
+      "summary": "Elon Musk reposted @XFreeze arguing that while Anthropic and OpenAI have strong models, Grok Bot leads in personal SI agents for reliability and capability. The post praises the SpaceXSI team for building it.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 162,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 471581
+      },
+      "url": "https://x.com/elonmusk/status/2136013041548579239"
+    },
+    {
+      "id": "2136007455578759421",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T07:53:57.000Z",
+      "text": "RT @aaronburnett: In June of 2025, we published an open source SpaceX model with Ark Invest that suggested 2.5T valuation by 2030. People t…",
+      "summary": "Elon Musk reposted @aaronburnett recalling a June 2025 open-source SpaceX valuation model built with Ark Invest that projected a $2.5 trillion valuation by 2030. The author notes skeptics criticized the figure at the time, says reality moved faster than expected in the opposite direction, and wonders what the next 18 months will bring.",
+      "topics": [
+        "Earnings"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 115,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 560254
+      },
+      "url": "https://x.com/elonmusk/status/2136007455578759421"
+    },
+    {
+      "id": "2136006621939810703",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T07:50:38.000Z",
+      "text": "Give Grok @Bot your hardest jobs https://t.co/Qmwqzyr8Hx",
+      "summary": "Elon Musk wrote \"Give Grok @Bot your hardest jobs\" while quoting a user who said Grok Bot called UPS after a misdelivered package, learned to pursue the retailer, and then escalated a claim with a retailer supervisor.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4157,
+        "reposts": 466,
+        "replies": 1181,
+        "quotes": 123,
+        "bookmarks": 269,
+        "impressions": 2157261
+      },
+      "url": "https://x.com/elonmusk/status/2136006621939810703"
+    },
+    {
+      "id": "2136004431514882489",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T07:41:56.000Z",
+      "text": "RT @aaronburnett: It’s intellectually dishonest to discuss CapEx without revenues associated with the investment. It’s how all investments…",
+      "summary": "Elon Musk reposted @aaronburnett arguing it is misleading to judge SpaceX's CapEx without weighing expected revenues from Starlink and AI compute. The quoted post says investments have always been underwritten against future cash flows.",
+      "topics": [
+        "Starlink",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 97,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 538708
+      },
+      "url": "https://x.com/elonmusk/status/2136004431514882489"
+    },
+    {
+      "id": "2135998635934666870",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T07:18:54.000Z",
+      "text": "RT @JoeyStocks: 🚀 冷知识！SpaceX的4号工程师是个德国人，他说自己的口音反而让大家更信他！\n\nHans Koenigsmann，2002年加入SpaceX，管过电子、软件、控制系统，最后管飞行可靠性——发射前说“能不能飞”的人。\n\n他说自己的德国口音反而是…",
+      "summary": "Elon Musk reposted a Chinese-language thread by @JoeyStocks about Hans Koenigsmann, SpaceX's fourth employee who joined in 2002 and oversaw electronics, software, control systems, and flight reliability. The thread credits Koenigsmann's engineering oversight on Falcon 9 recovery and Crew Dragon missions.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 139,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 557483
+      },
+      "url": "https://x.com/elonmusk/status/2135998635934666870"
+    },
+    {
+      "id": "2135995089877123385",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T07:04:48.000Z",
+      "text": "RT @teslaownersSV: Grok Bot is genuinely life-changing once you see what it actually does.\nIt tracks breaking news, cuts and captions video…",
+      "summary": "Elon Musk reposted @teslaownersSV calling Grok Bot \"genuinely life-changing\" for tracking breaking news, cutting and captioning videos, scheduling posts, clearing an inbox, and handling errands in the background.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 118,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 554782
+      },
+      "url": "https://x.com/elonmusk/status/2135995089877123385"
+    },
     {
       "id": "2135991043585949712",
       "username": "elonmusk",
