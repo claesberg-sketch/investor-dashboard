@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T08:09:11+01:00",
+  "updated": "2026-12-25T17:01:30+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,71 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2136487893002559619",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T15:43:02.000Z",
+      "text": "Robin and I, who were friends &amp; physics classmates, road-tripped together from UPenn to Stanford, as we had both chosen the same grad school. \n\nHe continued his studies and I dropped out to start an Internet company (like so many others have done). https://t.co/hK2ojWZvuy",
+      "summary": "Elon Musk quoted an interview clip of his UPenn physics classmate Robin Ren, noting they road-tripped together to Stanford before Musk dropped out to start an internet company. In the quoted post, Ren recalls Musk saying in 1995 that he ultimately wanted to build rockets and go to Mars, and planned to make money from the internet first to fund it.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1677,
+        "reposts": 207,
+        "replies": 307,
+        "quotes": 18,
+        "bookmarks": 128,
+        "impressions": 491091
+      },
+      "url": "https://x.com/elonmusk/status/2136487893002559619"
+    },
+    {
+      "id": "2136486906045030598",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T15:39:07.000Z",
+      "text": "https://t.co/jyHxt7lExS",
+      "summary": "Elon Musk shared a 30-second video link from astrophotographer Andrew McCarthy titled \"Launch. Catch. Catch. Repeat.\" without adding commentary. McCarthy wrote that he filmed the composite from about a mile from the pad to show the dynamics of a fully reusable Starship launch and dual catch.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 7403,
+        "reposts": 856,
+        "replies": 725,
+        "quotes": 113,
+        "bookmarks": 371,
+        "impressions": 518922
+      },
+      "url": "https://x.com/elonmusk/status/2136486906045030598"
+    },
+    {
+      "id": "2136479778613903643",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T15:10:47.000Z",
+      "text": "@andrewgwils Yes, and the value of looping is non-linear with model size. Massive CE wins to be had. \n\nBtw, the C should really refer to calendar, not compute, as regards training. The iteration interval is what matters.",
+      "summary": "Replying on his Grok 4.8 thread about the 1.8T and 3.6T looped models, Elon Musk agreed that the value of looping grows non-linearly with model size and offers \"massive CE wins.\" He added that during training the \"C\" should refer to calendar time rather than compute, because the iteration interval is what matters.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 324,
+        "reposts": 30,
+        "replies": 61,
+        "quotes": 10,
+        "bookmarks": 23,
+        "impressions": 30778
+      },
+      "url": "https://x.com/elonmusk/status/2136479778613903643"
+    },
     {
       "id": "2136330436267622853",
       "username": "elonmusk",
