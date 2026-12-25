@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-25",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -122,9 +122,9 @@
    "dateLabel": "18 Dec 2026 (waiver effective)",
    "type": "lockup",
    "title": "Limited lock-up waiver: Musk may contribute shares to Trump Accounts",
-   "detail": "SpaceX announced on Wednesday, 16 Dec 2026 (23:22 ET) that Goldman Sachs, the lock-up release agent, is waiving a condition of Elon Musk’s lock-up agreement solely to permit him to contribute, directly or indirectly, the Class A shares needed to provide one share for each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed; Musk has committed to fund one share for each eligible account claimed on or before 31 Dec 2028. The waiver takes effect on Friday, 18 Dec 2026. SpaceX did not disclose the number of shares. It is a gift-only exception: it does not release Musk’s other shares, which remain locked until mid-2027, and it does not change the scheduled unlock dates or share counts. Musk wrote that the U.S. Treasury will most likely distribute the shares on Tuesday (CNBC, 17 Dec 2026).",
-   "source": "SpaceX press release via PR Newswire, 16 Dec 2026; CNBC, 17 Dec 2026",
-   "url": "https://www.prnewswire.com/news-releases/spacex-announces-lock-up-waiver-for-elon-musks-contribution-of-class-a-shares-to-trump-accounts-302970153.html",
+   "detail": "SpaceX announced on Wednesday, 16 Dec 2026 (23:22 ET) that Goldman Sachs, the lock-up release agent, is waiving a condition of Elon Musk’s lock-up agreement solely to permit him to contribute, directly or indirectly, the Class A shares needed to provide one share for each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed (claim deadline Dec 2028). The waiver took effect Friday, 18 Dec 2026. Per a Form 4 filed 21 Dec 2026, Musk gifted 10,000,000 Class A shares on 18 Dec from the Elon Musk Revocable Trust toward this pledge, leaving 832,091,670 Class A shares in the trust (plus 7,402,770 in EM 2024 GRAT-A). SpaceX’s 21 Dec IR update says the first distribution funded 9.2 million claimed Trump Accounts (as of 17 Dec), with one newly issued SpaceX share and one matched Musk share per account; more distributions will follow as additional accounts are claimed. (Separately, SpaceX noted Gwynne Shotwell and her husband gifted shares to ~2M children ages 11–17; her 23 Dec Form 4 reports a 652,598-share gift.) This is a gift-only exception: it does not release Musk’s remaining locked shares, which remain locked until 12 Jun 2027 (first session 14 Jun 2027).",
+   "source": "SpaceX IR release, 21 Dec 2026; Form 4 (0001104659-26-139807), 21 Dec 2026; PR Newswire, 16 Dec 2026",
+   "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
    "topics": [
     "Lock-up",
     "Trump Accounts"
@@ -133,15 +133,16 @@
   {
    "id": "lf04",
    "date": "2026-12-19",
-   "dateLabel": "19 Dec 2026 (03:53–06:18 ET window)",
+   "dateLabel": "19 Dec 2026 (launched 06:18 EST / 11:18 UTC)",
    "type": "launch",
    "title": "Falcon 9 — LF-04 (Amazon Leo)",
-   "detail": "Cape Canaveral SFS (SLC-40), droneship landing (A Shortfall of Gravitas). SpaceX is targeting Saturday, 19 Dec 2026, with liftoff targeted for 3:53 a.m. ET and opportunities until 6:18 a.m. ET; backup Sunday, 20 Dec from 3:32 a.m. ET. Amazon lists LF-04 as its next Amazon Leo mission on Falcon 9. Subject to change.",
-   "source": "SpaceX LF-04 mission page and Amazon Leo mission updates, checked 11 Dec 2026",
+   "detail": "Cape Canaveral SFS (SLC-40). Launched Saturday, 19 Dec 2026 at 6:18 a.m. EST (11:18 UTC) at the end of the 3:53–6:18 a.m. ET window, carrying 24 Amazon Leo satellites (deployed at ~465 km; to be raised to ~630 km). Booster B1080 flew its 30th mission and landed on the droneship A Shortfall of Gravitas.",
+   "source": "The Space Road (updated 20 Dec 2026) / SpaceX LF-04 mission page",
    "url": "https://www.spacex.com/launches/lf-04",
    "topics": [
     "Falcon 9"
-   ]
+   ],
+   "window": "Launched 19 Dec 06:18 EST (11:18 UTC)"
   },
   {
    "id": "f16",
@@ -158,13 +159,26 @@
    "window": "Launched 21 Dec 15:13 CST (21:13 UTC); ship caught 22 Dec after ~22.5 h"
   },
   {
+   "id": "ussf494",
+   "date": "2026-12-29",
+   "dateLabel": "29 Dec 2026 (20:20–00:20 ET / 17:20–21:20 PT window)",
+   "type": "launch",
+   "title": "Falcon 9 — USSF-494",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). Four-hour launch window opens Tuesday, 29 Dec 2026 at 5:20 p.m. PT (8:20 p.m. ET; 30 Dec 01:20 UTC), with a backup opportunity on 30 Dec at 5:06 p.m. PT. 28th flight of the first-stage booster. (SpaceX’s mission page carries a day-of-week typo calling Dec 29 Sunday.) Subject to change.",
+   "source": "SpaceX USSF-494 mission page, checked 25 Dec 2026",
+   "url": "https://www.spacex.com/launches/ussf494",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
    "id": "starship-florida",
    "date": "2027-01-01",
    "dateLabel": "January 2027 (month only, tentative)",
    "type": "launch",
    "title": "First Starship launch from Florida (tentative)",
-   "detail": "On 8 Dec 2026 Elon Musk wrote that Starship launches from Cape Canaveral for the first time “next month”, i.e. January 2027. SpaceX’s 7 Dec 2026 update says the Florida booster is being shipped from Texas to Kennedy Space Center for pad 39A tests, and the upper stage finishes testing at Starbase in January before going to Florida. No day has been announced.",
-   "source": "Elon Musk on X, 8 Dec 2026; SpaceX Updates, 7 Dec 2026",
+   "detail": "On 8 Dec 2026 Elon Musk wrote that Starship launches from Cape Canaveral for the first time “next month”, i.e. January 2027. SpaceX’s 7 Dec 2026 update says the Florida booster is being shipped from Texas to Kennedy Space Center for pad 39A tests, and the upper stage finishes testing at Starbase in January before going to Florida. Launch Library 2 / SpaceRightNow (checked 25 Dec 2026) likewise list Starship Flight 17 (Starlink Group 30-1) from LC-39A as NET January 2027. No day has been announced.",
+   "source": "Elon Musk on X, 8 Dec 2026; SpaceX Updates, 7 Dec 2026; SpaceRightNow / Launch Library 2, 25 Dec 2026",
    "url": "https://x.com/elonmusk/status/2130100684318290370",
    "tentative": true,
    "topics": [
@@ -202,8 +216,8 @@
    "dateLabel": "~25 Feb 2027 (estimated, unconfirmed)",
    "type": "earnings",
    "title": "Q4 2026 / FY2026 results (estimated)",
-   "detail": "TipRanks/earnings calendars estimate around 25 Feb 2027. SpaceX has not confirmed the date. Separately, the prospectus releases up to 351.9 million extended-group shares on the second full trading day after those results — that unlock date is therefore also unset. See the Share unlock schedule.",
-   "source": "TipRanks earnings date estimate",
+   "detail": "SpaceX has not confirmed the Q4 2026 / FY2026 earnings date (ir.spacex.com/events lists no upcoming events as of 25 Dec 2026). Third-party calendars estimate dates ranging from 9 Feb 2027 (upcomingearnings.com) to ~25 Feb 2027 (TipRanks). Separately, the prospectus releases up to 351.9 million extended-group shares on the second full trading day after those results — that unlock date is therefore also unset. See the Share unlock schedule.",
+   "source": "TipRanks & upcomingearnings.com estimates; SpaceX IR events (checked 25 Dec 2026)",
    "url": "https://www.tipranks.com/stocks/spcx/earnings",
    "tentative": true,
    "topics": [

@@ -1,6 +1,6 @@
 {
-  "asOf": "2026-12-18",
-  "disclaimer": "Figures are \u201cup to\u201d amounts from SpaceX\u2019s Form 424(b)(4). A release makes shares eligible to be sold under the lock-up; it is not a forecast that holders will sell. Goldman Sachs, as underwriters\u2019 representative, may release shares earlier. Company trading windows, Rule 144, affiliate volume limits, and unvested awards can still block a sale. Approximate value uses the price shown at the top of this page and will move with it.",
+  "asOf": "2026-12-25",
+  "disclaimer": "Figures are “up to” amounts from SpaceX’s Form 424(b)(4). A release makes shares eligible to be sold under the lock-up; it is not a forecast that holders will sell. Goldman Sachs, as underwriters’ representative, may release shares earlier. Company trading windows, Rule 144, affiliate volume limits, and unvested awards can still block a sale. Approximate value uses the price shown at the top of this page and will move with it.",
   "sharesOutstanding": 13581063709,
   "sharesOutstandingAsOf": "2026-10-15",
   "sharesOutstandingSource": {
@@ -8,24 +8,24 @@
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
   },
   "freeFloatEstimate": 4330000000,
-  "freeFloatNote": "SpaceX does not publish an official free-float figure. 4.33 billion (31.9% of shares outstanding) is FloatCap\u2019s estimate of circulating supply minus unrestricted insider holdings, as of its 10-Q / 424(b)(4) review. Percentages of free float below use this denominator and are estimates.",
+  "freeFloatNote": "SpaceX does not publish an official free-float figure. 4.33 billion (31.9% of shares outstanding) is FloatCap’s estimate of circulating supply minus unrestricted insider holdings, as of its 10-Q / 424(b)(4) review. Percentages of free float below use this denominator and are estimates.",
   "freeFloatSource": {
     "label": "FloatCap compilation of the 424(b)(4) and 10-Q",
     "url": "https://floatcap.app/stocks/SPCX"
   },
   "prospectus": {
-    "label": "SpaceX Form 424(b)(4), prospectus dated 11 Jun 2026, filed 12 Jun 2026 \u2014 Underwriting, Lock-up Agreements, and shares-eligible table",
+    "label": "SpaceX Form 424(b)(4), prospectus dated 11 Jun 2026, filed 12 Jun 2026 — Underwriting, Lock-up Agreements, and shares-eligible table",
     "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026042639/spaceexplorationtechnologi.htm"
   },
   "priceTrigger": {
-    "condition": "Additional Release Shares (up to 455.8 million, 10% of the 180-day group, excluding Rule 144 affiliates) would have been released on the First Earnings Release Date only if the Nasdaq closing price was at least 30% above the $135.00 IPO price \u2014 $175.50 \u2014 on at least five of the ten consecutive trading days ending on, and including, that date.",
+    "condition": "Additional Release Shares (up to 455.8 million, 10% of the 180-day group, excluding Rule 144 affiliates) would have been released on the First Earnings Release Date only if the Nasdaq closing price was at least 30% above the $135.00 IPO price — $175.50 — on at least five of the ten consecutive trading days ending on, and including, that date.",
     "firstEarningsReleaseDate": "The prospectus defines the First Earnings Release Date as the second full Nasdaq trading day immediately after the public release of quarterly results for the quarter ended 30 Jun 2026. Q2 results were filed on 4 Aug 2026; the second full trading day after that was 6 Aug 2026 (assuming an after-close release on 4 Aug; the 8-K does not state the time of day).",
     "outcome": "inferred_not_triggered",
-    "outcomeNote": "SpaceX has not filed a statement confirming whether the $175.50 test was met. Yahoo Finance daily closes (regular session) in every 10-trading-day window ending on 4 Aug or 6 Aug 2026 ranged from $108.27 to $125.33 \u2014 all well below $175.50. This page therefore uses the prospectus\u2019s 797.6 million December 8 remainder, which applies if the Additional Release Shares were not released. The alternative if they had been released is 328.4 million.",
+    "outcomeNote": "SpaceX has not filed a statement confirming whether the $175.50 test was met. Yahoo Finance daily closes (regular session) in every 10-trading-day window ending on 4 Aug or 6 Aug 2026 ranged from $108.27 to $125.33 — all well below $175.50. This page therefore uses the prospectus’s 797.6 million December 8 remainder, which applies if the Additional Release Shares were not released. The alternative if they had been released is 328.4 million.",
     "closesWindow": {
       "low": 108.27,
       "high": 125.33,
-      "source": "Yahoo Finance daily chart for SPCX, regular-session closes 23 Jul\u20136 Aug 2026"
+      "source": "Yahoo Finance daily chart for SPCX, regular-session closes 23 Jul–6 Aug 2026"
     },
     "sources": [
       {
@@ -41,22 +41,22 @@
   "holders": [
     {
       "group": "180-day lock-up group",
-      "who": "Pre-IPO holders whose shares are on the standard 180-day schedule (employees, early investors, and other holders not in the extended group or Musk\u2019s 366-day category). The prospectus describes \u201ca variety of other terms\u201d for 180 days, with timed automatic releases.",
+      "who": "Pre-IPO holders whose shares are on the standard 180-day schedule (employees, early investors, and other holders not in the extended group or Musk’s 366-day category). The prospectus describes “a variety of other terms” for 180 days, with timed automatic releases.",
       "source": "424(b)(4)"
     },
     {
       "group": "Extended lock-up group (other than Musk)",
-      "who": "\u201cCertain shareholders\u201d agreed to remain locked until the release of results for the quarter ending 30 Jun 2027, with staged automatic releases. The prospectus names Gwynne Shotwell, President and COO, as having agreed to put the vast majority of her shares in this extended period. Later compilations also place CFO Bret W. Johnsen in the group. The filing does not publish a complete holder list.",
+      "who": "“Certain shareholders” agreed to remain locked until the release of results for the quarter ending 30 Jun 2027, with staged automatic releases. The prospectus names Gwynne Shotwell, President and COO, as having agreed to put the vast majority of her shares in this extended period. Later compilations also place CFO Bret W. Johnsen in the group. The filing does not publish a complete holder list.",
       "source": "424(b)(4); FloatCap derivation of the release table"
     },
     {
       "group": "Elon Musk (366-day lock-up)",
       "who": "All of the shares of common stock owned by him. No early-release provisions. Class B shares (10 votes) are unlisted and must convert 1:1 into Class A before they can trade. Separate unvested performance awards remain subject to their own vesting milestones after the lock-up ends.",
-      "source": "424(b)(4), Underwriting \u2014 Lock-up Agreements"
+      "source": "424(b)(4), Underwriting — Lock-up Agreements"
     },
     {
       "group": "Merger / Rule 144 shares",
-      "who": "Unregistered shares issued in the Cursor (Anysphere) and Mesh Optical deals. These are not part of the IPO lock-up table. Public resale is first limited by Rule 144\u2019s holding period; a separate contractual lock-up may still apply (Cursor terms are not fully public).",
+      "who": "Unregistered shares issued in the Cursor (Anysphere) and Mesh Optical deals. These are not part of the IPO lock-up table. Public resale is first limited by Rule 144’s holding period; a separate contractual lock-up may still apply (Cursor terms are not fully public).",
       "source": "8-K 14 Aug 2026; Q3 2026 10-Q"
     }
   ],
@@ -110,9 +110,9 @@
       "status": "did_not_trigger",
       "group": "180-day",
       "holders": "180-day group, excluding Rule 144 affiliates",
-      "trigger": "Price test: close \u2265 $175.50 on 5 of 10 sessions ending on the First Earnings Release Date",
+      "trigger": "Price test: close ≥ $175.50 on 5 of 10 sessions ending on the First Earnings Release Date",
       "shares": 455800000,
-      "sharesLabel": "Up to 455.8 million (10%) \u2014 did not release",
+      "sharesLabel": "Up to 455.8 million (10%) — did not release",
       "sharesKind": "disclosed_amount_inferred_outcome",
       "source": {
         "label": "424(b)(4) Additional Release Shares; Yahoo Finance daily closes",
@@ -210,7 +210,7 @@
       "shares": 1300000000,
       "sharesLabel": "Up to 1.3 billion (28%)",
       "sharesKind": "disclosed",
-      "sharesNote": "The prospectus prints \u201cup to 1.3 billion,\u201d a rounded figure.",
+      "sharesNote": "The prospectus prints “up to 1.3 billion,” a rounded figure.",
       "source": {
         "label": "424(b)(4) lock-up table; Q3 8-K 20 Oct 2026",
         "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066482/spaceexplorationtechnologi.htm"
@@ -239,7 +239,7 @@
       "status": "released",
       "group": "180-day",
       "holders": "Remaining 180-day lock-up group (employees, early investors, and other holders on this schedule)",
-      "trigger": "180th day after the 11 Jun 2026 prospectus date. The prospectus says these shares stay restricted \u201cuntil immediately after the close of the trading day on the 180th day\u201d, so they became eligible after the close on Tuesday 8 Dec 2026 and Wednesday 9 Dec 2026 is the first full Nasdaq session without that restriction (MarketWatch and TipRanks, 8 Dec 2026). No early release of this group was announced. Separately, on 16 Dec 2026 SpaceX announced a narrow waiver of Elon Musk\u2019s lock-up, effective 18 Dec 2026, solely so he can contribute shares to children\u2019s Trump Accounts (see the Musk entry).",
+      "trigger": "180th day after the 11 Jun 2026 prospectus date. The prospectus says these shares stay restricted “until immediately after the close of the trading day on the 180th day”, so they became eligible after the close on Tuesday 8 Dec 2026 and Wednesday 9 Dec 2026 is the first full Nasdaq session without that restriction (MarketWatch and TipRanks, 8 Dec 2026). No early release of this group was announced. Separately, on 16 Dec 2026 SpaceX announced a narrow waiver of Elon Musk’s lock-up, effective 18 Dec 2026, solely so he can contribute shares to children’s Trump Accounts (see the Musk entry).",
       "shares": 797600000,
       "sharesLabel": "Up to 797.6 million (remaining 17% if the Additional Release Shares were not released)",
       "sharesKind": "disclosed_conditional",
@@ -260,7 +260,7 @@
       "shares": 3800000,
       "sharesLabel": "About 3.8 million",
       "sharesKind": "estimate",
-      "sharesNote": "The Q3 10-Q describes the merger consideration as \u201capproximately 3.8 million shares.\u201d A contractual lock-up, if any, is not separately detailed.",
+      "sharesNote": "The Q3 10-Q describes the merger consideration as “approximately 3.8 million shares.” A contractual lock-up, if any, is not separately detailed.",
       "source": {
         "label": "Q3 2026 10-Q, acquisitions note / FloatCap",
         "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm"
@@ -273,7 +273,7 @@
       "dateLabel": "Second full trading day after Q4 2026 results (date not set; not before 1 Jan 2027)",
       "status": "upcoming",
       "group": "extended",
-      "holders": "Extended lock-up group other than Musk (filings name Shotwell\u2019s vast majority of shares; compilations also include the CFO)",
+      "holders": "Extended lock-up group other than Musk (filings name Shotwell’s vast majority of shares; compilations also include the CFO)",
       "trigger": "Second full Nasdaq trading day after public release of results for the quarter ending 31 Dec 2026. SpaceX has not set the earnings date.",
       "shares": 351900000,
       "sharesLabel": "Up to 351.9 million (20% of the extended group)",
@@ -290,7 +290,7 @@
       "status": "upcoming",
       "group": "Rule 144",
       "holders": "Cursor (Anysphere) merger recipients",
-      "trigger": "Six-month Rule 144 holding period after issuance on 14 Aug 2026 ends 14 Feb 2027 (Sunday); 15 Feb is Presidents\u2019 Day, so the first session is 16 Feb. A separate lock-up in the letter of transmittal may still apply; its terms are not public.",
+      "trigger": "Six-month Rule 144 holding period after issuance on 14 Aug 2026 ends 14 Feb 2027 (Sunday); 15 Feb is Presidents’ Day, so the first session is 16 Feb. A separate lock-up in the letter of transmittal may still apply; its terms are not public.",
       "shares": 391041680,
       "sharesLabel": "391.0 million merger shares (up to)",
       "sharesKind": "disclosed_with_condition",
@@ -371,12 +371,12 @@
       "dateLabel": "14 Jun 2027 (first session after 12 Jun)",
       "status": "upcoming",
       "group": "Musk 366-day",
-      "holders": "Elon Musk \u2014 all common stock he owns. Class B must convert 1:1 into Class A before sale.",
-      "trigger": "Immediately after the close of the trading day on the 366th day after the prospectus (12 Jun 2027, a Saturday). First session: 14 Jun 2027. The prospectus gives no early-release provisions, but on 16 Dec 2026 SpaceX announced that Goldman Sachs is waiving a condition of Musk\u2019s lock-up solely to permit him to contribute, directly or indirectly, the Class A shares needed to give one share to each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed; the waiver takes effect on 18 Dec 2026. SpaceX did not disclose how many shares that covers, and it does not release the rest of Musk\u2019s shares, which stay locked until this date.",
+      "holders": "Elon Musk — all common stock he owns. Class B must convert 1:1 into Class A before sale.",
+      "trigger": "Immediately after the close of the trading day on the 366th day after the prospectus (12 Jun 2027, a Saturday). First session: 14 Jun 2027. The prospectus gives no early-release provisions, but on 16 Dec 2026 SpaceX announced that Goldman Sachs is waiving a condition of Musk’s lock-up solely to permit him to contribute, directly or indirectly, the Class A shares needed to give one share to each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed (waiver effective 18 Dec 2026). Per Form 4 filed 21 Dec 2026, Musk gifted 10,000,000 Class A shares on 18 Dec toward this pledge; SpaceX’s 21 Dec IR update says the first distribution funded 9.2 million claimed accounts (as of 17 Dec), matched 1:1 with newly issued SpaceX shares, with further contributions to follow through the Dec 2028 claim deadline. The waiver does not release the rest of Musk’s shares, which stay locked until this date.",
       "shares": 4766475230,
       "sharesLabel": "4.766 billion (849.5M Class A + 3.917B Class B, excluding unvested awards)",
       "sharesKind": "disclosed_as_of_prospectus",
-      "sharesNote": "Beneficial ownership as of 1 May 2026. A further 1.302 billion unvested restricted Class B (CEO and AI performance awards) stay untradable until their market-cap and operational milestones are met, even after this lock-up ends. Those 1.302 billion are not included in the 4.766 billion figure.",
+      "sharesNote": "Beneficial ownership baseline as of 1 May 2026 (849.5M Class A + 3.917B Class B = 4.766B). Musk’s 21 Dec 2026 Form 4 reports a 10,000,000-share Class A gift on 18 Dec (Trump Accounts waiver), reducing Class A to 839,494,440 (832,091,670 in Elon Musk Revocable Trust + 7,402,770 in EM 2024 GRAT-A). Class B is not re-reported on that Form 4, so the bar retains the 1 May 2026 prospectus snapshot (implied ~4.756B remaining if Class B is unchanged, before any further Trump Accounts gifts). A further 1.302 billion unvested restricted Class B (CEO and AI performance awards) stay untradable until their market-cap and operational milestones are met, even after this lock-up ends.",
       "source": {
         "label": "424(b)(4) lock-up language and ownership table (1 May 2026), via FloatCap",
         "url": "https://floatcap.app/stocks/SPCX"
@@ -389,7 +389,7 @@
       "dateLabel": "Second full trading day after Q2 2027 results (date not set; not before 1 Jul 2027)",
       "status": "upcoming",
       "group": "extended",
-      "holders": "Extended lock-up group other than Musk \u2014 remaining shares in the group",
+      "holders": "Extended lock-up group other than Musk — remaining shares in the group",
       "trigger": "Second full Nasdaq trading day after public release of results for the quarter ending 30 Jun 2027",
       "shares": 351900000,
       "sharesLabel": "Up to 351.9 million (the rest of the extended group)",
@@ -402,7 +402,7 @@
   ],
   "ipoPrimaryShares": {
     "shares": 638888888,
-    "note": "638,888,888 Class A shares were sold by the company in the IPO (including the underwriters\u2019 option) and began trading on 12 Jun 2026. They were not subject to the pre-IPO holder lock-up.",
+    "note": "638,888,888 Class A shares were sold by the company in the IPO (including the underwriters’ option) and began trading on 12 Jun 2026. They were not subject to the pre-IPO holder lock-up.",
     "source": {
       "label": "IPO closing release, 15 Jun 2026",
       "url": "https://ir.spacex.com/updates/releases-details/2026/Space-Exploration-Technologies-Corp--Announces-Closing-of-Initial-Public-Offering-Including-Full-Exercise-of-Underwriters-Option-to-Purchase-Additional-Shares-2026-RgoR-Y1Vwh/default.aspx"
