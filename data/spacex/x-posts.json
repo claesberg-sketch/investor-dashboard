@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T17:00:48+01:00",
+  "updated": "2026-12-25T08:09:11+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,224 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2136330436267622853",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T05:17:21.000Z",
+      "text": "Digital super intelligence will exceed almost all (maybe all) humans at everything in 2027 https://t.co/JiVoiQ6kNN",
+      "summary": "Elon Musk wrote that digital super intelligence will exceed almost all—and possibly all—humans at everything in 2027. He quoted a post summarizing MIT physicist Max Tegmark's warning that insiders at AI companies expect loss of human control around 2027 as AI surpasses humans at math and coding.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 8357,
+        "reposts": 982,
+        "replies": 1546,
+        "quotes": 310,
+        "bookmarks": 1491,
+        "impressions": 924405
+      },
+      "url": "https://x.com/elonmusk/status/2136330436267622853"
+    },
+    {
+      "id": "2136329169382392275",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T05:12:19.000Z",
+      "text": "RT @vladtenev: Santa's checking the App Store twice for @TrumpAccounts. https://t.co/QRJVygEXgX",
+      "summary": "Elon Musk reposted Robinhood CEO Vlad Tenev joking that \"Santa's checking the App Store twice for @TrumpAccounts.\" The post relates to the Trump Accounts initiative into which SpaceX and Musk recently contributed SpaceX Class A shares for eligible American children.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 84,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 376716
+      },
+      "url": "https://x.com/elonmusk/status/2136329169382392275"
+    },
+    {
+      "id": "2136309529549865409",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T03:54:17.000Z",
+      "text": "RT @JoeyStocks: 卧槽，SpaceX没有预算，电话那头直接笑出声！！ Brian Mosdell在卡纳维拉尔角干了20年，2008年加入SpaceX。第一次电话，他认认真真汇报预算、审批流程、人力排期。 电话那头有人笑了。他以为自己说错了。…",
+      "summary": "Elon Musk reposted a Chinese-language thread recalling how longtime Cape Canaveral veteran Brian Mosdell joined SpaceX in 2008 and was told on his first call that the company had no fixed budget process, only an expectation to build launch infrastructure as cheaply as possible while maintaining quality. Musk separately replied \"True\" to the post.",
+      "topics": [
+        "Launch",
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 209,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 362518
+      },
+      "url": "https://x.com/elonmusk/status/2136309529549865409"
+    },
+    {
+      "id": "2136295948980719977",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T03:00:19.000Z",
+      "text": "RT @austin_rief: What was your favorite product you used in 2026? \n\nMine was GrokBot",
+      "summary": "Elon Musk reposted @austin_rief naming Grok Bot as his favorite product used in 2026.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 123,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 443902
+      },
+      "url": "https://x.com/elonmusk/status/2136295948980719977"
+    },
+    {
+      "id": "2136264520033054794",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T00:55:26.000Z",
+      "text": "Exactly https://t.co/BiDOvRM2W2",
+      "summary": "Elon Musk wrote \"Exactly\" while quoting @fammetaX's summary noting that Air Force Secretary Troy Meink told Congress SpaceX followed its Ukraine Starlink contract (citing CNN), alongside claims that Starlink terminal output is ramping past 2 million units a month and Starship just deployed 24 V3 satellites with a full pad catch. The quoted post frames SpaceX's Ukraine controversy as resolved by the official congressional record.",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 17621,
+        "reposts": 1907,
+        "replies": 883,
+        "quotes": 56,
+        "bookmarks": 400,
+        "impressions": 1256479
+      },
+      "url": "https://x.com/elonmusk/status/2136264520033054794"
+    },
+    {
+      "id": "2136249131496796348",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-24T23:54:17.000Z",
+      "text": "$SPCX will release a beta version of Grok 4.8 which will now be the 1.8T looped model. Elon had said this will be about Fable or Astra level. ECI 170 and AA 61 would be if that is correct. \n\nWas the shift because the 1.7T model came in weaker than expected or the timeline was faster to get to the 1.8T looped model.",
+      "summary": "Brian Wang noted SpaceX will release a beta of Grok 4.8 using the 1.8T looped model, which he says Musk previously described as comparable to Fable or Astra level (citing ECI 170 and AA 61 benchmarks if accurate). He questioned whether shifting off the 1.7T unlooped model reflected weaker results or a faster path to the 1.8T looped design.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 56,
+        "reposts": 6,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 3617
+      },
+      "url": "https://x.com/nextbigfuture/status/2136249131496796348"
+    },
+    {
+      "id": "2136245931901415495",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-24T23:41:34.000Z",
+      "text": "Grok 4.8 will use the 1.8T looped model. Beta version will release in a few days. $SPCX https://t.co/U39Zfz7YXe",
+      "summary": "Brian Wang summarized Elon Musk's announcement that Grok 4.8 will use the 1.8T looped model and that a beta version will release in a few days.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 62,
+        "reposts": 6,
+        "replies": 3,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 2365
+      },
+      "url": "https://x.com/nextbigfuture/status/2136245931901415495"
+    },
+    {
+      "id": "2136222634945790377",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T22:08:59.000Z",
+      "text": "We decided to go with the 1.8T looped model for Grok 4.8, as it far outperformed the 1.7T unlooped. The 1.8T is now in RL and climbing. Will release at least a beta version of it shortly after Christmas.\n\nThe 3.6T looped model has started training and has a lot more unique training data. About 20 days to completion.",
+      "summary": "Elon Musk announced SpaceXSI chose a 1.8T looped model for Grok 4.8 because it far outperformed the 1.7T unlooped version, saying it is now in reinforcement learning with at least a beta release planned shortly after Christmas. He added that a 3.6T looped model with significantly more unique training data has begun training and is about 20 days from completion.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 36898,
+        "reposts": 2217,
+        "replies": 2572,
+        "quotes": 986,
+        "bookmarks": 2240,
+        "impressions": 4208049
+      },
+      "url": "https://x.com/elonmusk/status/2136222634945790377"
+    },
+    {
+      "id": "2136216683446759668",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T21:45:20.000Z",
+      "text": "RT @shawnyeager: My wife and I explained to our five year old over lunch today that he’s now a @SpaceX shareholder. We walked him through w…",
+      "summary": "Elon Musk reposted a parent describing how they told their five-year-old son he is now a SpaceX shareholder through the Trump Accounts gift program, prompting him to tear up out of excitement about rockets. Musk also replied to the post with a heart emoji.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 551,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 536721
+      },
+      "url": "https://x.com/elonmusk/status/2136216683446759668"
+    },
+    {
+      "id": "2136137425844118014",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-24T16:30:24.000Z",
+      "text": "RT @XFreeze: SpaceX’s Starship reached orbit just THREE times this year and already ranks #2 in the world for total payload mass delivered…",
+      "summary": "Elon Musk reposted @XFreeze's estimate that Starship already ranks #2 globally in 2026 payload mass delivered to orbit with ~156 tonnes across three orbital flights (Flights 14–16 carrying 76 Starlink V3 satellites), trailing only Falcon 9's 1,816 tonnes across 132 launches. The post notes Starship achieved this at roughly half its planned 100+ tonne reusable capacity.",
+      "topics": [
+        "Starship",
+        "Launch",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 241,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 572832
+      },
+      "url": "https://x.com/elonmusk/status/2136137425844118014"
+    },
     {
       "id": "2136110214374187023",
       "username": "elonmusk",

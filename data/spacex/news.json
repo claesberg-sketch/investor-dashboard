@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T16:00:48Z",
+  "updated": "2026-12-25T07:09:11Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,6 +22,110 @@
     }
   },
   "items": [
+    {
+      "id": "gn-clash-panetta-starlink",
+      "type": "media",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T04:29:00Z",
+      "title": "Musk Calls Panetta a ‘Traitor’ Over House Demand for Starlink Probe - Clash Report",
+      "source": "Clash Report",
+      "url": "https://clashreport.com/world/articles/musk-calls-panetta-a-traitor-over-house-demand-for-starlink-probe-aopv111g2pr",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Leadership"
+      ],
+      "summary": "SpaceX CEO Elon Musk called Rep. Jimmy Panetta a “traitor to the United States” on X after the California Democrat joined House demands for a congressional investigation into SpaceX's Starlink speed restrictions in Ukraine. Musk asserted that Starlink's terms bar offensive military use and were “deliberately violated,” adding that the Pentagon holds the “kill decision” on Starshield, while Ukraine's embassy said Kyiv had received no prior notice of misuse and SpaceX kept caps in Russian-controlled areas."
+    },
+    {
+      "id": "gn-tucson-colossus3-appeal",
+      "type": "media",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T03:20:00Z",
+      "title": "Opponents appeal approval of $50B SpaceX data center in Arizona - Arizona Daily Star",
+      "source": "Arizona Daily Star",
+      "url": "https://tucson.com/news/local/government-politics/article_a58d91f8-6883-43d7-a26c-94437f8a21ca.html",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Four environmental and public-interest groups and seven nearby residents appealed the Cochise County Planning and Zoning Commission's 7–2 approval of SpaceX's proposed $50 billion, 1,351-acre data center near Willcox, Arizona. The appeal alleges the commission ignored impacts on noise, lighting, power capacity, water use, and wintering sandhill cranes, and argues the commission lacked legal authority to grant the special use permit without Board of Supervisors action."
+    },
+    {
+      "id": "gn-wkmg-starship-florida",
+      "type": "media",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T02:16:00Z",
+      "title": "Could SpaceX’s Starship damage your home? Cape Canaveral leader urges residents to prepare - WKMG",
+      "source": "WKMG",
+      "url": "https://www.clickorlando.com/news/local/2026/12/25/could-spacexs-starship-damage-your-home-cape-canaveral-leader-urges-residents-to-prepare/",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Cape Canaveral Mayor Pro Tem Kay Jackson is urging local homeowners to photograph and document their properties before Starship makes its Florida debut from Launch Complex 39A, citing concerns over noise, vibrations, and sonic booms. The report cites BYU research estimating a Starship launch produces the noise equivalent of at least 10 Falcon 9 launches and notes an April federal lawsuit by more than 70 Texas residents alleging damage from Starbase test flights."
+    },
+    {
+      "id": "gn-teslanorth-fl-jan27",
+      "type": "media",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T00:05:00Z",
+      "title": "Starship’s First Florida Launch Penciled In for January 27 - Tesla North",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/24/spacex-starship-first-florida-launch-january-27/",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Launch",
+        "Starlink"
+      ],
+      "summary": "An FAA air traffic command center planning slide lists “SpaceX Starship Starlink 30-1” for January 27, 2027, marking a tentative no-earlier-than date for the first Starship launch from Launch Complex 39A in Florida, though SpaceX has not confirmed it. Booster 24 already completed a fueling test at 39A before returning for engine installation ahead of a January static fire, while Ship 44 still needs a static fire in Texas before shipping to Florida to carry Starlink V3 satellites."
+    },
+    {
+      "id": "gn-valleycentral-lawsuit",
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T20:12:59Z",
+      "title": "SpaceX employee died after being denied work accommodations, lawsuit alleges - ValleyCentral",
+      "source": "ValleyCentral",
+      "url": "https://www.valleycentral.com/spacex/spacex-employee-died-after-being-denied-work-accommodations-lawsuit-alleges/",
+      "snippet": "",
+      "topics": [
+        "Leadership"
+      ],
+      "summary": "The estate of Elijah Barclay, a 24-year-old SpaceX integration technician in Brownsville who died in July 2026, filed a federal lawsuit in the Southern District of Texas alleging SpaceX violated the Americans with Disabilities Act by failing to accommodate his chronic back condition. The complaint states Barclay had requested reduced hours in November 2025 with healthcare provider certification to attend physical therapy and recover, and does not list a cause of death."
+    },
+    {
+      "id": "gn-marketwatch-ai-buildout",
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T19:08:00Z",
+      "title": "SpaceX stands to be the biggest contributor to the AI buildout — and these stocks could benefit - MarketWatch",
+      "source": "MarketWatch",
+      "url": "https://www.marketwatch.com/story/spacex-stands-to-be-the-biggest-contributor-to-the-ai-buildout-and-these-stocks-could-benefit-1d919c16",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Jefferies analyst Julien Dumoulin-Smith said SpaceX's plans to develop roughly 10 gigawatts of compute capacity in 2027 could be key to driving power and industrial stock valuations and reviving the AI trade. MarketWatch notes SpaceX plans to spend hundreds of billions of dollars on computing infrastructure next year, though full text beyond the opening paragraphs was paywalled."
+    },
+    {
+      "id": "gn-yahoo-william-blair",
+      "type": "media",
+      "date": "2026-12-24",
+      "datetime": "2026-12-24T17:38:25Z",
+      "title": "SpaceX Stock Rises. William Blair Sees 72% Upside After First-Ever Double Rocket Recovery - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-stock-rises-william-blair-173825464.html",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Starlink",
+        "Earnings"
+      ],
+      "summary": "William Blair analyst Louie DiPalma maintained a Buy rating on SpaceX (SPCX) after Starship Flight 16 completed the first double catch of both the Super Heavy booster and upper stage while deploying 24 Starlink satellites. DiPalma said progress on Starship and Falcon 9 could accelerate satellite network deployment; the headline cites 72% upside, and shares climbed about 1% in Thursday morning trading."
+    },
     {
       "type": "media",
       "date": "2026-12-24",
@@ -127,6 +231,20 @@
         "Starlink"
       ],
       "summary": "Axios reports that SpaceX admitted Wednesday to imposing an 80-mph speed cap on Starlink communications in Ukraine in mid-October after determining that Ukraine's usage could involve drone warfare outside contract terms. SpaceX said it later lifted the cap voluntarily to protect Ukrainian civilians while keeping it in Russian-controlled territory to curb offensive drone operations."
+    },
+    {
+      "id": "gn-orbitalpulse-sdn-march",
+      "type": "media",
+      "date": "2026-12-24",
+      "title": "SpaceX's Starlink speed cap in Ukraine; Pentagon Space Data Network expected by end of March - Orbital Pulse Daily",
+      "source": "Orbital Pulse Daily",
+      "url": "https://orbitalpulse.io/daily/2026-12-24",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "summary": "Orbital Pulse Daily summarizes SpaceX's disclosure that building the U.S. government-owned, Starshield-based Space Data Network has displaced launches of its own commercial Starlink satellites, with full capability in Ukraine expected by the end of March. The report also notes the Pentagon's inspector general declined a bipartisan Senate investigation request in October, while Democratic senators asked Musk last month to preserve records."
     },
     {
       "id": "media-36",
