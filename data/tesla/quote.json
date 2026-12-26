@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T01:38:31Z",
+  "updated": "2026-12-26T01:38:11Z",
   "symbol": "TSLA",
   "yahoo": {
     "ok": true,
@@ -21785,19 +21785,24 @@
       "t": 1798036200,
       "c": 394.0199890136719,
       "v": 20909500
+    },
+    {
+      "t": 1798122600,
+      "c": 393.5199890136719,
+      "v": 13762900
     }
   ],
   "hyperliquid": {
     "ok": true,
     "symbol": "xyz:TSLA",
     "dex": "xyz",
-    "midPx": 392.34,
-    "markPx": 392.2,
-    "oraclePx": 392.16,
-    "prevDayPx": 393.98,
+    "midPx": 391.885,
+    "markPx": 391.9,
+    "oraclePx": 391.69,
+    "prevDayPx": 392.33,
     "funding": "0.00000625",
-    "dayNtlVlm": 6914171.80986,
-    "premium": "0.0004411465",
+    "dayNtlVlm": 1539039.9109899995,
+    "premium": "0.0004723123",
     "cors": "access-control-allow-origin: * (browser fetch works)"
   },
   "fundamentals": {
