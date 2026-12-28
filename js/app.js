@@ -290,8 +290,20 @@
     if (el) {
       el.innerHTML =
         '<p>Displayed price <strong>' + SPCXPrice.money(display) + "</strong>. Traditional market cap (all 13.581B shares at that price) <strong>" + SPCXPrice.compact(mkt) + "</strong>. Enterprise value <strong>" + SPCXPrice.compact(ev) + "</strong> after net cash of about $52.0B on the 30 Sep 2026 10-Q.</p>" +
-        "<p style='margin-top:10px'>EV / street FY2026 sales (" + SPCXPrice.compact(fy26s) + "): <strong>" + evs26 + "</strong>. EV / street FY2027 sales (" + SPCXPrice.compact(fy27s) + "): <strong>" + evs27 + "</strong>. Circulating / FloatCap value is much lower (~$0.60T at a stale $135 reference on FloatCap) because only about 33% of shares can trade.</p>" +
-        "<p style='margin-top:10px'>Street (S&amp;P Global via StockAnalysis, 42 analysts, 18 Dec 2026): consensus rating <strong>" + esc(street.rating || "—") + "</strong>, average target <strong>" + SPCXPrice.money(street.priceTarget && street.priceTarget.average) + "</strong> (median " + SPCXPrice.money(street.priceTarget && street.priceTarget.median) + ", range " + SPCXPrice.money(street.priceTarget && street.priceTarget.low) + "–" + SPCXPrice.money(street.priceTarget && street.priceTarget.high) + "). Mix: 25 Strong Buy, 8 Buy, 6 Hold, 1 Sell, 2 Strong Sell. Recent: Exane BNP Paribas initiates Sell, $100 (9 Dec); Jefferies Buy, $210, Morgan Stanley Buy, $300 and UBS Buy, $230 (all maintained 11 Dec); Deutsche Bank Buy, $250 (8 Dec); J.P. Morgan Buy, $500 (2 Dec). Revenue consensus FY2026 $49.2B, FY2027 $183.95B (S&amp;P Global via StockAnalysis, 11 Dec 2026). Shares and net cash unchanged: latest filing is the 30 Sep 2026 10-Q.</p>" +
+        "<p style='margin-top:10px'>EV / street FY2026 sales (" + SPCXPrice.compact(fy26s) + "): <strong>" + evs26 + "</strong>. EV / street FY2027 sales (" + SPCXPrice.compact(fy27s) + "): <strong>" + evs27 + "</strong>. Circulating / FloatCap value is much lower (est. ~$813B float market cap at $155.15 Dec 24 close, ~38.6% circulating; <a href=\"https://floatcap.app/stocks/SPCX\" target=\"_blank\" rel=\"noopener\">FloatCap</a>, 28 Dec 2026).</p>" +
+        (function () {
+          const r = street.ratings || {};
+          const mix = [r.strongBuy + " Strong Buy", r.buy + " Buy", r.hold + " Hold", r.sell + " Sell", r.strongSell + " Strong Sell"].join(", ");
+          const fmtDate = (iso) => { if (!iso) return ""; const d = new Date(iso + "T00:00:00Z"); return d.toLocaleDateString("en-GB", { day: "numeric", month: "short", timeZone: "UTC" }); };
+          const recentTxt = (street.recent || []).slice(0, 8).map((a) => {
+            const act = a.action ? a.action.toLowerCase() + " " : "";
+            const rat = a.priorRating ? a.priorRating + "→" + a.rating : (a.rating || "");
+            const pt = a.target != null ? (a.priorTarget != null ? ", $" + a.priorTarget + "→$" + a.target : ", $" + a.target) : "";
+            return esc(a.firm + " " + act + rat + pt + " (" + fmtDate(a.date) + ")");
+          }).join("; ");
+          const asOfTxt = street.asOf ? new Date(street.asOf + "T00:00:00Z").toLocaleDateString("en-GB", { day: "numeric", month: "short", year: "numeric", timeZone: "UTC" }) : "—";
+          return "<p style='margin-top:10px'>Street (S&amp;P Global via StockAnalysis, " + esc(street.analysts || "—") + " analysts, " + esc(asOfTxt) + "): consensus rating <strong>" + esc(street.rating || "—") + "</strong>, average target <strong>" + SPCXPrice.money(street.priceTarget && street.priceTarget.average) + "</strong> (median " + SPCXPrice.money(street.priceTarget && street.priceTarget.median) + ", range " + SPCXPrice.money(street.priceTarget && street.priceTarget.low) + "–" + SPCXPrice.money(street.priceTarget && street.priceTarget.high) + "). Mix: " + esc(mix) + ". Recent: " + recentTxt + ". Revenue consensus FY2026 " + SPCXPrice.compact(fy26s) + ", FY2027 " + SPCXPrice.compact(fy27s) + " (est., " + esc(asOfTxt) + "). Shares and net cash unchanged: latest filing is the 30 Sep 2026 10-Q.</p>";
+        })() +
         '<p class="source"><a href="' + (street.source && street.source.url) + '" target="_blank" rel="noopener">' + esc(street.source && street.source.label) + "</a></p>";
     }
     if (lock) {

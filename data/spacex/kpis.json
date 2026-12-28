@@ -399,21 +399,21 @@
     }
   },
   "street": {
-    "asOf": "2026-12-18",
+    "asOf": "2026-12-24",
     "source": {
-      "label": "StockAnalysis / S&P Global Market Intelligence (42 analysts); individual actions per StockAnalysis",
+      "label": "StockAnalysis / S&P Global Market Intelligence (43 analysts); individual actions via TipRanks on StockAnalysis",
       "url": "https://stockanalysis.com/stocks/spcx/forecast/"
     },
     "rating": "Buy",
-    "analysts": 42,
+    "analysts": 43,
     "priceTarget": {
       "low": 70,
-      "average": 253.03,
-      "median": 245,
+      "average": 254.1,
+      "median": 242.5,
       "high": 800
     },
     "ratings": {
-      "strongBuy": 25,
+      "strongBuy": 26,
       "buy": 8,
       "hold": 6,
       "sell": 1,
@@ -421,56 +421,82 @@
     },
     "revenueFY2026": {
       "low": 40800,
-      "avg": 49190,
+      "avg": 49180,
       "high": 53100,
       "unit": "million USD"
     },
     "revenueFY2027": {
-      "avg": 183640,
+      "avg": 183180,
       "unit": "million USD",
-      "note": "Consensus \"revenue next year\" per StockAnalysis (S&P Global), 18 Dec 2026."
+      "note": "Consensus \"revenue next year\" per StockAnalysis (S&P Global), 24 Dec 2026."
     },
     "recent": [
+      {
+        "firm": "William Blair",
+        "analyst": "Louie DiPalma",
+        "action": "Maintains",
+        "rating": "Buy",
+        "target": null,
+        "date": "2026-12-24"
+      },
+      {
+        "firm": "Jefferies",
+        "analyst": "Julien Dumoulin-Smith",
+        "action": "Initiates",
+        "rating": "Buy",
+        "target": 210,
+        "date": "2026-12-24"
+      },
+      {
+        "firm": "Deutsche Bank",
+        "analyst": "Edison Yu",
+        "action": "Maintains",
+        "rating": "Buy",
+        "target": 250,
+        "date": "2026-12-23"
+      },
+      {
+        "firm": "Erste Group",
+        "analyst": "Stephan Lingnau",
+        "action": "Upgrades",
+        "rating": "Buy",
+        "priorRating": "Hold",
+        "target": null,
+        "date": "2026-12-23"
+      },
+      {
+        "firm": "RBC Capital",
+        "analyst": "Kenneth Herbert",
+        "action": "Maintains",
+        "rating": "Buy",
+        "target": 225,
+        "date": "2026-12-23"
+      },
+      {
+        "firm": "Stifel Nicolaus",
+        "analyst": "Jonathan Siegmann",
+        "action": "Reiterates",
+        "rating": "Buy",
+        "target": 225,
+        "priorTarget": 190,
+        "date": "2026-12-23"
+      },
       {
         "firm": "Morgan Stanley",
         "analyst": "Adam Jonas",
         "action": "Maintains",
         "rating": "Buy",
         "target": 300,
-        "date": "2026-12-16"
+        "date": "2026-12-23"
       },
       {
-        "firm": "Jefferies",
-        "analyst": "Sheila Kahyaoglu",
+        "firm": "Yorkville Ives & Co",
+        "analyst": "Daniel Ives",
         "action": "Maintains",
         "rating": "Buy",
-        "target": 210,
-        "date": "2026-12-14"
-      },
-      {
-        "firm": "Goldman Sachs",
-        "analyst": "Eric Sheridan",
-        "action": "Reiterates",
-        "rating": "Buy",
-        "target": 245,
-        "date": "2026-12-14"
-      },
-      {
-        "firm": "Wells Fargo",
-        "analyst": "Ken Gawrelski",
-        "action": "Maintains",
-        "rating": "Buy",
-        "target": 240,
-        "date": "2026-12-14",
-        "priorTarget": 274
-      },
-      {
-        "firm": "UBS",
-        "analyst": "John Hodulik",
-        "action": "Maintains",
-        "rating": "Buy",
-        "target": 230,
-        "date": "2026-12-11"
+        "target": 250,
+        "priorTarget": 225,
+        "date": "2026-12-23"
       }
     ]
   },
