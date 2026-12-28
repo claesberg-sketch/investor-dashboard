@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-28",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -150,9 +150,9 @@
    "dateLabel": "21 Dec 2026 (launched 15:13 CST / 21:13 UTC)",
    "type": "launch",
    "title": "Starship Flight 16 — launched, booster and ship both caught",
-   "detail": "Starbase, Texas (Pad 2). Launched Monday 21 Dec 2026 at 3:13 p.m. CST (21:13 UTC). Super Heavy Booster 23 was caught by the tower about 6.5 minutes after liftoff; Ship 43 deployed 24 Starlink V3 satellites and was caught by the tower on 22 Dec, about 22.5 hours into the flight, completing the first double catch. Per secondary reports (Aviation Week, Space Road); not yet checked against SpaceX's own flight page.",
-   "source": "Aviation Week, 21 Dec 2026; thespaceroad.com Flight 16 results",
-   "url": "https://aviationweek.com/space/commercial-space/booster-catch-sets-stage-starship-program-milestone",
+   "detail": "Starbase, Texas (Pad 2). Launched Monday 21 Dec 2026 at 3:13 p.m. CST (21:13 UTC, per Aviation Week / Space Road). SpaceX’s official Flight 16 page confirms Super Heavy V3 (33 Raptor engines) was caught in the chopsticks on Tower 2, the upper stage deployed 24 Starlink V3 satellites (all contacted and raising orbit), spent approximately 22 hours in space before a single Raptor sea-level deorbit burn, and was caught in the tower chopsticks on Tuesday 22 Dec — the first time an entire orbital launch system was recovered (Booster 23 and Ship 43, ~6.5 min and ~22.5 h catches per secondary reports).",
+   "source": "SpaceX Flight 16 mission page (checked 28 Dec 2026); Aviation Week, 21 Dec 2026; thespaceroad.com",
+   "url": "https://www.spacex.com/launches/starship-flight-16",
    "topics": [
     "Starship"
    ],
@@ -164,8 +164,8 @@
    "dateLabel": "29 Dec 2026 (20:20–00:20 ET / 17:20–21:20 PT window)",
    "type": "launch",
    "title": "Falcon 9 — USSF-494",
-   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). Four-hour launch window opens Tuesday, 29 Dec 2026 at 5:20 p.m. PT (8:20 p.m. ET; 30 Dec 01:20 UTC), with a backup opportunity on 30 Dec at 5:06 p.m. PT. 28th flight of the first-stage booster. (SpaceX’s mission page carries a day-of-week typo calling Dec 29 Sunday.) Subject to change.",
-   "source": "SpaceX USSF-494 mission page, checked 25 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). Four-hour launch window opens Tuesday, 29 Dec 2026 at 5:20 p.m. PT (8:20 p.m. ET; 30 Dec 01:20 UTC), with a backup opportunity on 30 Dec at 5:06 p.m. PT. 16th flight of the first-stage booster (B1097; previously Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136, NROL-53, and eight Starlink missions). (SpaceX’s mission page carries a day-of-week typo calling Dec 29 Sunday.) Subject to change.",
+   "source": "SpaceX USSF-494 mission page & Orbit Launches (checked 28 Dec 2026)",
    "url": "https://www.spacex.com/launches/ussf494",
    "topics": [
     "Falcon 9"
@@ -174,11 +174,11 @@
   {
    "id": "starship-florida",
    "date": "2027-01-01",
-   "dateLabel": "January 2027 (month only, tentative)",
+   "dateLabel": "January 2027 (month only; CADENA slide lists NET 27 Jan)",
    "type": "launch",
    "title": "First Starship launch from Florida (tentative)",
-   "detail": "On 8 Dec 2026 Elon Musk wrote that Starship launches from Cape Canaveral for the first time “next month”, i.e. January 2027. SpaceX’s 7 Dec 2026 update says the Florida booster is being shipped from Texas to Kennedy Space Center for pad 39A tests, and the upper stage finishes testing at Starbase in January before going to Florida. Launch Library 2 / SpaceRightNow (checked 25 Dec 2026) likewise list Starship Flight 17 (Starlink Group 30-1) from LC-39A as NET January 2027. No day has been announced.",
-   "source": "Elon Musk on X, 8 Dec 2026; SpaceX Updates, 7 Dec 2026; SpaceRightNow / Launch Library 2, 25 Dec 2026",
+   "detail": "On 8 Dec 2026 Elon Musk wrote that Starship launches from Cape Canaveral for the first time “next month”, i.e. January 2027. SpaceX’s 7 Dec 2026 update says the Florida booster is being shipped from Texas to Kennedy Space Center for pad 39A tests, and the upper stage finishes testing at Starbase in January before going to Florida. Per secondary reporting, Booster 24 completed its first cryogenic propellant test on LC-39A on 18–19 Dec without its 33 Raptor engines. On 24 Dec 2026 the weekly CADENA air-traffic planning deck re-added “SpaceX Starship Starlink 30-1” with a planning date of NET 27 Jan 2027 (an unconfirmed air-traffic planning marker, not a SpaceX launch date or FAA license). Launch Library 2 / SpaceRightNow (checked 28 Dec 2026) likewise list Starship Flight 17 (Starlink Group 30-1) from LC-39A as NET January 2027.",
+   "source": "Elon Musk on X, 8 Dec 2026; SpaceX Updates, 7 Dec 2026; Visit Starbase (25 Dec) & @SpaceNotices (24 Dec) re CADENA; SpaceRightNow / Launch Library 2, 28 Dec 2026",
    "url": "https://x.com/elonmusk/status/2130100684318290370",
    "tentative": true,
    "topics": [
@@ -216,8 +216,8 @@
    "dateLabel": "~25 Feb 2027 (estimated, unconfirmed)",
    "type": "earnings",
    "title": "Q4 2026 / FY2026 results (estimated)",
-   "detail": "SpaceX has not confirmed the Q4 2026 / FY2026 earnings date (ir.spacex.com/events lists no upcoming events as of 25 Dec 2026). Third-party calendars estimate dates ranging from 9 Feb 2027 (upcomingearnings.com) to ~25 Feb 2027 (TipRanks). Separately, the prospectus releases up to 351.9 million extended-group shares on the second full trading day after those results — that unlock date is therefore also unset. See the Share unlock schedule.",
-   "source": "TipRanks & upcomingearnings.com estimates; SpaceX IR events (checked 25 Dec 2026)",
+   "detail": "SpaceX has not confirmed the Q4 2026 / FY2026 earnings date (ir.spacex.com/events lists no upcoming events as of 28 Dec 2026). Third-party calendars estimate dates ranging from 9 Feb 2027 (upcomingearnings.com) to ~25 Feb 2027 (TipRanks, checked 28 Dec 2026); Orbit Economics notes Q2/Q3 reporting lags would imply Jan 20–Feb 4, 2027 (estimate), and the Form 10-K deadline is Mar 31, 2027. Separately, the prospectus releases up to 351.9 million extended-group shares on the second full trading day after those results — that unlock date is therefore also unset. See the Share unlock schedule.",
+   "source": "TipRanks, Orbit Economics & upcomingearnings.com estimates; SpaceX IR events (checked 28 Dec 2026)",
    "url": "https://www.tipranks.com/stocks/spcx/earnings",
    "tentative": true,
    "topics": [
@@ -284,7 +284,7 @@
   },
   {
    "title": "Starship operationalization",
-   "detail": "Flight 15 is the first planned double catch and another V3 deployment. Cadence, reuse, and FAA licensing remain operational and regulatory risks."
+   "detail": "Starship Flight 16 achieved the first full double catch (booster and ship) and deployed 24 Starlink V3 satellites on 21–22 Dec 2026; cadence, reuse, Florida pad 39A ramp, and FAA licensing remain operational and regulatory risks."
   },
   {
    "title": "Valuation and multiples",
