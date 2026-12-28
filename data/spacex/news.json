@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T07:00:23Z",
+  "updated": "2026-12-28T16:12:10Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,6 +22,227 @@
     }
   },
   "items": [
+    {
+      "id": "media-yahoo-spcx-rklb-2027",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T15:43:55Z",
+      "title": "SpaceX vs. Rocket Lab: Which Space Stock to Buy for 2027?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-vs-rocket-lab-space-154355448.html",
+      "snippet": "",
+      "topics": [
+        "Launch",
+        "Valuation"
+      ],
+      "summary": "Yahoo Finance compared SpaceX and Rocket Lab as 2027 space stocks, contrasting SpaceX’s scale and profitability with Rocket Lab’s smaller and more binary growth case tied to Neutron. It said SpaceX reported $14.6 billion of third-quarter revenue, up 161% year over year, and $4.4 billion of net income, while listing Starship execution and a June 2027 lock-up as risks."
+    },
+    {
+      "id": "media-tikr-speed-of-light-si",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T15:38:32Z",
+      "title": "Musk: The Speed of Light “Guarantees a Vast Number of Super Intelligences.” No Single AI Lab Gets to Win - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-the-speed-of-light-guarantees-a-vast-number-of-super-intelligences-no-single-ai-lab-gets-to-win",
+      "snippet": "",
+      "topics": [
+        "Grok/SI"
+      ],
+      "summary": "TIKR covered Elon Musk’s reply to Naval Ravikant that the speed of light guarantees a vast number of super intelligences, rejecting the idea that the first lab to reach superintelligence would remain the only one. The article argued that if many frontier labs can coexist, SpaceX’s Grok would be competing for a share of the market rather than locking it up."
+    },
+    {
+      "id": "media-tikr-telecom-lag-spacex",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T15:28:17Z",
+      "title": "Musk Says the Rest of Telecom Will Lag SpaceX’s Growth. Even Ericsson’s CEO Seems to Agree - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-says-the-rest-of-telecom-will-lag-spacexs-growth-even-ericssons-ceo-seems-to-agree",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "TIKR reported that Elon Musk said the rest of the communications industry will grow, but much more slowly than SpaceX. It linked that view to Ericsson CEO Per Narvinger’s Financial Times comment that European carriers do not have enough scale to compete with satellite players, and said analyst estimates have SpaceX revenue above Verizon and AT&T combined by 2028."
+    },
+    {
+      "id": "media-tikr-grok-chip-design",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T15:27:38Z",
+      "title": "Musk: Grok 1.8T Is “Meeting or Exceeding” Every Public AI Model at Chip Design. That’s a Threat to Anthropic’s Lead - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-grok-1-8t-is-meeting-or-exceeding-every-public-ai-model-at-chip-design-thats-a-threat-to-anthropics-lead",
+      "snippet": "",
+      "topics": [
+        "Grok/SI"
+      ],
+      "summary": "TIKR reported Elon Musk’s claim that Grok 1.8T is meeting or exceeding every publicly accessible frontier model at real-world chip design. It noted that the claim rests on SpaceX’s own tests, and that Anthropic is both a Grok competitor and a SpaceX compute customer paying $1.25 billion a month through May 2029."
+    },
+    {
+      "id": "media-tikr-grok-36t",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T15:26:58Z",
+      "title": "Musk: Grok 3.6T, “Just a Few Days In,” Will “Clearly Be Much Better” Than 1.8T. Can Alphabet Stay Ahead? - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-grok-3-6t-just-a-few-days-in-will-clearly-be-much-better-than-1-8t-can-alphabet-stay-ahead",
+      "snippet": "",
+      "topics": [
+        "Grok/SI"
+      ],
+      "summary": "TIKR covered Elon Musk’s Dec. 27 reply that the 3.6-trillion-parameter Grok model, only a few days into training, will clearly be much better than the 1.8T model. It said Musk has indicated the larger model may be needed to match Google’s Neon 2, while noting that the early assessment has no benchmark score attached."
+    },
+    {
+      "id": "media-yahoo-nvidia-treatment",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T15:03:48Z",
+      "title": "Elon Musk is getting the Nvidia treatment that most companies can only dream of",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/elon-musk-is-getting-the-nvidia-treatment-that-most-companies-can-only-dream-of-150348369.html",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Yahoo Finance said a New York Times report has SpaceX on track to buy roughly $250 billion of Nvidia chips in 2027, about a third of Nvidia’s projected sales. It said Nvidia is reportedly giving SpaceX discounts, faster deliveries and priority access, and cited an Evercore ISI estimate that SpaceX could spend roughly $336 billion on terrestrial computing infrastructure in 2027."
+    },
+    {
+      "id": "media-trefis-child-310",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T13:17:43Z",
+      "title": "Your Child May Own $310 Of SpaceX. Buy More?",
+      "source": "Trefis",
+      "url": "https://www.trefis.com/stock/spcx/articles/637836/your-child-may-own-310-of-spacex-buy-more/2026-12-28",
+      "snippet": "",
+      "topics": [
+        "IPO"
+      ],
+      "summary": "Trefis said SpaceX and Elon Musk gave two shares, worth about $310 at the Dec. 24 close of $155.15, to more than nine million children through Trump Accounts. It noted that donated shares generally must stay in the account for five years under temporary Treasury rules, and argued that regular saving in a diversified fund could matter more than the gift."
+    },
+    {
+      "id": "media-yahoo-giveaway-expands",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T13:15:17Z",
+      "title": "Elon Musk Expands SpaceX's $2.8 Billion Stock Giveaway to Millions More American Children",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/elon-musk-expands-spacexs-2-131517453.html",
+      "snippet": "",
+      "topics": [],
+      "summary": "Yahoo Finance reported that SpaceX is preparing another round of stock transfers for children whose Trump Accounts were activated after the first distribution. It said Elon Musk stated that two shares would go to each such child as soon as possible, after the earlier gift covered 9.2 million accounts claimed by Dec. 17."
+    },
+    {
+      "id": "media-yahoo-jefferies-backbone",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T12:49:33Z",
+      "title": "Jefferies says this company will be the backbone of the 2027 AI ecosystem",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/ai/articles/jefferies-says-company-backbone-2027-124933725.html",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Jefferies said it sees no more important company to its power and industrials coverage than SPCX heading into 2027, citing SpaceX’s target of about 10 gigawatts of capacity next year. The firm estimated SpaceX will spend $1.5 trillion from 2027 to 2030 to add about 26 gigawatts, and said success in monetizing currently uncontracted compute will matter for continued equipment orders."
+    },
+    {
+      "id": "media-247-citi-anthropic-compute",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T12:43:10Z",
+      "title": "Citi Says Anthropic Pays SpaceX Nearly 3 Times the Going Rate for Compute",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/28/citi-says-anthropic-pays-spacex-nearly-3-times-the-going-rate-for-compute/",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "24/7 Wall St. reported a Citi estimate that Anthropic pays SpaceX roughly $40 billion per gigawatt per year for about 1 gigawatt of temporary Colossus capacity, compared with Citi’s $11 billion to $14 billion cloud range. It said neither company disclosed the per-gigawatt price, and that either side can end the arrangement on 90 days’ notice after initial periods ending in January and March 2027."
+    },
+    {
+      "id": "media-tikr-training-speed",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T12:38:00Z",
+      "title": "Musk: Grok’s Training Speed Is Up “~50X Since June,” “Albeit From a Weak Base.” Can Anthropic Stay Ahead? - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-groks-training-speed-is-up-50x-since-june-albeit-from-a-weak-base-can-anthropic-stay-ahead",
+      "snippet": "",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "summary": "TIKR covered Elon Musk’s Christmas Day reply that calendar-time improvement in training has improved by about 50 times since June, albeit from a weak base. It said faster training lets a lab try more models in a year, while noting Musk’s own caveat and that quicker runs still have to produce a model that beats rivals and wins paying users."
+    },
+    {
+      "id": "media-yahoo-amazon-launches",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T12:20:02Z",
+      "title": "SpaceX Has Launched More Than 130 Times This Year. Amazon Has Completed Barely Half Its Missions",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/spacex-launched-more-130-times-122002127.html",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "summary": "Yahoo Finance, citing the Financial Times, said Amazon’s satellite launch schedule has slipped while SpaceX extends Starlink’s lead. It said Amazon Leo has about 451 satellites in orbit versus more than 11,180 active Starlink spacecraft, and that SpaceX has flown more than 130 times this year while Amazon completed little more than half of 20 planned missions."
+    },
+    {
+      "id": "media-benzinga-chanos-short",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T11:11:00Z",
+      "title": "'We Are Short SpaceX': Legendary Short Seller Jim Chanos Says Elon Musk's $1.75 Trillion Rocket Giant Is Worth Nowhere Near Its Current Valuation - Benzinga",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64445266/we-are-short-spacex-legendary-short-seller-jim-chanos-says-elon-musks-1-75-trillion-rocket-giant-is-worth-nowhere-near-its-current-valuation",
+      "snippet": "",
+      "topics": [
+        "Valuation"
+      ],
+      "summary": "Benzinga reported that short seller Jim Chanos said in a Financial Times film that SpaceX is worth well less than $1 trillion and that he is short the stock. Chanos said much of the valuation rests on unproven future businesses, including xAI, and called Musk’s role the definition of key-man risk."
+    },
+    {
+      "id": "media-247-shares-dec31",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T10:43:00Z",
+      "title": "Elon Musk Says 2 SpaceX Shares Are Coming ‘As Soon as Possible’ to Every Child Who Missed the First Transfer. Here’s Why That Has to Mean Dec. 31 for a 17-Year-Old",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/28/elon-musk-says-2-spacex-shares-are-coming-as-soon-as-possible-to-every-child-who-missed-the-first-transfer-heres-why-that-has-to-mean-dec-31-for-a-17-year-ol",
+      "snippet": "",
+      "topics": [],
+      "summary": "24/7 Wall St. said Elon Musk’s promise to transfer two SpaceX shares as soon as possible to children whose Trump Accounts were claimed after the first distribution has a tighter deadline for 17-year-olds. It cited Treasury’s statement that the shares must be deposited before the year the child turns 18, so anyone born in 2009 would need them by Dec. 31, 2026."
+    },
+    {
+      "id": "media-newsweek-child-shares",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T09:59:17Z",
+      "title": "Elon Musk’s SpaceX Shares: How To Get Them for Your Child",
+      "source": "Newsweek",
+      "url": "https://www.newsweek.com/elon-musk-spacex-shares-trump-acccount-12879182",
+      "snippet": "",
+      "topics": [],
+      "summary": "Newsweek reported that Elon Musk said SpaceX will transfer two shares to U.S. children whose Trump Accounts were claimed after the first distribution, without a timetable beyond saying it would happen as soon as possible. It said the first transfer began Dec. 21 for 9.2 million claimed accounts, with SpaceX contributing one Class A share and Musk matching it with a second."
+    },
+    {
+      "id": "media-fool-4t-2027",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T08:32:01Z",
+      "title": "Could SpaceX Reach a $4 Trillion Valuation in 2027? Here's What The Math Says - The Motley Fool",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/28/could-spacex-reach-a-usd4-trillion-valuation-in-2027-here-s-what-the-math-says/",
+      "snippet": "",
+      "topics": [
+        "Valuation"
+      ],
+      "summary": "The Motley Fool asked whether SpaceX could reach a $4 trillion valuation in 2027, noting that it would need to nearly double from a market capitalization of about $2.1 trillion. It said only $1.8 billion of SpaceX’s $14.6 billion in third-quarter revenue came from the space business, while Super Intelligence was the largest revenue provider."
+    },
     {
       "id": "gn-ft-ericsson-starlink",
       "type": "media",

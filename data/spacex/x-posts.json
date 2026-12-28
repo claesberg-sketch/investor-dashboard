@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T08:00:23+01:00",
+  "updated": "2026-12-28T17:12:10+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,132 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2137581132069699832",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T16:07:10.000Z",
+      "text": "Big photon counters on the backside of the Moon (shielded from Earth transmissions) would tell us a lot",
+      "summary": "Replying to his own post about Starship, Elon Musk wrote that big photon counters on the backside of the Moon, shielded from Earth transmissions, would tell us a lot. The reply extends his point that instruments in space could do more than observatories on Earth.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 155,
+        "reposts": 10,
+        "replies": 43,
+        "quotes": 1,
+        "bookmarks": 3,
+        "impressions": 23398
+      },
+      "url": "https://x.com/elonmusk/status/2137581132069699832"
+    },
+    {
+      "id": "2137544360115737053",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T13:41:03.000Z",
+      "text": "Grok Bot https://t.co/oA2fEntdBq",
+      "summary": "Elon Musk posted “Grok Bot” while quoting a user who said Grok Bot had effectively become a full-time property manager for an apartment in Tel Aviv managed from Texas. The quoted post described the bot translating Hebrew paperwork, catching a same-day electricity shutoff warning, and preparing direct-debit forms for a bank.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4209,
+        "reposts": 422,
+        "replies": 765,
+        "quotes": 92,
+        "bookmarks": 307,
+        "impressions": 1222805
+      },
+      "url": "https://x.com/elonmusk/status/2137544360115737053"
+    },
+    {
+      "id": "2137543141351886950",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T13:36:13.000Z",
+      "text": "@beffjezos @naval Super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth",
+      "summary": "Replying to Beff Jezos and Naval Ravikant, Elon Musk wrote that super intelligences on opposite sides of Earth will do exaflops of compute in the time it takes for light to travel back and forth. The comment continues his argument that light-speed limits keep distant super intelligences from staying fully synchronized.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1282,
+        "reposts": 97,
+        "replies": 155,
+        "quotes": 19,
+        "bookmarks": 97,
+        "impressions": 245364
+      },
+      "url": "https://x.com/elonmusk/status/2137543141351886950"
+    },
+    {
+      "id": "2137538405051535698",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T13:17:23.000Z",
+      "text": "Starship will enable radical breakthroughs in understanding the universe. \n\nThe instruments that we can build on Earth are tiny and muddied by the atmosphere and noise of civilization, compared to what can be done in the vast, quiet clarity of space. \n\n https://t.co/47X6ClkQzU",
+      "summary": "Elon Musk wrote that Starship will enable radical breakthroughs in understanding the universe. He said instruments built on Earth are tiny and muddied by the atmosphere and the noise of civilization, compared with what can be done in the vast, quiet clarity of space.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11348,
+        "reposts": 1232,
+        "replies": 1219,
+        "quotes": 198,
+        "bookmarks": 604,
+        "impressions": 1257582
+      },
+      "url": "https://x.com/elonmusk/status/2137538405051535698"
+    },
+    {
+      "id": "2137532843635220744",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-28T12:55:18.000Z",
+      "text": "Rumors of grok 4.8 at AA60 https://t.co/nOukZn4TON",
+      "summary": "Brian Wang quoted a post saying the new Grok model releasing tomorrow would be a pleasant year-end surprise, with an AA score of 60. He captioned the quote as rumors of Grok 4.8 at AA60.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 108,
+        "reposts": 5,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 2936
+      },
+      "url": "https://x.com/nextbigfuture/status/2137532843635220744"
+    },
+    {
+      "id": "2137527943018508718",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T12:35:49.000Z",
+      "text": "@beffjezos @naval Even “locally” there will be many. \n\nLight only travels ~300km per millisecond in air or vacuum or just over 200km in fiber. \n\nSuper intelligences separated by thousands of km will not be able to remain fully synchronized. I think those small differences will matter.",
+      "summary": "Replying to Beff Jezos and Naval Ravikant, Elon Musk wrote that even locally there will be many super intelligences. He said light travels about 300 km per millisecond in air or vacuum, so super intelligences separated by thousands of kilometers cannot remain fully synchronized, and that those small differences will matter.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6668,
+        "reposts": 388,
+        "replies": 545,
+        "quotes": 85,
+        "bookmarks": 697,
+        "impressions": 1074424
+      },
+      "url": "https://x.com/elonmusk/status/2137527943018508718"
+    },
     {
       "id": "2137416651914317937",
       "username": "elonmusk",
