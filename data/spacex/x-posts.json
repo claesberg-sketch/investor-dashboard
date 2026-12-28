@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T17:01:30+01:00",
+  "updated": "2026-12-28T08:00:23+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,809 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2137416651914317937",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T05:13:35.000Z",
+      "text": "Give Grok @Bot your hardest jobs and treat it like a super smart employee, not a mere chatbot https://t.co/7OLZdx0D1n",
+      "summary": "Elon Musk promoted Grok Bot, urging users to hand it their hardest jobs and treat it like a capable employee rather than a chatbot. He quoted a post describing how Grok Bot allegedly found an insurance policy clause and called the insurer to overturn a denied $900 claim.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7788,
+        "reposts": 0,
+        "replies": 595,
+        "quotes": 67,
+        "bookmarks": 967,
+        "impressions": 5585308
+      },
+      "url": "https://x.com/elonmusk/status/2137416651914317937"
+    },
+    {
+      "id": "2137415621617082675",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T05:09:30.000Z",
+      "text": "@naval The speed of light guarantees a vast number of super intelligences",
+      "summary": "Replying to Naval Ravikant, Elon Musk wrote that the speed of light guarantees a vast number of super intelligences. The comment reflects his recurring argument that communication latency limits prevent a single centralized AI from dominating everywhere.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5499,
+        "reposts": 386,
+        "replies": 514,
+        "quotes": 82,
+        "bookmarks": 382,
+        "impressions": 425971
+      },
+      "url": "https://x.com/elonmusk/status/2137415621617082675"
+    },
+    {
+      "id": "2137400792306913324",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T04:10:34.000Z",
+      "text": "RT @Big_Picture_89: Most people don’t have a clear picture of Starlink’s sheer scale and coverage vs. competitors.\n\nStarlink has 20x the ba…",
+      "summary": "Elon Musk reposted a claim by @Big_Picture_89 that Starlink has 20 times the bandwidth of all competing constellations combined. The post further asserted that Starlink V3 satellites launched at half payload on the last three Starship test flights alone already carry twice the combined capacity of rivals.",
+      "topics": [
+        "Starlink",
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 467801
+      },
+      "url": "https://x.com/elonmusk/status/2137400792306913324"
+    },
+    {
+      "id": "2137253348294434837",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T18:24:41.000Z",
+      "text": "@XFreeze Latest results this morning show that the Grok 1.8T is meeting or exceeding all frontier models (that are accessible to the public) at real-world chip design",
+      "summary": "Elon Musk claimed that the latest morning results show SpaceX's Grok 1.8T model is meeting or exceeding all publicly accessible frontier models at real-world chip design. The update highlights SpaceX's push to apply its internal models directly to engineering workflows.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 14143,
+        "reposts": 787,
+        "replies": 741,
+        "quotes": 305,
+        "bookmarks": 679,
+        "impressions": 627526
+      },
+      "url": "https://x.com/elonmusk/status/2137253348294434837"
+    },
+    {
+      "id": "2137249346693566474",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T18:08:47.000Z",
+      "text": "RT @XFreeze: Grok Bot just got 27 new updates in a single week, and the biggest one is that it no longer waits for you to ask\n\nYour bot now…",
+      "summary": "Elon Musk reposted @XFreeze summarizing 27 weekly updates to Grok Bot, highlighted by a new proactive mode. The post describes bots monitoring connected tools, spotting tasks or schedule clashes such as flight delays, and asking permission before taking action.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 571588
+      },
+      "url": "https://x.com/elonmusk/status/2137249346693566474"
+    },
+    {
+      "id": "2137246492700094800",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T17:57:26.000Z",
+      "text": "Grok @Bot can use Grok Build https://t.co/GFibNuk60n",
+      "summary": "Elon Musk posted that Grok Bot can now use Grok Build, quoting a user who praised the pairing for building, testing, and hosting apps end to end. The quoted post noted Grok Bot can spin up parallel coding agents across models and test the resulting software itself.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8603,
+        "reposts": 0,
+        "replies": 1461,
+        "quotes": 167,
+        "bookmarks": 1160,
+        "impressions": 4200636
+      },
+      "url": "https://x.com/elonmusk/status/2137246492700094800"
+    },
+    {
+      "id": "2137246025354248476",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T17:55:35.000Z",
+      "text": "@as400495 SpaceX is a company (as are the others) that has labs and does a phenomenal amount of research in a wide array of fields. \n\n“Lab” is just a subset term.",
+      "summary": "Replying to a comment on AI labs, Elon Musk wrote that SpaceX is a company that houses labs conducting wide-ranging research across multiple fields. He described \"lab\" as simply a subset term within a broader operating company.",
+      "topics": [
+        "Leadership",
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4113,
+        "reposts": 259,
+        "replies": 262,
+        "quotes": 22,
+        "bookmarks": 123,
+        "impressions": 147855
+      },
+      "url": "https://x.com/elonmusk/status/2137246025354248476"
+    },
+    {
+      "id": "2137222271701803141",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T16:21:11.000Z",
+      "text": "Starlink gives you high bandwidth and lowest latency in the most remote regions of Earth https://t.co/et0Hs1xpm3",
+      "summary": "Elon Musk wrote that Starlink provides high bandwidth and the lowest latency in the most remote regions on Earth. He quoted @WallStreetMav posting a Starlink speed test taken 50 miles offshore on the way to Key West.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 15599,
+        "reposts": 0,
+        "replies": 1477,
+        "quotes": 124,
+        "bookmarks": 377,
+        "impressions": 2531791
+      },
+      "url": "https://x.com/elonmusk/status/2137222271701803141"
+    },
+    {
+      "id": "2137217981189173338",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T16:04:08.000Z",
+      "text": "@tetsuoai Grok 1.8T should be able to whip that out super fast. \n\nWe are focused tuning the esthetics and realism of sims and games right now.",
+      "summary": "Replying to @tetsuoai, Elon Musk said Grok 1.8T should be able to generate the requested work very quickly. He added that the team is currently focused on tuning the aesthetics and realism of simulations and games.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5798,
+        "reposts": 296,
+        "replies": 438,
+        "quotes": 86,
+        "bookmarks": 252,
+        "impressions": 534884
+      },
+      "url": "https://x.com/elonmusk/status/2137217981189173338"
+    },
+    {
+      "id": "2137081171406389295",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-27T07:00:30.000Z",
+      "text": "Will grok 4.8 score 56.8\n\n$SPCX https://t.co/WpBXT9aB1h https://t.co/Pws4zS3Oai",
+      "summary": "Brian Wang asked whether Grok 4.8 will score 56.8, quoting Elon Musk's reply to Tim Sweeney showing recent Artificial Analysis benchmarks. Musk had noted those scores were already outdated following subsequent model improvements.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 73,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 6,
+        "impressions": 3991
+      },
+      "url": "https://x.com/nextbigfuture/status/2137081171406389295"
+    },
+    {
+      "id": "2137069071673802935",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T06:12:26.000Z",
+      "text": "@ellev3n11 Just a few days in so far, but the 3.6T will clearly be much better than the 1.8T",
+      "summary": "Commenting on the early days of the Grok 3.6T training run, Elon Musk wrote that after just a few days it is already clear the 3.6T model will be much better than the 1.8T. The remark reinforces SpaceX's timeline for its larger looped model to test the AI frontier in mid-January.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 5081,
+        "reposts": 246,
+        "replies": 233,
+        "quotes": 28,
+        "bookmarks": 131,
+        "impressions": 207420
+      },
+      "url": "https://x.com/elonmusk/status/2137069071673802935"
+    },
+    {
+      "id": "2137050813667409938",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-27T04:59:53.000Z",
+      "text": "Ai data center demand estimates from Wells Fargo and Morgan Stanley. https://t.co/keEdDMZpha https://t.co/yFDxeMsVKp",
+      "summary": "Brian Wang highlighted AI data center demand estimates from Wells Fargo and Morgan Stanley, quoting @MelvinInvests on Morgan Stanley's 2030 outlook. The quoted post cited Morgan Stanley projecting global data center capacity rising from 108 GW in 2025 to 326 GW by 2030 in its base case (246 GW bear, 395 GW bull).",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 177,
+        "reposts": 0,
+        "replies": 6,
+        "quotes": 4,
+        "bookmarks": 54,
+        "impressions": 13966
+      },
+      "url": "https://x.com/nextbigfuture/status/2137050813667409938"
+    },
+    {
+      "id": "2137043760143814680",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T04:31:51.000Z",
+      "text": "@TimSweeneyEpic Grok 4.8 is bearing Neon on several benchmarks, but, if Neon 2 numbers are right, we probably need the 3.6T to match Neon 2",
+      "summary": "Replying to Epic Games CEO Tim Sweeney, Elon Musk said Grok 4.8 is beating Gemini 4 Neon on several benchmarks. He cautioned, however, that if rumored Neon 2 scores are accurate, SpaceX will likely need its upcoming 3.6T model to match it.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 12478,
+        "reposts": 490,
+        "replies": 589,
+        "quotes": 285,
+        "bookmarks": 527,
+        "impressions": 1346628
+      },
+      "url": "https://x.com/elonmusk/status/2137043760143814680"
+    },
+    {
+      "id": "2137041213614137374",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T04:21:44.000Z",
+      "text": "27 more Starlink satellites added to the constellation https://t.co/Gahyc1MHPM",
+      "summary": "Elon Musk noted on X that 27 more Starlink satellites were added to the constellation following SpaceX's Falcon 9 launch from California. The mission marked SpaceX's Starlink 15-21 flight out of Vandenberg Space Force Base after earlier weather and aircraft-intrusion delays.",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 22938,
+        "reposts": 0,
+        "replies": 1299,
+        "quotes": 155,
+        "bookmarks": 366,
+        "impressions": 1813771
+      },
+      "url": "https://x.com/elonmusk/status/2137041213614137374"
+    },
+    {
+      "id": "2137009519335182585",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T02:15:47.000Z",
+      "text": "As soon as possible, SpaceX will transfer 2 shares to every child in America whose account was claimed after the initial transfer happened last week",
+      "summary": "Elon Musk announced that \"as soon as possible,\" SpaceX will transfer 2 shares to every child in America whose Trump Account was claimed after last week's initial distribution. The pledge extends SpaceX's earlier 9.2 million-account giveaway to late claimants, drawing widespread media coverage and questions about dilution and year-end eligibility deadlines.",
+      "topics": [
+        "Leadership",
+        "Earnings"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 96955,
+        "reposts": 7709,
+        "replies": 6673,
+        "quotes": 955,
+        "bookmarks": 2274,
+        "impressions": 7822655
+      },
+      "url": "https://x.com/elonmusk/status/2137009519335182585"
+    },
+    {
+      "id": "2136999973866897692",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-27T01:37:51.000Z",
+      "text": "@jdoliner All high-performance software at SpaceX and Tesla is C/C++. Some Rust here and there.",
+      "summary": "Replying to @jdoliner, Elon Musk stated that all high-performance software at SpaceX and Tesla is written in C/C++, with some Rust used selectively. The remark echoes his emphasis on first-principles, low-level stacks for both flight systems and AI training.",
+      "topics": [
+        "Leadership",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11706,
+        "reposts": 634,
+        "replies": 504,
+        "quotes": 113,
+        "bookmarks": 827,
+        "impressions": 639678
+      },
+      "url": "https://x.com/elonmusk/status/2136999973866897692"
+    },
+    {
+      "id": "2136975877590450682",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-27T00:02:06.000Z",
+      "text": "Falcon 9 launches 27 @Starlink satellites from California https://t.co/WFJkLY9w6o",
+      "summary": "SpaceX posted confirmation photos and video showing a Falcon 9 launching 27 Starlink satellites from Vandenberg Space Force Base in California. The mission (Starlink 15-21) lifted off Saturday afternoon after earlier weather and aircraft-intrusion delays.",
+      "topics": [
+        "Launch",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 6835,
+        "reposts": 0,
+        "replies": 308,
+        "quotes": 128,
+        "bookmarks": 143,
+        "impressions": 1890514
+      },
+      "url": "https://x.com/SpaceX/status/2136975877590450682"
+    },
+    {
+      "id": "2136972913178018003",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-26T23:50:20.000Z",
+      "text": "Potentially big improvements in SpaceX AI https://t.co/JxJclLLNqg",
+      "summary": "Brian Wang flagged \"potentially big improvements in SpaceX AI,\" quoting an analysis estimating that training Grok 3.6T across 220,000 GB300s for 20 days burns 105.6 million GPU-hours. The quoted post estimated SpaceX's ownership cost for that run at roughly $244 million versus about $1.9 billion at Oracle list rates, alongside its $920 million/month GPU rental deal.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 125,
+        "reposts": 0,
+        "replies": 2,
+        "quotes": 2,
+        "bookmarks": 9,
+        "impressions": 4987
+      },
+      "url": "https://x.com/nextbigfuture/status/2136972913178018003"
+    },
+    {
+      "id": "2136968018433642959",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-26T23:30:53.000Z",
+      "text": "Deployment of 27 @Starlink satellites confirmed",
+      "summary": "SpaceX confirmed successful deployment of all 27 Starlink satellites from Saturday's California Falcon 9 mission. The launch added fresh capacity to the Starlink constellation after the Western Range holiday pause.",
+      "topics": [
+        "Launch",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 10843,
+        "reposts": 571,
+        "replies": 289,
+        "quotes": 66,
+        "bookmarks": 123,
+        "impressions": 1313136
+      },
+      "url": "https://x.com/SpaceX/status/2136968018433642959"
+    },
+    {
+      "id": "2136950232176906556",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-26T22:20:12.000Z",
+      "text": "Watch Falcon 9 launch 27 @Starlink satellites to orbit from California https://t.co/5TFYhFe5mE",
+      "summary": "SpaceX shared the livestream link for its Falcon 9 mission carrying 27 Starlink satellites to orbit from California. The flight followed a scrub on Dec. 23 caused by a private aircraft entering the launch danger area.",
+      "topics": [
+        "Launch",
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 12914,
+        "reposts": 0,
+        "replies": 937,
+        "quotes": 145,
+        "bookmarks": 698,
+        "impressions": 1291767
+      },
+      "url": "https://x.com/SpaceX/status/2136950232176906556"
+    },
+    {
+      "id": "2136897588033212697",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-26T18:51:01.000Z",
+      "text": "Elon musk is feeling good about the SpaceXAI team execution. Perhaps this means being fully caught up in a month or two. https://t.co/dj5KfNv4ME",
+      "summary": "Brian Wang noted Elon Musk's upbeat comment on SpaceX AI team execution and speculated it could mean catching up to frontier labs within a month or two. He quoted Musk praising @maciekmikula and describing the core training team's vibe and talent density as \"locked in.\"",
+      "topics": [
+        "Grok/SI",
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 190,
+        "reposts": 0,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 5478
+      },
+      "url": "https://x.com/nextbigfuture/status/2136897588033212697"
+    },
+    {
+      "id": "2136883838664200474",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T17:56:23.000Z",
+      "text": "Join the SpaceX super intelligence team and help build towards a K3 civilization!\n\nWe still believe in hiring junior engineers who have demonstrated exceptional ability. https://t.co/WWxzZluY8r",
+      "summary": "Elon Musk posted a recruiting call inviting engineers to join SpaceX's Super Intelligence team, emphasizing that the company still hires junior engineers who demonstrate exceptional ability. He quoted an internal recruiting post highlighting the team's talent density at SpaceX AI.",
+      "topics": [
+        "Grok/SI",
+        "Leadership"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 19685,
+        "reposts": 0,
+        "replies": 2114,
+        "quotes": 262,
+        "bookmarks": 1621,
+        "impressions": 2932182
+      },
+      "url": "https://x.com/elonmusk/status/2136883838664200474"
+    },
+    {
+      "id": "2136883203730530808",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-26T17:53:51.000Z",
+      "text": "$SPCX has improved GPU usage and training to near peak utilization https://t.co/0HSPV1Tst9",
+      "summary": "Brian Wang highlighted Elon Musk's post explaining that SpaceX has pushed GPU usage much closer to peak utilization than standard MFU figures suggest. He quoted Musk's full note arguing cluster power draw relative to max sustained power is a better metric than theoretical MFU.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 146,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 4,
+        "impressions": 4953
+      },
+      "url": "https://x.com/nextbigfuture/status/2136883203730530808"
+    },
+    {
+      "id": "2136870504304976140",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T17:03:24.000Z",
+      "text": "We’re running the GPUs much closer to peak utilization than “MFU” would suggest. You literally cannot hit sustained 100% MFU, as the denominator is impossibly high. \n\nBest realistic metrics for a given bit width are average and peak power to the training cluster divided by the max sustained power that can be delivered. \n\nHBM power draw can be surprisingly significant.\n\nAll that actually matters for training iteration speed is calendar time (iso-intelligence).",
+      "summary": "Elon Musk argued that SpaceX is running its GPUs much closer to peak utilization than standard MFU figures imply, noting that sustained 100% MFU is impossible because the denominator is unrealistic. He said better metrics are average and peak cluster power relative to max sustained power, adding that HBM draw is significant and calendar time is what matters most.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1080,
+        "reposts": 0,
+        "replies": 138,
+        "quotes": 30,
+        "bookmarks": 110,
+        "impressions": 131788
+      },
+      "url": "https://x.com/elonmusk/status/2136870504304976140"
+    },
+    {
+      "id": "2136755607969599538",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T09:26:50.000Z",
+      "text": "RT @XFreeze: SpaceX is now using 91% of its rated rack power while training Grok’s massive 3.6 TRILLION parameter looped model\n\nElon Musk s…",
+      "summary": "Elon Musk reposted @XFreeze summarizing a SpaceX rack-power chart showing median usage per 136 kW rack rising from 91 kW (67%) on Grok 1.6T to 124 kW (91%) on Grok 3.6T. Between those two models, intermediate runs logged 100 kW (74%) on Grok 1.7T and 117 kW (86%) on Grok 1.8T.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 635720
+      },
+      "url": "https://x.com/elonmusk/status/2136755607969599538"
+    },
+    {
+      "id": "2136622744225657059",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T00:38:53.000Z",
+      "text": "The 1.8T, currently in RL, will hopefully be around those numbers. \n\nThe 3.6T, in addition to being double size, has a significantly improved data distribution. 60+ here will be tough, but not impossible.\n\nOur focus has been on training (includes base training, supplemental training & SFT), so still much work ahead to get RL stack as good as training. \n\nWe just call the two phases training and reinforcement. It’s cleaner.",
+      "summary": "Elon Musk said the Grok 1.8T model currently in reinforcement learning is targeting the benchmark range discussed in the thread (49–55), while the double-size 3.6T model adds a significantly improved data distribution that could make 60+ tough but possible. He noted the team has focused primarily on pretraining and still has substantial work ahead to bring its RL stack up to the same level.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1443,
+        "reposts": 0,
+        "replies": 100,
+        "quotes": 56,
+        "bookmarks": 163,
+        "impressions": 283282
+      },
+      "url": "https://x.com/elonmusk/status/2136622744225657059"
+    },
+    {
+      "id": "2136619853720994249",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T00:27:24.000Z",
+      "text": "@zephyr_z9 CE, where C means calendar, improvement in training time has improved by ~50X since June, albeit from a weak base. \n\nWe are also achieving loss (negative log likelihood) numbers that we could achieve with any amount of compute before.",
+      "summary": "Elon Musk wrote that SpaceX's calendar efficiency (training time) has improved roughly 50-fold since June, though he acknowledged it started from a weak base. He added that current runs are achieving negative log-likelihood loss levels the team previously could not reach with any amount of compute.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2118,
+        "reposts": 124,
+        "replies": 109,
+        "quotes": 23,
+        "bookmarks": 157,
+        "impressions": 184879
+      },
+      "url": "https://x.com/elonmusk/status/2136619853720994249"
+    },
+    {
+      "id": "2136618679265804741",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T00:22:44.000Z",
+      "text": "Give Grok @Bot your hardest problems and think of your Bots like you just hired super smart, dedicated employees, not chatbots https://t.co/1WOhqppliy",
+      "summary": "Elon Musk again urged users to assign Grok Bot their hardest problems and treat bots like dedicated employees rather than chatbots. He quoted @Jack_Raines describing how Grok Bot logged into his Amex cards to auto-enroll in temporary retailer rewards and summarize the top offers.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 23692,
+        "reposts": 0,
+        "replies": 2445,
+        "quotes": 339,
+        "bookmarks": 3251,
+        "impressions": 6054872
+      },
+      "url": "https://x.com/elonmusk/status/2136618679265804741"
+    },
+    {
+      "id": "2136618129723654397",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-26T00:20:33.000Z",
+      "text": "@Big_Picture_89 Starship will be absurdly off-scale",
+      "summary": "Replying to a @Big_Picture_89 chart of rocket tonnage to orbit over history, Elon Musk wrote that Starship will be \"absurdly off-scale.\" The comment underscores his expectation that Starship's payload capacity will dwarf Falcon 9's already dominant share of mass lifted.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5899,
+        "reposts": 293,
+        "replies": 204,
+        "quotes": 23,
+        "bookmarks": 83,
+        "impressions": 322763
+      },
+      "url": "https://x.com/elonmusk/status/2136618129723654397"
+    },
+    {
+      "id": "2136610716605878511",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T23:51:05.000Z",
+      "text": "SpaceX team has significantly improved power usage of training compute for each successive training run https://t.co/PmroP0i0O0",
+      "summary": "Elon Musk posted that the SpaceX team has significantly improved power utilization of its training compute with each successive model run. Follow-up posts and reposts tied the accompanying chart to median rack power climbing from 67% on Grok 1.6T to 91% on Grok 3.6T.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 25863,
+        "reposts": 0,
+        "replies": 1516,
+        "quotes": 402,
+        "bookmarks": 1921,
+        "impressions": 7417458
+      },
+      "url": "https://x.com/elonmusk/status/2136610716605878511"
+    },
+    {
+      "id": "2136609569149481277",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-25T23:46:32.000Z",
+      "text": "More efficiency for spacex training https://t.co/VPHPxss8Ou",
+      "summary": "Brian Wang flagged further efficiency gains in SpaceX AI training, quoting Elon Musk's post that average GPU rack power utilization exceeds 50% and peaks near 90% of Nvidia's MaxP rating. The quoted post noted Musk tracks power fluctuations and loss-curve progress in real time.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 100,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 1,
+        "bookmarks": 2,
+        "impressions": 3964
+      },
+      "url": "https://x.com/nextbigfuture/status/2136609569149481277"
+    },
+    {
+      "id": "2136565993875100110",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T20:53:23.000Z",
+      "text": "@junyuan_shang Average GPU rack power utilization is well above 50% and peaks at ~90% of Nvidia’s MaxP rating. I watch the power fluctuations in real-time on my computer, along with the loss curve progress. \n\nTraining has massive power fluctuations.",
+      "summary": "Replying to @junyuan_shang, Elon Musk said average GPU rack power utilization sits well above 50% and peaks near 90% of Nvidia's MaxP rating. He added that training causes large power swings, which he monitors in real time alongside loss-curve progress.",
+      "topics": [
+        "AI compute",
+        "Grok/SI"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 6843,
+        "reposts": 332,
+        "replies": 243,
+        "quotes": 80,
+        "bookmarks": 566,
+        "impressions": 1447064
+      },
+      "url": "https://x.com/elonmusk/status/2136565993875100110"
+    },
+    {
+      "id": "2136529889599602826",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T18:29:55.000Z",
+      "text": "One way to think about it is to turn the chess board around. If the current SI companies had to create SpaceX and Tesla, could they do it?\n\nAnd, btw, I created OpenAI as a side hustle simply because Larry Page didn’t seem to care about safety (at the time, anyway) and called me a speciesist for being pro-human! Then Anthropic spun out of OpenAI, etc …",
+      "summary": "Responding to commentary questioning his ML prowess compared with frontier labs, Elon Musk asked whether current AI labs could have built SpaceX and Tesla. He added that he originally started OpenAI \"as a side hustle\" over AI safety concerns before Anthropic later spun out of it.",
+      "topics": [
+        "Leadership",
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 34214,
+        "reposts": 0,
+        "replies": 997,
+        "quotes": 644,
+        "bookmarks": 3576,
+        "impressions": 2623274
+      },
+      "url": "https://x.com/elonmusk/status/2136529889599602826"
+    },
+    {
+      "id": "2136525791790055501",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T18:13:38.000Z",
+      "text": "RT @stats_feed: Annual orbital rocket launches: SpaceX vs. every nation on Earth (1957–2026) 🚀\n\nFor 42 years, the Soviet Union's 108 launch…",
+      "summary": "Elon Musk reposted @stats_feed comparing SpaceX's annual orbital launch count against every country from 1957 to 2026. The post noted SpaceX broke the Soviet Union's 108-launch record in 2024 (137), hit 170 in 2025, and leads again in 2026 with 140 launches versus China's 96.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 721416
+      },
+      "url": "https://x.com/elonmusk/status/2136525791790055501"
+    },
+    {
+      "id": "2136525236174487604",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T18:11:25.000Z",
+      "text": "@stats_feed Tonnage to orbit is what matters",
+      "summary": "Commenting on @stats_feed's annual orbital launch rankings, Elon Musk replied that \"tonnage to orbit is what matters.\" His remark emphasizes mass delivered rather than raw launch count, a metric where SpaceX's lead is even wider.",
+      "topics": [
+        "Launch",
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3557,
+        "reposts": 196,
+        "replies": 233,
+        "quotes": 20,
+        "bookmarks": 85,
+        "impressions": 1084961
+      },
+      "url": "https://x.com/elonmusk/status/2136525236174487604"
+    },
+    {
+      "id": "2136508265571721228",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-25T17:03:59.000Z",
+      "text": "To be clear, I mean it now takes SpaceX only ~20 days to train a 3.6T looped (k=2) model with a ~130T token horizon on 220k GB300s. The efficiency of our first principles C/C++ stack is paying off. \n\nWith the clunky old JAX stack, which could not scale beyond ~45k GPUs and had many other issues, it would have taken over 6 months!",
+      "summary": "Elon Musk clarified that SpaceX now needs only about 20 days to train a 3.6T looped (k=2) model over a ~130T-token horizon on 220,000 Nvidia GB300 GPUs. He credited the company's first-principles C/C++ stack, claiming the old JAX stack topped out around 45,000 GPUs and would have taken more than six months.",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 46597,
+        "reposts": 0,
+        "replies": 2494,
+        "quotes": 1375,
+        "bookmarks": 6352,
+        "impressions": 9202825
+      },
+      "url": "https://x.com/elonmusk/status/2136508265571721228"
+    },
+    {
+      "id": "2136499789533483485",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-25T16:30:18.000Z",
+      "text": "Merry (Space)Xmas! 🎄🛰️❤️ https://t.co/N8X1g8Euqd",
+      "summary": "Starlink posted a brief holiday greeting reading \"Merry (Space)Xmas!\" with an accompanying image or clip. The post contained no operational or financial announcement.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1456,
+        "reposts": 0,
+        "replies": 129,
+        "quotes": 20,
+        "bookmarks": 64,
+        "impressions": 214645
+      },
+      "url": "https://x.com/Starlink/status/2136499789533483485"
+    },
     {
       "id": "2136487893002559619",
       "username": "elonmusk",

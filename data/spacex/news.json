@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25T16:01:30Z",
+  "updated": "2026-12-28T07:00:23Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,6 +22,185 @@
     }
   },
   "items": [
+    {
+      "id": "gn-ft-ericsson-starlink",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T05:01:44Z",
+      "title": "Ericsson boss urges consolidation in face of threat from Musk’s Starlink - Financial Times",
+      "source": "Financial Times",
+      "url": "https://www.ft.com/content/75d813af-7af2-445d-8a3c-dae4c7a0477a",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Ericsson CEO Per Narvinger told the Financial Times that European telecom operators should consolidate to compete with Elon Musk's growing Starlink satellite network, citing Europe's fragmented individual markets. The full FT article is paywalled (HTTP 403), so this summary reflects the publicly accessible FT/Flipboard excerpt only."
+    },
+    {
+      "id": "gn-firstreport-amazon-starlink",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T04:25:00Z",
+      "title": "Amazon Built 1,000 Satellites. Starlink Has 11,180 in Orbit - FirstReport.News",
+      "source": "FirstReport.News",
+      "url": "https://firstreport.news/technology/amazon-built-1-000-satellites-starlink-has-11-180-in-orbit",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "summary": "Despite building over 1,000 Amazon Leo satellites at its Kirkland factory, Amazon had only about 451 in orbit by late December versus more than 11,180 for Starlink, forcing it to rely on four launch providers including 13 Falcon 9 flights. Two major setbacks widened the gap: a May 28 Blue Origin New Glenn pad anomaly and a Nov. 15 ULA Vulcan failure that lost 40 Amazon Leo satellites."
+    },
+    {
+      "id": "gn-benzinga-cloud-2030",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T03:18:47Z",
+      "title": "SpaceX Could Be a Top Cloud Computing Player by 2030 - Benzinga",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/12/64443283/spacex-ai-rentals-one-of-largest-cloud-businesses-shay-boloor-half-compute",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Grok/SI",
+        "Valuation"
+      ],
+      "summary": "Futurum Equities analyst Shay Boloor projected that SpaceX could lift the share of its AI compute rented to third parties from 30% to 50% by 2030, reaching roughly $634 billion in annualized rental revenue across ~30 GW even if rates ease from $50 to $42 per watt. Benzinga noted SpaceX's AI unit generated $7.6 billion in Q3 (over half of its $14.58 billion total), backed by up to $120.5 billion in Anthropic commitments and $920 million/month from Google, though smaller Blackwell cluster rates were recently cut 20%–35%."
+    },
+    {
+      "id": "gn-euromaidan-starlink-tilt",
+      "type": "media",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T23:01:58Z",
+      "title": "Ukraine's Starlink fails in new way: terminals cut out when they tilt on move - Euromaidan Press",
+      "source": "Euromaidan Press",
+      "url": "https://euromaidanpress.com/2026/12/27/ukraines-starlink-fails-in-new-way-terminals-cut-out-when-they-tilt-on-move-one-analyst-thinks-he-knows-what-may-be-behind-it-and-it-isnt-ukraines-allies/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Ukrainian volunteer Serhii Sternenko reported on Dec. 26 that front-line Starlink terminals now cut out while moving when their tilt angle changes, distinct from earlier speed limits. Military analyst Oleksandr Kovalenko suggested the issue may stem from Russia scaling up Simferopol-built Volna Kupol Garant jammers targeting the 14–14.5 GHz Starlink uplink band rather than from allied restrictions."
+    },
+    {
+      "id": "gn-tikr-grok-3-6t",
+      "type": "media",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T22:20:36Z",
+      "title": "Musk: Grok 3.6T Is “About 20 Days to Completion.” SpaceX’s Frontier Test Lands in Mid-January - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-grok-3-6t-is-about-20-days-to-completion-spacexs-frontier-test-lands-in-mid-january",
+      "snippet": "",
+      "topics": [
+        "Grok/SI",
+        "AI compute",
+        "Valuation"
+      ],
+      "summary": "TIKR notes that Elon Musk pulled SpaceX's Grok roadmap forward by releasing the stronger 1.8T looped model as Grok 4.8 and estimating the 3.6T looped training run will finish in about 20 days, setting up a frontier test in mid-January. Still, the article stresses that SpaceX's Super Intelligence unit currently makes its $7.56 billion quarterly revenue mainly from renting compute to Anthropic and Google rather than from Grok itself, underpinning consensus estimates rising from $49.2 billion in 2026 to $347 billion in 2028."
+    },
+    {
+      "id": "gn-techradar-starshield-pentagon",
+      "type": "media",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T19:05:00Z",
+      "title": "Trump's pick to lead Space Force says the US military is in charge of Starshield, not SpaceX - TechRadar",
+      "source": "TechRadar",
+      "url": "https://www.techradar.com/pro/trumps-pick-to-lead-space-force-says-the-us-military-is-in-charge-of-starshield-not-spacex-might-elon-musk-have-something-to-say-about-that",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Testifying before the Senate Armed Services Committee, Space Force nominee Lt. Gen. David Miller insisted the U.S. government—not SpaceX—controls the 240-satellite Space Data Network built through Starshield. Responding to Senator Jeanne Shaheen's questions about Ukraine Starlink access, Miller pledged that no private vendor will decide critical U.S. military communications."
+    },
+    {
+      "id": "gn-tikr-stifel-starship",
+      "type": "media",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T18:20:28Z",
+      "title": "SpaceX Just Caught an Entire Starship. Stifel Sees 45% Upside From Here - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/spacex-just-caught-an-entire-starship-stifel-sees-45-upside-from-here",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Valuation",
+        "Launch"
+      ],
+      "summary": "Following Starship Flight 16's Dec. 21–22 double catch of both Super Heavy and the orbital ship, Stifel raised its SpaceX price target to $225 from $190—roughly 45% above Thursday's $155 close—while Morgan Stanley kept its $300 target. Analyst Jonathan Siegmann said the catch removes a major business-model risk but cautioned rapid reuse remains unproven, as Q3 capex hit $19.6 billion versus $9.6 billion in operating cash flow."
+    },
+    {
+      "id": "gn-collegeinvestor-trump-late",
+      "type": "media",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T17:12:23Z",
+      "title": "Elon Musk Says Late Trump Account Claims Will Get 2 SpaceX Shares, Too - The College Investor",
+      "source": "The College Investor",
+      "url": "https://thecollegeinvestor.com/96998/spacex-shares-late-trump-account-claims/",
+      "snippet": "",
+      "topics": [
+        "Leadership",
+        "Earnings"
+      ],
+      "summary": "After Elon Musk pledged on X to transfer 2 SpaceX shares \"as soon as possible\" to children whose Trump Accounts were claimed after last week's initial 9.2 million-account wave, The College Investor outlined eligibility deadlines. Kids born by Dec. 31, 2026, can claim through December 2028, while teens born in 2009 face a Dec. 31, 2026 cutoff because shares must arrive before the year a child turns 18."
+    },
+    {
+      "id": "gn-yahoo-gas-permit",
+      "type": "media",
+      "date": "2026-12-27",
+      "datetime": "2026-12-27T17:06:47Z",
+      "title": "SpaceX (SPCX) Used A Portable Texas Air Permit For A Major Gas Plant - Yahoo Finance",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/energy/articles/spacex-spcx-used-portable-texas-170647273.html",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "SpaceX faces scrutiny from environmental advocates and U.S. lawmakers over its use of a \"portable\" Texas air permit for a major 129-turbine gas plant powering its data center infrastructure, which requires less emissions oversight and public notice. The Simply Wall St report notes any permitting delays or conditions could slow SpaceX's ramp converting its $63 billion backlog into billable Super Intelligence capacity."
+    },
+    {
+      "id": "gn-sfn-starlink-15-21",
+      "type": "media",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T16:07:23Z",
+      "title": "SpaceX’s Falcon 9 rocket launches 27 Starlink satellites from the West Coast after delays - Spaceflight Now",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/26/live-coverage-falcon-9-to-launch-27-starlink-satellites-from-the-west-coast-after-delays/",
+      "snippet": "",
+      "topics": [
+        "Launch",
+        "Starlink"
+      ],
+      "summary": "SpaceX launched 27 Starlink satellites on the Starlink 15-21 Falcon 9 mission from Vandenberg Space Force Base on Saturday afternoon (22:28 UTC), confirming deployment later that evening. The flight followed rough-sea drone ship delays and a Dec. 23 scrub triggered by an intruding private aircraft, prompting SpaceX VP Bill Gerstenmaier to call for FAA rule improvements."
+    },
+    {
+      "id": "gn-fortune-1m-trump-accounts",
+      "type": "media",
+      "date": "2026-12-26",
+      "datetime": "2026-12-26T14:28:00Z",
+      "title": "1 million Trump Accounts were claimed in one day after Elon Musk and SpaceX's $2.8 billion gift, Treasury says - Fortune",
+      "source": "Fortune",
+      "url": "https://fortune.com/2026/12/26/elon-musk-spacex-stock-trump-accounts-banks-free-toaster-depression-rule/",
+      "snippet": "",
+      "topics": [
+        "Leadership",
+        "Earnings"
+      ],
+      "summary": "The U.S. Treasury said 1 million Trump Accounts were claimed in a single day following Elon Musk and SpaceX's roughly $2.8 billion gift putting two shares into 9.2 million children's accounts. Altimeter Capital CEO Brad Gerstner, who matched up to $1 million of Christmas Day deposits, reported a record 2.3 million accounts claimed over 48 hours, with roughly 60 million eligible accounts still unclaimed as of Tuesday."
+    },
+    {
+      "id": "gn-teslanorth-mobile-patent",
+      "type": "media",
+      "date": "2026-12-25",
+      "datetime": "2026-12-25T21:24:07Z",
+      "title": "SpaceX Wins Starlink Mobile Patent: What It Means for Phones - Tesla North",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/25/spacex-wins-starlink-mobile-patent/",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "summary": "SpaceX was granted U.S. patent 12,840,793 on Dec. 22 covering a system that lets busy Starlink Mobile satellites offload phone traffic over laser links to standard broadband satellites with spare gateway capacity. The filing does not confirm whether the feature is live yet, though it comes as Starlink expands carrier deals including SoftBank in Japan and Airtel in Seychelles."
+    },
     {
       "id": "gn-benzinga-us-dependence-starship",
       "type": "media",
@@ -205,6 +384,20 @@
       "summary": "William Blair analyst Louie DiPalma maintained a Buy rating on SpaceX (SPCX) after Starship Flight 16 completed the first double catch of both the Super Heavy booster and upper stage while deploying 24 Starlink satellites. DiPalma said progress on Starship and Falcon 9 could accelerate satellite network deployment; the headline cites 72% upside, and shares climbed about 1% in Thursday morning trading."
     },
     {
+      "id": "gn-orbitalpulse-sdn-march",
+      "type": "media",
+      "date": "2026-12-24",
+      "title": "SpaceX's Starlink speed cap in Ukraine; Pentagon Space Data Network expected by end of March - Orbital Pulse Daily",
+      "source": "Orbital Pulse Daily",
+      "url": "https://orbitalpulse.io/daily/2026-12-24",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Launch"
+      ],
+      "summary": "Orbital Pulse Daily summarizes SpaceX's disclosure that building the U.S. government-owned, Starshield-based Space Data Network has displaced launches of its own commercial Starlink satellites, with full capability in Ukraine expected by the end of March. The report also notes the Pentagon's inspector general declined a bipartisan Senate investigation request in October, while Democratic senators asked Musk last month to preserve records."
+    },
+    {
       "type": "media",
       "date": "2026-12-24",
       "datetime": "2026-12-24T10:01:00Z",
@@ -309,20 +502,6 @@
         "Starlink"
       ],
       "summary": "Axios reports that SpaceX admitted Wednesday to imposing an 80-mph speed cap on Starlink communications in Ukraine in mid-October after determining that Ukraine's usage could involve drone warfare outside contract terms. SpaceX said it later lifted the cap voluntarily to protect Ukrainian civilians while keeping it in Russian-controlled territory to curb offensive drone operations."
-    },
-    {
-      "id": "gn-orbitalpulse-sdn-march",
-      "type": "media",
-      "date": "2026-12-24",
-      "title": "SpaceX's Starlink speed cap in Ukraine; Pentagon Space Data Network expected by end of March - Orbital Pulse Daily",
-      "source": "Orbital Pulse Daily",
-      "url": "https://orbitalpulse.io/daily/2026-12-24",
-      "snippet": "",
-      "topics": [
-        "Starlink",
-        "Launch"
-      ],
-      "summary": "Orbital Pulse Daily summarizes SpaceX's disclosure that building the U.S. government-owned, Starshield-based Space Data Network has displaced launches of its own commercial Starlink satellites, with full capability in Ukraine expected by the end of March. The report also notes the Pentagon's inspector general declined a bipartisan Senate investigation request in October, while Democratic senators asked Musk last month to preserve records."
     },
     {
       "id": "media-36",
