@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T16:12:10Z",
+  "updated": "2026-12-29T07:04:55Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -22,6 +22,226 @@
     }
   },
   "items": [
+    {
+      "id": "media-stocktwits-retail-ipo-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T06:39:06Z",
+      "title": "SpaceX Heads Into 2027 Above Its IPO Price — But Its Pre-IPO Funds DXYZ, VCX And PWRL Have Had A Rougher Ride",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spacex-ipo-changed-game-retail-investors-what-1000-in-spcx-dxyz-vcx-pwrl-worth-now/cNdwjw1RaO5",
+      "snippet": "",
+      "topics": [
+        "IPO",
+        "Valuation"
+      ],
+      "summary": "Stocktwits reported that SpaceX closed on December 28 at $154.47, 14% above its $135 IPO price. Three funds that had offered investors pre-IPO exposure — DXYZ, PWRL and VCX — had fallen between 14% and 86% since SpaceX’s first close."
+    },
+    {
+      "id": "media-2oceansvibe-moon-trip-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T06:27:03Z",
+      "title": "SpaceX Lists A 7-Day Moon Trip With Private Passenger Quarters",
+      "source": "2oceansvibe News",
+      "url": "https://www.2oceansvibe.com/technology/space/spacex-moon-trip-private-quarters/",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "2oceansvibe reported that SpaceX’s website advertises a seven-day Starship trip around the Moon for up to 12 passengers, with private quarters. The article noted that SpaceX has listed the same offering before and still gives no ticket price or launch date."
+    },
+    {
+      "id": "media-qazinform-starlink-iphone-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T05:38:00Z",
+      "title": "Starlink Mobile officially launches for iPhones in Kazakhstan",
+      "source": "Qazinform",
+      "url": "https://qazinform.com/news/starlink-mobile-officially-launches-for-iphones-in-kazakhstan-c21bd1",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "summary": "Qazinform reported that Starlink Mobile’s direct-to-cell service is now available to iPhone users in Kazakhstan after its earlier Android rollout. Beeline subscribers with compatible Android phones or an iPhone 13 or newer running iOS 27.3 can activate the package free of charge through January 31, 2027.",
+      "timeSource": "Qazinform published time (10:38 Kazakhstan time, UTC+5)"
+    },
+    {
+      "id": "media-benzinga-ericsson-starlink-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T05:33:37Z",
+      "title": "Elon Musk’s Starlink Is Getting Too Big for Europe’s Telecom Giants, Warns Ericsson CEO — Says SpaceX’s Service Is Going to Have ‘Enormous Scale’",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/eurozone/26/12/64469790/elon-musks-starlink-is-getting-too-big-for-europes-telecom-giants-warns-ericsson-ceo-says-spacexs-service-is-going-to-have-enormous-scale",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "summary": "Benzinga reported that Ericsson CEO Per Narvinger warned that SpaceX’s growing influence in Europe could force the continent’s telecom companies to consolidate. Narvinger said satellite companies such as Starlink will have enormous scale, and Benzinga noted that SpaceX had not publicly confirmed plans to expand in Europe."
+    },
+    {
+      "id": "media-starlust-tower-double-catch-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T05:14:28Z",
+      "title": "Incredible! Tower-top view of SpaceX’s epic Starship double catch",
+      "source": "Starlust.org",
+      "url": "https://starlust.org/video/w232h-my893u4b/",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Starlust shared SpaceX’s new tower-top footage of the Starship Flight 16 double catch at Starbase. Flight 16 lifted off on December 21, and Tower 2 caught the Super Heavy booster that day and the upper stage on December 22, after the ship deployed 24 Starlink V3 satellites."
+    },
+    {
+      "id": "media-digitaltrends-starlink-flaw-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T05:01:04Z",
+      "title": "Students hack Starlink to show that the satellite dish can be hacked without physical access",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/cool-tech/students-hack-starlink-to-show-that-the-satellite-dish-can-be-hacked-without-physical-access/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Digital Trends reported that two TU Wien students presented a security flaw that allowed them to control a Starlink dish through its local network. Starlink fixed the flaw in March 2026 on the same day the researchers privately reported it, one of the students said."
+    },
+    {
+      "id": "media-fool-spcx-beat-sp500-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T05:00:02Z",
+      "title": "Prediction: SpaceX Stock Will Beat the S&P 500 in 2027. Here's Why",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/29/prediction-spacex-stock-will-beat-the-s-and-p-500-in-2027-here-s-why/",
+      "snippet": "",
+      "topics": [
+        "Valuation",
+        "Starship",
+        "AI compute"
+      ],
+      "summary": "The Motley Fool predicted that SpaceX stock will beat the S&P 500 in 2027, driven by progress on reusable Starship launches and orbital data centers. It also expected strong growth from renting out AI computing capacity, with Elon Musk expecting to add at least 10 gigawatts next year."
+    },
+    {
+      "id": "media-fool-6-space-stocks-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T02:00:02Z",
+      "title": "6 Space Stocks, Ranked From Best to Worst for 2027",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/28/6-space-stocks-ranked-from-best-to-worst-for-2027/",
+      "snippet": "",
+      "topics": [
+        "Valuation"
+      ],
+      "summary": "The Motley Fool noted that most space stocks fell in the months after SpaceX’s June IPO, while analysts still expect the stocks it reviewed to end 2027 higher. Based on analyst ratings, the article said BlackSky and Intuitive Machines rank ahead of SpaceX, followed closely by Rocket Lab."
+    },
+    {
+      "id": "media-teslanorth-trump-dec30-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T01:46:23Z",
+      "title": "SpaceX Shares in Trump Accounts: Next Deposit Is December 30",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/28/spacex-musk-trump-accounts-four-million-kids-december-30/",
+      "snippet": "",
+      "topics": [
+        "Leadership"
+      ],
+      "summary": "Tesla North reported that Treasury Secretary Scott Bessent said four million newly claimed Trump Accounts will each receive two SpaceX shares on December 30. At the December 28 closing price, that would be eight million shares worth about $1.24 billion."
+    },
+    {
+      "id": "media-teslanorth-grok48-beta-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T01:43:02Z",
+      "title": "Grok 4.8 Beta: Who Gets It First and When You Can Try It",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/",
+      "snippet": "",
+      "topics": [
+        "Grok/SI"
+      ],
+      "summary": "Tesla North reported that Elon Musk said the Grok 4.8 beta is currently limited to SpaceX, Tesla and trusted partners, with no public release date. Musk also said the team had to create Codebench v5 because Grok 4.8 found the previous benchmark too easy."
+    },
+    {
+      "id": "media-tikr-superintelligence-2027-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T00:50:15Z",
+      "title": "Musk: Superintelligence “Will Exceed Almost All (Maybe All) Humans” in 2027. SpaceX’s Chip Bill Depends on It",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-superintelligence-will-exceed-almost-all-maybe-all-humans-in-2027-spacexs-chip-bill-depends-on-it",
+      "snippet": "",
+      "topics": [
+        "Grok/SI",
+        "AI compute"
+      ],
+      "summary": "TIKR linked Elon Musk’s prediction that digital superintelligence will exceed almost all humans in 2027 to reports that SpaceX will buy about $250 billion of Nvidia chips that year. It argued that the spending depends on AI demand keeping pace, and noted that neither company has confirmed the reported chip purchase."
+    },
+    {
+      "id": "media-tikr-looped-grok-effort-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T00:39:07Z",
+      "title": "Musk: Looped Grok Models Let SpaceX “Set Effort Levels Easily.” That Makes Their Higher Serving Cost Easier to Charge For",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-looped-grok-models-let-spacex-set-effort-levels-easily-that-makes-their-higher-serving-cost-easier-to-charge-for",
+      "snippet": "",
+      "topics": [
+        "Grok/SI"
+      ],
+      "summary": "TIKR covered Elon Musk’s comment that looped Grok models cost more to run but make it easy to set different effort levels by changing the number of loops. It argued that SpaceX will need to price higher-effort settings accordingly, noting that Musk did not discuss pricing."
+    },
+    {
+      "id": "media-tikr-starlink-military-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T00:36:14Z",
+      "title": "Musk: Starlink Is “Not Meant for Offensive Military Actions.” That Eases the Threat to SpaceX’s Pentagon Work",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/musk-starlink-is-not-meant-for-offensive-military-actions-that-eases-the-threat-to-spacexs-pentagon-work",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "TIKR reported that Air Force Secretary Troy Meink wrote that SpaceX complied with its contract to provide Starshield Roaming access to Ukraine. The article argued that this weakens support for a proposed bill to pause federal funding to SpaceX."
+    },
+    {
+      "id": "media-fool-spacex-worst-case-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T00:00:02Z",
+      "title": "Prediction: SpaceX Stock Will Be Worth This Much By the End of 2027 in a Worst-Case Scenario",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/28/prediction-spacex-stock-will-be-worth-this-much-by-the-end-of-2027-in-a-worst-case-scenario/",
+      "snippet": "",
+      "topics": [
+        "Valuation",
+        "AI compute"
+      ],
+      "summary": "The Motley Fool outlined risks that could hurt SpaceX stock in 2027, including expensive financing for capital expenditures that Wall Street estimates could reach $240 billion. It also cited Starship setbacks and a decline in the valuation investors are willing to pay."
+    },
+    {
+      "id": "media-tikr-jefferies-35-20261228",
+      "type": "media",
+      "date": "2026-12-28",
+      "datetime": "2026-12-28T20:50:17Z",
+      "title": "SpaceX Has Stalled Since June: Why Jefferies Sees 35% Upside",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/spacex-has-stalled-since-june-why-jefferies-sees-35-upside",
+      "snippet": "",
+      "topics": [
+        "Valuation",
+        "AI compute"
+      ],
+      "summary": "TIKR reported that Jefferies maintained its Buy rating and $210 price target on SpaceX on December 24, which TIKR said was 35% above the latest close. It also cited Jefferies’ estimate that SpaceX will need to raise about $430 billion externally to fund its compute buildout from 2027 to 2030."
+    },
     {
       "id": "media-yahoo-spcx-rklb-2027",
       "type": "media",

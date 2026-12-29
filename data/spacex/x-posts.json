@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28T17:12:10+01:00",
+  "updated": "2026-12-29T08:04:55+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,344 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2137784431486373962",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T05:35:01.000Z",
+      "text": "RT @XFreeze: Back in September 2008, inside a cramped mission control trailer, Elon Musk watched Falcon 1 lift off after three consecutive…",
+      "summary": "Elon Musk reposted @XFreeze’s account of SpaceX’s Falcon 1 launch in September 2008. According to the post, that fourth attempt made Falcon 1 the first privately developed liquid-fueled rocket to reach Earth orbit.",
+      "topics": [
+        "Launch"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 165,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 431904
+      },
+      "url": "https://x.com/elonmusk/status/2137784431486373962"
+    },
+    {
+      "id": "2137784052581339511",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T05:33:30.000Z",
+      "text": "@YahooFinance As far as I know, we’re paying the same price as everyone else. Nvidia is rigorous about consistent pricing. \n\nWe are developing the Starmind version of the VR with Nvidia, but that’s public knowledge.",
+      "summary": "Responding to Yahoo Finance, Elon Musk said that, as far as he knows, SpaceX pays the same price as everyone else because Nvidia is rigorous about consistent pricing. He added that SpaceX is developing the Starmind version of the VR with Nvidia, which he described as public knowledge.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3331,
+        "reposts": 194,
+        "replies": 171,
+        "quotes": 38,
+        "bookmarks": 71,
+        "impressions": 106673
+      },
+      "url": "https://x.com/elonmusk/status/2137784052581339511"
+    },
+    {
+      "id": "2137783166685602113",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T05:29:59.000Z",
+      "text": "@owendesign @markgurman Exactly",
+      "summary": "Elon Musk replied “Exactly” to a user who questioned whether someone unable to produce $800 worth of value in a year with Grok Bot was using it correctly. The reply endorsed the user’s view of Grok Bot’s value.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 263,
+        "reposts": 16,
+        "replies": 46,
+        "quotes": 4,
+        "bookmarks": 5,
+        "impressions": 27603
+      },
+      "url": "https://x.com/elonmusk/status/2137783166685602113"
+    },
+    {
+      "id": "2137772820138786909",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T04:48:52.000Z",
+      "text": "Best year ever https://t.co/Xu6RnOdb1s",
+      "summary": "Elon Musk wrote “Best year ever” while quoting SpaceX’s post about catching Super Heavy and Starship on Tower 2. The quoted post identifies the catch as part of Flight 16 at Starbase.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 12398,
+        "reposts": 1087,
+        "replies": 1310,
+        "quotes": 153,
+        "bookmarks": 299,
+        "impressions": 935436
+      },
+      "url": "https://x.com/elonmusk/status/2137772820138786909"
+    },
+    {
+      "id": "2137759461746106445",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T03:55:47.000Z",
+      "text": "@bp22 @bot Have you tried telling it to always allow?",
+      "summary": "Elon Musk suggested that a user try telling the bot to “always allow” actions. The user had complained that @bot asked for too many approvals.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 366,
+        "reposts": 21,
+        "replies": 64,
+        "quotes": 6,
+        "bookmarks": 9,
+        "impressions": 38332
+      },
+      "url": "https://x.com/elonmusk/status/2137759461746106445"
+    },
+    {
+      "id": "2137723553814581562",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T01:33:06.000Z",
+      "text": "RT @rohanpaul_ai: In Dec-2025, Elon Musk gave the same 300 km per millisecond argument against a single AI mind.\n\n\"The speed of light is wh…",
+      "summary": "Elon Musk reposted a reminder from @rohanpaul_ai that he had made the same speed-of-light argument against a single AI mind in December 2025. The reposted quote says delays in transmitting information will lead to multiple AI minds rather than one fully synchronized mind.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 217,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 506633
+      },
+      "url": "https://x.com/elonmusk/status/2137723553814581562"
+    },
+    {
+      "id": "2137722883732578369",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T01:30:27.000Z",
+      "text": "@Cyber_Trailer @grok @bot @XMoney Don’t worry about it. Any issues like this receive an automatic refund.",
+      "summary": "Elon Musk told a user who reported an unexpected $20 charge for a Grok video not to worry. He said any issues like this receive an automatic refund.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5135,
+        "reposts": 164,
+        "replies": 234,
+        "quotes": 20,
+        "bookmarks": 73,
+        "impressions": 183726
+      },
+      "url": "https://x.com/elonmusk/status/2137722883732578369"
+    },
+    {
+      "id": "2137710198357893279",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T00:40:02.000Z",
+      "text": "RT @ivan_ji_: We're transforming Ads Manager into an agentic ads manager: the simplest way ever to run ads on X.\n\nJust chat with Grok Bot.…",
+      "summary": "Elon Musk reposted @ivan_ji_’s announcement that X Ads Manager is becoming an agentic tool. Users can chat with Grok Bot about what they want to promote, who they want to reach and their budget, and the bot sets up the ads.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 97,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 448026
+      },
+      "url": "https://x.com/elonmusk/status/2137710198357893279"
+    },
+    {
+      "id": "2137710054447194571",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T00:39:28.000Z",
+      "text": "@Polymarket Just beta testing within SpaceX, Tesla and trusted partners",
+      "summary": "Responding to a Polymarket post about the expected release of SpaceXSI’s next Grok model, Elon Musk said it is only being beta tested within SpaceX, Tesla and trusted partners. His reply did not give a date for a wider release.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 6719,
+        "reposts": 282,
+        "replies": 630,
+        "quotes": 237,
+        "bookmarks": 226,
+        "impressions": 560334
+      },
+      "url": "https://x.com/elonmusk/status/2137710054447194571"
+    },
+    {
+      "id": "2137706627075809637",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T00:25:51.000Z",
+      "text": "@theaidesk_ We had to create Codebench v5, as Grok 4.8 found v4 too easy",
+      "summary": "Elon Musk said the team had to create Codebench v5 because Grok 4.8 found the previous version too easy. He was replying to a post sharing rumored Grok 4.8 benchmark results.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7312,
+        "reposts": 335,
+        "replies": 389,
+        "quotes": 157,
+        "bookmarks": 285,
+        "impressions": 332675
+      },
+      "url": "https://x.com/elonmusk/status/2137706627075809637"
+    },
+    {
+      "id": "2137704755686175007",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T00:18:25.000Z",
+      "text": "RT @IterIntellectus: I think I made a mistake \n\nI taught my wife how to use grok bot and how it could help her with her knitting \nshe has n…",
+      "summary": "Elon Musk reposted a user’s account of teaching his wife to use Grok Bot for her knitting. According to the user, she set up a team of bots for pattern design, cashmere sourcing, online sales and bidding on knitting machines.",
+      "topics": [
+        "Grok/SI"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 190,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 477018
+      },
+      "url": "https://x.com/elonmusk/status/2137704755686175007"
+    },
+    {
+      "id": "2137702826818097519",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T00:10:45.000Z",
+      "text": "@shivon No one else is trying to build a system that can make life multiplanetary, so their goals are simply too low",
+      "summary": "Replying to @shivon, Elon Musk said no one else is trying to build a system that can make life multiplanetary. He said their goals are therefore simply too low.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7528,
+        "reposts": 489,
+        "replies": 496,
+        "quotes": 63,
+        "bookmarks": 288,
+        "impressions": 163215
+      },
+      "url": "https://x.com/elonmusk/status/2137702826818097519"
+    },
+    {
+      "id": "2137694661947044157",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T23:38:18.000Z",
+      "text": "Important to claim your child’s account by Wednesday and let your friends &amp; family know too https://t.co/DHgc9LoiqO",
+      "summary": "Elon Musk urged parents to claim their child’s account by Wednesday and to tell friends and family. He quoted Treasury Secretary Scott Bessent, who said Musk and SpaceX will deposit two SpaceX shares into each of four million newly claimed Trump Accounts this Wednesday.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 46643,
+        "reposts": 6864,
+        "replies": 2269,
+        "quotes": 228,
+        "bookmarks": 2456,
+        "impressions": 3329583
+      },
+      "url": "https://x.com/elonmusk/status/2137694661947044157"
+    },
+    {
+      "id": "2137666073067430140",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-28T21:44:42.000Z",
+      "text": "Catching Super Heavy and Starship on Tower 2 at Starbase on Flight 16 https://t.co/nSKwRhQOLQ",
+      "summary": "SpaceX shared a post showing Super Heavy and Starship being caught by Tower 2 at Starbase. The company said the catch took place on Flight 16.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 15618,
+        "reposts": 2128,
+        "replies": 592,
+        "quotes": 315,
+        "bookmarks": 1671,
+        "impressions": 1166934
+      },
+      "url": "https://x.com/SpaceX/status/2137666073067430140"
+    },
+    {
+      "id": "2137613888812392470",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-28T18:17:20.000Z",
+      "text": "We can reach type 1.0. 2050 to 2070. Need to scale up to adding 1 petawatt per year. By scaling up ai in space using lunar resources and lunar maglev launchers per the SpaceX plan. If it is the 150 petawatt definition it takes adding 10-20 petawatts. If it is the 10 petawatt definition. Then earlier. Megawatt class ai satellites. Need one billion per year.",
+      "summary": "Brian Wang wrote that humanity could become a Type 1 civilization between 2050 and 2070 by scaling AI in space with lunar resources and lunar maglev launchers, following SpaceX’s plan. He said his timeline depends on adding one petawatt per year and would change with different definitions of a Type 1 civilization.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 2,
+        "reposts": 1,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 264
+      },
+      "url": "https://x.com/nextbigfuture/status/2137613888812392470"
+    },
+    {
+      "id": "2137586762100748749",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-28T16:29:33.000Z",
+      "text": "There will come a point, in about 3 or 4 years, when Starship delivers more payload to orbit in a day than the rest of Earth does in a year https://t.co/8jCVBof7w5",
+      "summary": "Elon Musk predicted that in about three or four years Starship will deliver more payload to orbit in a day than the rest of Earth does in a year. He quoted a post summarizing the history of the space race, which said SpaceX launches 85.2% of all orbital mass in 2026.",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 35768,
+        "reposts": 3468,
+        "replies": 2127,
+        "quotes": 344,
+        "bookmarks": 1785,
+        "impressions": 2953503
+      },
+      "url": "https://x.com/elonmusk/status/2137586762100748749"
+    },
     {
       "id": "2137581132069699832",
       "username": "elonmusk",
