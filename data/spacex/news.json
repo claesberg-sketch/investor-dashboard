@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T07:04:55Z",
+  "updated": "2026-12-29T16:04:42Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -8,13 +8,14 @@
     "media": {
       "label": "Google News RSS (SpaceX OR Starlink OR SPCX, 14 days)",
       "ok": true,
-      "error": null
+      "error": null,
+      "note": "Local script received HTTP 503; refreshed from the same Google News RSS through an alternative public read, supplemented with direct publisher articles."
     },
     "filings": {
       "label": "SEC EDGAR submissions CIK 0001181412 (data.sec.gov)",
       "ok": true,
       "error": null,
-      "note": "Refreshed via CIK0001181412.json with dashboard User-Agent; latest Form 4/144 stored in filings-static.json."
+      "note": "SEC submissions endpoint returned HTTP 403; checked SEC EDGAR company filing list instead. Latest filing remains 23 Dec 2026."
     },
     "x": {
       "label": "X posts are in x-posts.json (refreshed separately via the X connector; not fetched here)",
@@ -22,6 +23,146 @@
     }
   },
   "items": [
+    {
+      "id": "media-teslanorth-nvidia-pricing-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T15:24:00Z",
+      "title": "SpaceX Pays the Same for Nvidia Chips as Everyone Else, According to Musk",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/29/musk-spacex-nvidia-same-price-vera-rubin-starmind/",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Tesla North reported that Elon Musk disputed reports of special Nvidia pricing, saying that, as far as he knows, SpaceX pays the same price as everyone else. The article said a previous New York Times report also described rebates and faster deliveries for SpaceX, which Musk did not address in his reply."
+    },
+    {
+      "id": "media-fool-spcx-buy-near-150-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T15:15:01Z",
+      "title": "Is SpaceX Stock a Buy Near $150? Here's My Honest Answer.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/29/is-spacex-stock-a-buy-near-150-heres-my-honest-answer/",
+      "snippet": "",
+      "topics": [
+        "Valuation"
+      ],
+      "summary": "Motley Fool writer Rich Smith said he is leaning against buying SpaceX stock near $150. He noted that its AI division became profitable for the first time in the third quarter, while its space division moved from an operating profit to an operating loss."
+    },
+    {
+      "id": "media-teslanorth-lunarlink-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T15:11:00Z",
+      "title": "SpaceX Wants to Build a Starlink for the Moon With 605 Satellites",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/29/spacex-lunarlink-moon-satellites-fcc/",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Starship"
+      ],
+      "summary": "Tesla North reported that SpaceX has asked the FCC to approve Lunarlink, a 605-satellite network connecting the Moon’s surface and spacecraft traveling between Earth and the Moon. The application is still awaiting approval, and most of the network’s traffic would travel by laser to Starlink satellites around Earth."
+    },
+    {
+      "id": "media-247-ark-winton-merger-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T14:52:25Z",
+      "title": "‘Combined They Would Be a More Powerful Force,’ Says ARK’s Brett Winton. Tesla Has Sunk 14% This Year. Here’s When He Expects Merger Talks to Resume",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/29/combined-they-would-be-a-more-powerful-force-says-arks-brett-winton-tesla-has-sunk-14-this-year-heres-when-he-expects-merger-talks-to-resume/",
+      "snippet": "",
+      "topics": [
+        "Leadership"
+      ],
+      "summary": "ARK Invest’s Brett Winton said he expects Tesla and SpaceX to resume merger discussions within three to six months and that both companies’ shareholders would benefit from a combination. The article noted that talks ended on December 7 and that neither company has confirmed plans to restart them."
+    },
+    {
+      "id": "media-247-cramer-spacex-buy-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T14:51:36Z",
+      "title": "Jim Cramer’s Trust Bought SpaceX This Week, Calling It ‘Small but to Build.’ The Stock Has Gained 15% in a Month After Starship’s First Full Catch",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/29/jim-cramers-trust-bought-spacex-this-week-calling-it-small-but-to-build-the-stock-has-gained-15-in-a-month-after-starships-first-full-catch/",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "24/7 Wall St. reported that Jim Cramer’s charitable trust opened a starting position in SpaceX, buying 245 shares on December 28 at around $154 each. The CNBC Investing Club set a $200 price target and said it was prepared to buy more if the shares fell."
+    },
+    {
+      "id": "media-fool-spacex-medline-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T14:51:02Z",
+      "title": "Should You Forget SpaceX and Buy This Other IPO Stock Instead?",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/29/should-you-forget-spacex-and-buy-this-other-ipo-stock-instead/",
+      "snippet": "",
+      "topics": [
+        "IPO"
+      ],
+      "summary": "The Motley Fool compared SpaceX with Medline, a medical-supplies company that went public in December 2025. It said SpaceX’s third-quarter revenue rose 161% year over year to $14.6 billion and that SpaceX spent $48.1 billion on capital expenditures in the first nine months of 2026, while Medline generated $1.8 billion of free cash flow over that period."
+    },
+    {
+      "id": "media-techdigest-starlink-gigabit-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T14:46:22Z",
+      "title": "Starlink eyes near-gigabit home Broadband in 2027, Ahead of Schedule",
+      "source": "Tech Digest",
+      "url": "https://www.techdigest.tv/2026/12/starlink-eyes-near-gigabit-home-broadband-in-2027-ahead-of-schedule.html",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Starship"
+      ],
+      "summary": "Tech Digest reported that Starlink engineering vice president Michael Nicolls expects near-gigabit home and business broadband to begin in 2027, about one to two years earlier than previously expected. The upgrade depends on third-generation Starlink satellites launched by Starship and would require updated hardware and likely higher monthly fees."
+    },
+    {
+      "id": "media-ndtvprofit-india-starlink-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T14:31:00Z",
+      "title": "Satellite Internet Closer? Starlink, Jio, OneWeb Have Shown Security Compliance, Spectrum Pending: Govt",
+      "source": "NDTV Profit",
+      "url": "https://www.ndtvprofit.com/business/satellite-internet-closer-starlink-jio-oneweb-have-shown-security-compliance-spectrum-pending-govt-12527102",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "NDTV Profit reported that India has granted satellite communication licenses to Starlink, Jio and OneWeb, while allocation of radio spectrum is still pending. Starlink can begin commercial operations once India’s central government establishes that the company meets the required conditions and allocates the necessary spectrum."
+    },
+    {
+      "id": "media-houstonpublicmedia-boca-chica-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T14:13:50Z",
+      "title": "Conservation groups ask Texas to open bidding on Boca Chica State Park as SpaceX seeks to buy it",
+      "source": "Houston Public Media",
+      "url": "https://www.houstonpublicmedia.org/articles/environment/2026/12/29/569838/conservation-groups-ask-texas-to-open-bidding-on-boca-chica-state-park-as-spacex-seeks-to-buy-it/",
+      "snippet": "",
+      "topics": [],
+      "summary": "Houston Public Media reported that conservation and environmental groups want a chance to bid for Boca Chica State Park, which the Texas Parks and Wildlife Department is considering selling to SpaceX. The coalition asked the agency to use a formal, open bidding process and to consider who would best protect the area."
+    },
+    {
+      "id": "media-garowe-uganda-starlink-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T13:49:24Z",
+      "title": "Muhoozi Threatens to Shut Starlink in Uganda Over Cuba Strikes",
+      "source": "Garowe Online",
+      "url": "https://www.garoweonline.com/en/world/africa/muhoozi-threatens-to-shut-starlink-in-uganda-over-cuba-strikes",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Garowe Online reported that Uganda’s military chief, Gen. Muhoozi Kainerugaba, threatened to shut down Starlink in Uganda if the United States continues its military attacks on Cuba. His warning followed U.S. strikes on several locations in Havana, including a military base and a naval shipyard."
+    },
     {
       "id": "media-stocktwits-retail-ipo-20261229",
       "type": "media",

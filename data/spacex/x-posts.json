@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T08:04:55+01:00",
+  "updated": "2026-12-29T17:04:42+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,113 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2137941292189372851",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-29T15:58:19.000Z",
+      "text": "Humanity is ready to establish a permanent presence on the Moon, and we’re developing Lunarlink to connect with future explorers and self-growing cities.\n\nBuilding on the technologies used by @Starlink to connect millions of people on Earth, Lunarlink will provide the communications backbone between the Earth and the Moon and enable high-speed connectivity anywhere on the lunar surface and in cislunar space.",
+      "summary": "SpaceX announced that it is developing Lunarlink to connect future Moon explorers and growing lunar cities. Using Starlink technology, the network is intended to provide high-speed communications between Earth and the Moon, on the lunar surface, and in the space between them.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 942,
+        "reposts": 190,
+        "replies": 66,
+        "quotes": 39,
+        "bookmarks": 52,
+        "impressions": 49928
+      },
+      "url": "https://x.com/SpaceX/status/2137941292189372851"
+    },
+    {
+      "id": "2137933496748564501",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T15:27:21.000Z",
+      "text": "RT @SawyerMerritt: SpaceX has asked the FCC for permission to launch and operate a new 605-satellite communications network for the Moon ca…",
+      "summary": "Elon Musk reposted Sawyer Merritt’s report that SpaceX has asked the FCC for permission to launch and operate Lunarlink, a 605-satellite communications network for the Moon. The post says 288 satellites would serve the lunar surface and 317 would connect spacecraft traveling between Earth and the Moon.",
+      "topics": [
+        "Starlink",
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 226,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 425281
+      },
+      "url": "https://x.com/elonmusk/status/2137933496748564501"
+    },
+    {
+      "id": "2137927590468071681",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T15:03:52.000Z",
+      "text": "@cb_doge The cities on the Moon will need communications and positioning (GPS)",
+      "summary": "Responding to a post about SpaceX’s proposed Lunarlink network, Elon Musk said cities on the Moon will need communications and GPS-style positioning. The post he replied to described SpaceX’s request for FCC approval of 605 Lunarlink satellites.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 3263,
+        "reposts": 221,
+        "replies": 346,
+        "quotes": 41,
+        "bookmarks": 89,
+        "impressions": 64971
+      },
+      "url": "https://x.com/elonmusk/status/2137927590468071681"
+    },
+    {
+      "id": "2137927401552355598",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T15:03:07.000Z",
+      "text": "RT @cb_doge: BREAKING: SpaceX seeks FCC approval to bring high-speed connectivity to the Moon with 605 Lunarlink satellites.\n\nIn a December…",
+      "summary": "Elon Musk reposted a summary of SpaceX’s December 28 filing seeking FCC approval for 605 Lunarlink satellites. The summary says the proposed network would use laser links to Starlink and also provide lunar imagery, positioning and navigation services.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 549,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 379451
+      },
+      "url": "https://x.com/elonmusk/status/2137927401552355598"
+    },
+    {
+      "id": "2137927355851259990",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T15:02:57.000Z",
+      "text": "RT @skorusARK: I don’t think people fully appreciate the shape of the cost curve for a reusable rocket.\n\nThe chart is crude numbers, but ju…",
+      "summary": "Elon Musk reposted a post by @skorusARK about the cost curve for a reusable rocket. The post argues that the economics change rapidly when the additional cost of each launch, consisting of fuel and refurbishment, is low.",
+      "topics": [
+        "Launch",
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 96,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 365129
+      },
+      "url": "https://x.com/elonmusk/status/2137927355851259990"
+    },
     {
       "id": "2137784431486373962",
       "username": "elonmusk",
