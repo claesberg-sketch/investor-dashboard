@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28",
+ "updated": "2026-12-30",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -159,19 +159,6 @@
    "window": "Launched 21 Dec 15:13 CST (21:13 UTC); ship caught 22 Dec after ~22.5 h"
   },
   {
-   "id": "ussf494",
-   "date": "2026-12-29",
-   "dateLabel": "29 Dec 2026 (20:20–00:20 ET / 17:20–21:20 PT window)",
-   "type": "launch",
-   "title": "Falcon 9 — USSF-494",
-   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). Four-hour launch window opens Tuesday, 29 Dec 2026 at 5:20 p.m. PT (8:20 p.m. ET; 30 Dec 01:20 UTC), with a backup opportunity on 30 Dec at 5:06 p.m. PT. 16th flight of the first-stage booster (B1097; previously Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136, NROL-53, and eight Starlink missions). (SpaceX’s mission page carries a day-of-week typo calling Dec 29 Sunday.) Subject to change.",
-   "source": "SpaceX USSF-494 mission page & Orbit Launches (checked 28 Dec 2026)",
-   "url": "https://www.spacex.com/launches/ussf494",
-   "topics": [
-    "Falcon 9"
-   ]
-  },
-  {
    "id": "starship-florida",
    "date": "2027-01-01",
    "dateLabel": "January 2027 (month only; CADENA slide lists NET 27 Jan)",
@@ -186,6 +173,19 @@
    ]
   },
   {
+   "id": "ussf494",
+   "date": "2027-01-03",
+   "dateLabel": "3 Jan 2027 (19:11–23:11 ET / 16:11–20:11 PT window)",
+   "type": "launch",
+   "title": "Falcon 9 — USSF-494",
+   "detail": "Vandenberg SFB (SLC-4E), droneship landing (Of Course I Still Love You). The 29 Dec 2026 attempt was scrubbed for poor weather (Spaceflight Now, 29 Dec 2026). SpaceX’s USSF-494 mission page now targets Sunday, 3 Jan 2027, with a four-hour window opening at 4:11 p.m. PT (7:11 p.m. ET; 4 Jan 00:11 UTC) and a backup on Monday, 4 Jan 2027 at 3:57 p.m. PT. 16th flight of the first-stage booster (B1097; previously Sentinel-6B, Twilight, NROL-172, Transporter-17, USSF-259, NROL-136, NROL-53, and eight Starlink missions). Subject to change.",
+   "source": "SpaceX USSF-494 mission page, checked 30 Dec 2026; Spaceflight Now, 29 Dec 2026 (weather scrub)",
+   "url": "https://www.spacex.com/launches/ussf494",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
    "id": "mesh144",
    "date": "2027-01-06",
    "type": "lockup",
@@ -195,6 +195,19 @@
    "url": "https://floatcap.app/stocks/SPCX",
    "topics": [
     "Lock-up"
+   ]
+  },
+  {
+   "id": "nrol159",
+   "date": "2027-01-12",
+   "dateLabel": "12 Jan 2027 (window opens 10:20 PT / 13:20 ET)",
+   "type": "launch",
+   "title": "Falcon 9 — NROL-159",
+   "detail": "Vandenberg SFB (SLC-4E), landing at Landing Zone 4. SpaceX’s NROL-159 mission page targets Tuesday, 12 Jan 2027, with a 30-minute window opening at 10:20 a.m. PT (1:20 p.m. ET; 18:20 UTC) and a backup on Wednesday, 13 Jan 2027 at 10:06 a.m. PT. The NRO also lists the launch for 12 Jan 2027 from SLC-4E. 22nd flight of the first-stage booster, which previously launched NROL-126, Transporter-12, SPHEREx, NROL-57, USSF-366, NROL-132, and 15 Starlink missions. Subject to change.",
+   "source": "SpaceX NROL-159 mission page and NRO launch page, checked 30 Dec 2026",
+   "url": "https://www.spacex.com/launches/nrol159",
+   "topics": [
+    "Falcon 9"
    ]
   },
   {
