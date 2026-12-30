@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T07:01:00Z",
+  "updated": "2026-12-30T16:05:04Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -23,6 +23,175 @@
     }
   },
   "items": [
+    {
+      "id": "media-cryptobriefing-anthropic-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T15:57:18Z",
+      "title": "SpaceX and Tesla employees lose access to Anthropic AI models, NYT reports",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/spacex-tesla-lose-anthropic-ai-access/",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Grok"
+      ],
+      "summary": "Crypto Briefing reported, citing The New York Times, that Anthropic cut off SpaceX and Tesla employees from its AI models after complaining that SpaceX staff used those models to help train Grok. SpaceX reportedly shut down an internal Grok-training project involving hundreds of employees, and the Times said engineers had collected at least 100,000 coding examples.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-circleid-lunarlink-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T15:43:00Z",
+      "title": "SpaceX Plans to Extend Starlink’s Reach to the Moon With Lunarlink",
+      "source": "CircleID",
+      "url": "https://circleid.com/posts/spacex-plans-to-extend-starlinks-reach-to-the-moon-with-lunarlink",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "CircleID reported that SpaceX asked the FCC to approve up to 605 Lunarlink satellites, with 288 in lunar orbit and 317 in the space between Earth and the Moon. Most of the network’s traffic would return to Earth through Starlink, and SpaceX is also seeking access to some radio frequencies reserved for U.S. federal use.",
+      "timeSource": "Google News RSS pubDate"
+    },
+    {
+      "id": "media-theregister-lunarlink-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T15:26:56Z",
+      "title": "SpaceX unveils plans to sling satellites at the the Moon",
+      "source": "The Register",
+      "url": "https://www.theregister.com/science/2026/12/30/spacex-unveils-plans-to-sling-satellites-at-the-the-moon/5318627",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "The Register reported that SpaceX has applied to build a 605-satellite Lunarlink network to provide communications around and on the Moon and back to Earth. The proposed system includes 288 lunar satellites, relay satellites and 48 satellites following elliptical orbits between Earth and the Moon.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-ibtimes-shares-ai-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T15:17:08Z",
+      "title": "SpaceX Stock Holds Near $154 as 4 Million More Children Get Free Shares and AI Now Outsells Its Rockets",
+      "source": "International Business Times Australia",
+      "url": "https://www.ibtimes.com.au/spacex-free-stock-children-ai-revenue-starship-recovery-1882421",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Starlink"
+      ],
+      "summary": "International Business Times Australia reported that SpaceX shares were nearly unchanged as about 4 million more children with Trump Accounts were scheduled to receive two free SpaceX shares each. It said AI accounted for $7.6 billion of SpaceX’s $14.6 billion in third-quarter revenue, ahead of both Starlink and rocket launches.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-yahoo-golden-rule-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T15:08:06Z",
+      "title": "Elon Musk's golden rule that he wants SpaceX, Tesla employees to follow",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/video/elon-musks-golden-rule-that-he-wants-spacex-tesla-employees-to-follow-150806293.html",
+      "snippet": "",
+      "topics": [
+        "Leadership"
+      ],
+      "summary": "Yahoo Finance highlighted Elon Musk’s advice that employees should work on whatever is limiting progress on a problem, regardless of their titles or academic credentials. The segment connected this approach to investors watching execution at both SpaceX and Tesla.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-nypost-russia-starlink-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T14:58:58Z",
+      "title": "Russia warned Elon Musk that SpaceX satellites could become targets over Ukraine’s use of Starlink: report",
+      "source": "New York Post",
+      "url": "https://nypost.com/2026/12/30/business/russia-warned-elon-musk-that-spacex-satellites-could-become-targets-over-ukraines-use-of-starlink-report/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "The New York Post reported, citing The Wall Street Journal, that senior Kremlin officials privately warned Elon Musk in late summer that Russia could target Starlink satellites if Ukraine continued using SpaceX technology for drone strikes. Kremlin spokesman Dmitry Peskov denied that Vladimir Putin had threatened the satellites or pressured Musk to restrict Ukraine’s access.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-247wallst-ai-revenue-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T13:07:57Z",
+      "title": "SpaceX Now Makes More From AI Than From Rockets and Starlink Combined",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/30/spacex-now-makes-more-from-ai-than-from-rockets-and-starlink-combined/",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Earnings"
+      ],
+      "summary": "24/7 Wall St. reported that SpaceX’s AI segment generated $7.6 billion, or 52% of revenue, more than its rocket and connectivity businesses combined. Starlink remained much more profitable, with $2.367 billion in operating income compared with $431 million for the AI segment.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-yahoo-ipo-2027-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T13:01:00Z",
+      "title": "2026's Mega IPOs - SpaceX & Anthropic: The Better Pick for 2027?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/markets/stocks/articles/2026s-mega-ipos-spacex-anthropic-130100658.html",
+      "snippet": "",
+      "topics": [
+        "IPO",
+        "Earnings"
+      ],
+      "summary": "A Yahoo Finance article concluded that SpaceX is a better investment pick for 2027 than Anthropic, citing SpaceX’s growth momentum and upside potential. It noted that SpaceX combines space technology, satellite communications and AI, while warning that infrastructure spending and other costs could weigh on near-term profitability.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-toi-india-licence-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T10:52:00Z",
+      "title": "Elon Musk's Starlink gets India licence, but customers will have to wait for satellite internet",
+      "source": "The Times of India",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/elon-musks-starlink-gets-india-licence-but-customers-will-have-to-wait-for-satellite-internet/articleshow/137167653.cms",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "The Times of India reported that the Indian government confirmed it had granted Starlink a satellite internet licence, along with licences for Reliance Jio’s satellite communications arm and OneWeb. The companies still cannot begin commercial service until they receive spectrum allocations and meet the remaining licensing conditions.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-techcabal-nigeria-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T09:37:26Z",
+      "title": "How Starlink overtook Spectranet in Nigeria’s ISP race",
+      "source": "TechCabal",
+      "url": "https://techcabal.com/2026/12/30/ncc-data-starlink-tops-nigeria-isp-market/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "TechCabal reported that Starlink became Nigeria’s largest internet service provider in the third quarter of 2026, with 108,072 active subscribers according to the Nigerian Communications Commission. It overtook Spectranet, which had 83,615 subscribers, after growing from 11,207 subscribers in the same quarter three years earlier.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-dcd-texas-gas-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T08:04:35Z",
+      "title": "Texas congressman challenges permitting process of SpaceX-linked gas plant",
+      "source": "Data Center Dynamics",
+      "url": "https://www.datacenterdynamics.com/en/news/texas-congressman-challenges-permitting-process-of-spacex-linked-gas-plant/",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Data Center Dynamics reported that U.S. Representative Greg Casar questioned Texas regulators about permits for up to 129 gas-fired power turbines linked to SpaceX and about separate permits for SpaceX’s planned data center campus in Cameron County. The proposed turbine project has not been formally approved, although the Texas Commission on Environmental Quality recommended granting the permit.",
+      "timeSource": "Google News RSS pubDate"
+    },
     {
       "id": "media-tipranks-20261230",
       "type": "media",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:01:00+01:00",
+  "updated": "2026-12-30T17:05:04+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,177 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2138304895585329153",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T16:03:09.000Z",
+      "text": "@cb_doge No, we now have over 1.2M Blackwells, of which 1M are GB300s, operational",
+      "summary": "In reply to a post ranking SpaceXSI’s Colossus 2 as the world’s most powerful AI data center, Elon Musk said they now have more than 1.2 million Blackwell GPUs operational. He said one million of those are GB300 GPUs.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 72,
+        "reposts": 12,
+        "replies": 9,
+        "quotes": 4,
+        "bookmarks": 5,
+        "impressions": 12127
+      },
+      "url": "https://x.com/elonmusk/status/2138304895585329153"
+    },
+    {
+      "id": "2138278117290430790",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T14:16:45.000Z",
+      "text": "@TheCaptainEli Exactly",
+      "summary": "Elon Musk agreed with a post arguing that SpaceX and Tesla should judge people by their results rather than their degrees. The post cited Starship’s return from orbit as an example of research producing useful results.",
+      "topics": [
+        "Starship",
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1608,
+        "reposts": 87,
+        "replies": 112,
+        "quotes": 6,
+        "bookmarks": 20,
+        "impressions": 45623
+      },
+      "url": "https://x.com/elonmusk/status/2138278117290430790"
+    },
+    {
+      "id": "2138277535976931511",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T14:14:26.000Z",
+      "text": "@XFreeze We will probably move that up to ~300kW of solar per satellite, maybe 400kW, for reasons that will become obvious in a few weeks",
+      "summary": "Elon Musk said SpaceX will probably increase the solar power of each Starmind satellite to about 300 kW, or possibly 400 kW. He added that the reasons for the change would become obvious in a few weeks.",
+      "topics": [
+        "AI compute",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3603,
+        "reposts": 271,
+        "replies": 175,
+        "quotes": 59,
+        "bookmarks": 191,
+        "impressions": 118978
+      },
+      "url": "https://x.com/elonmusk/status/2138277535976931511"
+    },
+    {
+      "id": "2138273497876992208",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T13:58:23.000Z",
+      "text": "1. They are not labs, they are literally for-profit corporations. Where did this bullshit “lab” term come from? SpaceX and Tesla have actual labs, they do not. \n\n2. The first thing many people from those corporations do is tell you they’re a “researcher/scientist” to distinguish themselves from mere engineers, even when their so-called “research” simply consists of trying to copy an algorithm from a competitor. \n\nExtremely pretentious.",
+      "summary": "Elon Musk criticized the use of the word “lab” for for-profit AI companies, saying that SpaceX and Tesla have actual laboratories and those companies do not. He also criticized the distinction between researchers and engineers as pretentious.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 11676,
+        "reposts": 854,
+        "replies": 432,
+        "quotes": 86,
+        "bookmarks": 502,
+        "impressions": 254118
+      },
+      "url": "https://x.com/elonmusk/status/2138273497876992208"
+    },
+    {
+      "id": "2138187251700122054",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T08:15:41.000Z",
+      "text": "RT @PTrubey: Internet chaos in Aspen, saved by Starlink.\n\n90% of Aspen uses Comcast/Xfinity for Internet, and yesterday afternoon, a fiber…",
+      "summary": "Elon Musk reposted an account of a fiber outage in Aspen that disrupted internet and Verizon wireless service, affecting restaurants’ reservations and payments. According to the post, a resident used a Starlink terminal to restore connectivity at one restaurant, whose owners are now ordering their own Starlink backup.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 302,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 615936
+      },
+      "url": "https://x.com/elonmusk/status/2138187251700122054"
+    },
+    {
+      "id": "2138186478434066612",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T08:12:36.000Z",
+      "text": "@tetsuoai Will add you to the beta program",
+      "summary": "Elon Musk told a user that he would add them to the beta program. The user had said they built a first-person shooter in under an hour using Grok 4.5 in Grok Build and expressed excitement about Grok 4.8.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 9369,
+        "reposts": 230,
+        "replies": 588,
+        "quotes": 53,
+        "bookmarks": 189,
+        "impressions": 369298
+      },
+      "url": "https://x.com/elonmusk/status/2138186478434066612"
+    },
+    {
+      "id": "2138184881683489250",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T08:06:16.000Z",
+      "text": "RT @cb_doge: SpaceXSI President Michael Nicolls on Starlink’s plans to connect the Moon and Mars:\n\n“Our ambition extends beyond Earth. Our…",
+      "summary": "Elon Musk reposted comments from SpaceXSI President Michael Nicolls about using Starlink technology to connect the Moon and Mars. Nicolls described plans for a lunar constellation using high-bandwidth laser links, followed by a connection to Mars.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 272,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 540045
+      },
+      "url": "https://x.com/elonmusk/status/2138184881683489250"
+    },
+    {
+      "id": "2138183686206173687",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T08:01:30.000Z",
+      "text": "Yeah, I obviously work with hundreds of PhDs every week. And, if the Internet hadn’t come along when it did, I might have completed grad studies at Stanford. Not that I think an institution giving you a piece of paper is what matters, but rather discovering something of use to the world certainly does. \n\nSpaceX and Tesla do an incredible amount of research. \n\nIf you added up all the research done in every aerospace academic lab on Earth, it would be less relevant to the future than the research SpaceX does. Starship now being the first ever fully recovered orbital rocket is the culmination of that work. \n\nWhat I do object to is any system that establishes a lords and peasants class structure, such as dividing companies into researchers and engineers. You should work on whatever the limiting factor is, which is sometimes a diverging exploration of novel ideas problem and sometimes (mostly) a converging make it actually work problem.",
+      "summary": "Elon Musk said SpaceX and Tesla conduct extensive research and described Starship as the first fully recovered orbital rocket. He objected to separating researchers from engineers, arguing that everyone should work on whatever problem is limiting progress.",
+      "topics": [
+        "Starship",
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 38731,
+        "reposts": 3173,
+        "replies": 1175,
+        "quotes": 398,
+        "bookmarks": 4996,
+        "impressions": 2373766
+      },
+      "url": "https://x.com/elonmusk/status/2138183686206173687"
+    },
     {
       "id": "2138151048770715883",
       "username": "elonmusk",
