@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-29T16:04:42Z",
+  "updated": "2026-12-30T07:01:00Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
-      "updated": "2026-12-24T17:00:48+01:00"
+      "updated": "2026-12-30T08:01:00+01:00"
     },
     "media": {
       "label": "Google News RSS (SpaceX OR Starlink OR SPCX, 14 days)",
@@ -23,6 +23,161 @@
     }
   },
   "items": [
+    {
+      "id": "media-tipranks-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T05:50:22Z",
+      "title": "SPCX, GOOGL, META, ANT: Why Big Tech and AI Stocks Face More Regulatory Scrutiny Ahead of February Hearing",
+      "source": "TipRanks",
+      "url": "https://www.tipranks.com/news/spcx-googl-meta-ant-why-big-tech-and-ai-stocks-face-more-regulatory-scrutiny-ahead-of-february-hearing",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "TipRanks reported that Elon Musk and the CEOs of Alphabet, Meta, OpenAI and Anthropic are set to testify before the U.S. Congress on February 9, 2027, about artificial intelligence. Senator Bernie Sanders has also invited the same executives and Microsoft’s CEO to a separate Senate hearing with no date yet set."
+    },
+    {
+      "id": "media-newatlas-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T05:25:57Z",
+      "title": "SpaceX pursues 605-satellite Lunarlink system to link Earth and the Moon",
+      "source": "New Atlas",
+      "url": "https://newatlas.com/space-systems/spacex-lunarlink-605-satellite-system-fcc-application/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "New Atlas reported that SpaceX has applied to the FCC for Lunarlink, a 605-satellite network that would provide communications, navigation and timing services around the Moon. The application is still pending and does not give launch dates, costs or a deployment timeline."
+    },
+    {
+      "id": "media-benzinga-senator-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T05:05:00Z",
+      "title": "Senator Warns Elon Musk Over Starlink Ukraine Controversy - SpaceX (NASDAQ:SPCX)",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/politics/26/12/64496401/senator-warns-elon-musk-answer-spacex-starlink-ukraine-controversy",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Leadership"
+      ],
+      "summary": "Benzinga reported that Senator Ruben Gallego warned Elon Musk to be ready to answer questions about Starlink’s restrictions in Ukraine, pointing to his membership on the Senate Foreign Relations Committee. The dispute concerns SpaceX limiting Starlink speeds after discovering unauthorized use of its service by drones."
+    },
+    {
+      "id": "media-thestreet-amazon-20261230",
+      "type": "media",
+      "date": "2026-12-30",
+      "datetime": "2026-12-30T02:03:00Z",
+      "title": "Amazon sends a surprising signal to SpaceX stock investors",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/technology/amazon-leo-falls-behind-spacex-starlink",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "TheStreet reported that Amazon’s satellite internet service ends the year with about 450 satellites in orbit, compared with more than 11,000 active Starlink satellites, because Amazon cannot secure enough rocket launches. SpaceX builds and flies its own rockets, and Amazon has booked 13 Falcon 9 flights from its competitor."
+    },
+    {
+      "id": "media-colombiaone-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T23:00:00Z",
+      "title": "Colombia Prepares Permit for Starlink to Test Next-Generation Antennas",
+      "source": "Colombia One",
+      "url": "https://colombiaone.com/2026/12/29/colombia-prepares-permit-for-starlink-to-test-next-generation-antennas/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "ColombiaOne reported that Colombia’s communications ministry is preparing a permit that would let Starlink test next-generation V3 ground stations for one year in the country. The resolution has not yet been issued, so the tests have no start date."
+    },
+    {
+      "id": "media-thestreet-trump-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T22:03:00Z",
+      "title": "Elon Musk sends Trump Account parents a $310 SpaceX message",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/investing/elon-musk-sends-trump-account-parents-a-310-spacex-message",
+      "snippet": "",
+      "topics": [
+        "Leadership"
+      ],
+      "summary": "TheStreet reported that Elon Musk promised two SpaceX shares to every child whose Trump Account was claimed after the first distribution, which covered accounts claimed by December 17. SpaceX has not announced an official date for the next transfer."
+    },
+    {
+      "id": "media-benzinga-aisat-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T22:00:00Z",
+      "title": "EXCLUSIVE: Musk's 1 Million AI Satellites Could Outnumber the Stars in the Night Sky",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64494994/spacex-ai-satellites-night-sky",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Benzinga reported on a simulation by Pedro Pallotta, CEO of Space Orbit, suggesting that SpaceX’s proposed million AI satellites could far outnumber the stars visible in the night sky. The simulation has not been peer reviewed, and SpaceX has told regulators it is testing ways to make the satellites less visible."
+    },
+    {
+      "id": "pr-nrol159",
+      "type": "press",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T21:01:39Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX NROL-159 mission page",
+      "title": "NROL-159 mission",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/nrol159",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "SpaceX is targeting Tuesday, January 12, 2027, for a Falcon 9 launch of the NROL-159 mission from Vandenberg Space Force Base, with a backup opportunity on January 13. The booster will be making its 22nd flight and is planned to land back at Vandenberg."
+    },
+    {
+      "id": "media-techcrunch-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T19:44:30Z",
+      "title": "SpaceX made Future Ventures’ investors a lot of money. Now they want more.",
+      "source": "TechCrunch",
+      "url": "https://techcrunch.com/2026/12/29/spacex-made-future-ventures-investors-a-lot-of-money-now-they-want-more/",
+      "snippet": "",
+      "topics": [
+        "IPO"
+      ],
+      "summary": "TechCrunch reported that Future Ventures, the venture firm of SpaceX director Steve Jurvetson and Maryanna Saenko, closed its fifth fund with $275 million in commitments. Most of the firm’s returns have come from SpaceX, including through xAI, although some of that holding remains subject to restrictions on selling."
+    },
+    {
+      "id": "media-spaceflightnow-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T17:56:06Z",
+      "title": "Poor weather scrubs SpaceX Falcon 9 launch of data satellites for U.S. Space Force",
+      "source": "Spaceflight Now",
+      "url": "https://spaceflightnow.com/2026/12/29/live-coverage-spacex-falcon-9-to-launch-data-satellite-for-u-s-space-force/",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Spaceflight Now reported that SpaceX called off its December 29 Falcon 9 launch of the U.S. Space Force’s USSF-494 mission because of poor weather. The launch of military data satellites from Vandenberg is now planned for January 4, 2027, at 02:20 CET."
+    },
+    {
+      "id": "media-hill-trump-20261229",
+      "type": "media",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T17:02:35Z",
+      "title": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed",
+      "source": "The Hill",
+      "url": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/",
+      "snippet": "",
+      "topics": [
+        "Leadership"
+      ],
+      "summary": "The Hill reported that U.S. Treasury Secretary Scott Bessent said parents had claimed an additional 4 million Trump Accounts, following the SpaceX share gifts pledged by Elon Musk and SpaceX. Bessent said the first round of shares had been deposited into more than nine million claimed accounts."
+    },
     {
       "id": "media-teslanorth-nvidia-pricing-20261229",
       "type": "media",

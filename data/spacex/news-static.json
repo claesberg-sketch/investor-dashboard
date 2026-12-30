@@ -1,6 +1,20 @@
 {
-  "updated": "2026-12-24T17:00:48+01:00",
+  "updated": "2026-12-30T08:01:00+01:00",
   "items": [
+    {
+      "id": "pr-nrol159",
+      "type": "press",
+      "date": "2026-12-29",
+      "datetime": "2026-12-29T21:01:39Z",
+      "timeSource": "Google News RSS pubDate for the official SpaceX NROL-159 mission page",
+      "title": "NROL-159 mission",
+      "source": "SpaceX",
+      "url": "https://www.spacex.com/launches/nrol159",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "SpaceX is targeting Tuesday, January 12, 2027, for a Falcon 9 launch of the NROL-159 mission from Vandenberg Space Force Base, with a backup opportunity on January 13. The booster will be making its 22nd flight and is planned to land back at Vandenberg."
+    },
     {
       "id": "pr-starshield-starlink-ukraine",
       "type": "press",

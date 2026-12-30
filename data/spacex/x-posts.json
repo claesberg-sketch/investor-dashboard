@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T17:04:42+01:00",
+  "updated": "2026-12-30T08:01:00+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,217 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2138151048770715883",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T05:51:49.000Z",
+      "text": "RT @EllieSelden: Had Grok Bot call my dentist to book a cleaning. The receptionist's first question: \"Can she call herself?\"\n\nThey wouldn't…",
+      "summary": "Elon Musk reposted Ellie Selden’s account of having Grok Bot call her dentist to book a cleaning. According to her post, the dental office texted a time after receiving her preferences, leaving her only to confirm the appointment.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 92,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 413883
+      },
+      "url": "https://x.com/elonmusk/status/2138151048770715883"
+    },
+    {
+      "id": "2138150684411539889",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T05:50:22.000Z",
+      "text": "@BJolly10 Cool",
+      "summary": "Elon Musk replied “Cool” to @BJolly10’s report that Grok Bot had handled an entire payroll for 90 employees worth $220,000. The user said Grok Bot made no mistakes on its first pass and saved the accounting manager around six hours.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 899,
+        "reposts": 63,
+        "replies": 158,
+        "quotes": 9,
+        "bookmarks": 18,
+        "impressions": 33769
+      },
+      "url": "https://x.com/elonmusk/status/2138150684411539889"
+    },
+    {
+      "id": "2138150672457695619",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T05:50:19.000Z",
+      "text": "RT @BJolly10: Grok Bot did our entire payroll yesterday. 90 employees and $220k. It did it all and gave our accounting manager a report to…",
+      "summary": "Elon Musk reposted @BJolly10’s claim that Grok Bot completed the payroll for 90 employees, totaling $220,000, and prepared a report for the accounting manager to review. The user said the first pass contained no mistakes and saved around six hours of work.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 198,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 342465
+      },
+      "url": "https://x.com/elonmusk/status/2138150672457695619"
+    },
+    {
+      "id": "2138107648109347117",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-30T02:59:22.000Z",
+      "text": "@leerob When?",
+      "summary": "Brian Wang asked @leerob when Grok 4.8 would become available to users. @leerob had written that he was extremely impressed with the model during internal testing and was looking forward to releasing it.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4,
+        "reposts": 0,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 274
+      },
+      "url": "https://x.com/nextbigfuture/status/2138107648109347117"
+    },
+    {
+      "id": "2138088310027563104",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T01:42:31.000Z",
+      "text": "Join us! https://t.co/msxxBYCY95",
+      "summary": "Elon Musk invited people to join SpaceX’s AI team by quoting a new employee’s post. The employee said they are working on a new C++ training stack, covering everything from CUDA kernels to cluster networking.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8156,
+        "reposts": 703,
+        "replies": 1277,
+        "quotes": 77,
+        "bookmarks": 540,
+        "impressions": 2097244
+      },
+      "url": "https://x.com/elonmusk/status/2138088310027563104"
+    },
+    {
+      "id": "2138083169459122551",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-30T01:22:05.000Z",
+      "text": "605 SpaceX Lunar Communication and positioning and imaging satellites.\nLunarlink to support a moon city, mining and construction on the moon for more AI in space . $SPCX https://t.co/tnt6jDpxLy",
+      "summary": "Brian Wang posted about SpaceX’s 605 proposed Lunarlink satellites for communication, positioning and imaging on the Moon. He linked the network to supporting a lunar city and to mining and construction that would enable more AI in space.",
+      "topics": [
+        "Starlink",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 26,
+        "reposts": 3,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 1813
+      },
+      "url": "https://x.com/nextbigfuture/status/2138083169459122551"
+    },
+    {
+      "id": "2138066830485000605",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-30T00:17:10.000Z",
+      "text": "$SPCX connecting spaceships and monoliths around the moon and on the moon. https://t.co/HK2V66uFnn https://t.co/eHj4HIcYcE",
+      "summary": "Brian Wang commented that SpaceX’s Lunarlink would connect spacecraft and objects around and on the Moon. He quoted SpaceX’s announcement of the network, which is intended to connect future lunar explorers and settlements.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 76,
+        "reposts": 6,
+        "replies": 6,
+        "quotes": 0,
+        "bookmarks": 1,
+        "impressions": 2560
+      },
+      "url": "https://x.com/nextbigfuture/status/2138066830485000605"
+    },
+    {
+      "id": "2138061014746997185",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T23:54:03.000Z",
+      "text": "Important to have Internet &amp; GPS for the Moon civilization! https://t.co/pCAtfAlShO",
+      "summary": "Elon Musk said a Moon civilization will need internet access and GPS-style positioning. He quoted an analysis of SpaceX’s FCC filing for Lunarlink that reconstructed the proposed satellite orbits.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 20481,
+        "reposts": 2186,
+        "replies": 1971,
+        "quotes": 300,
+        "bookmarks": 1224,
+        "impressions": 1754304
+      },
+      "url": "https://x.com/elonmusk/status/2138061014746997185"
+    },
+    {
+      "id": "2137967586050797784",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-29T17:42:48.000Z",
+      "text": "RT @paveliakovenko: We are hiring!\n\nIn my humble opinion, @spacexai is the best place in the world if you’re a hardcore engineer and want t…",
+      "summary": "Elon Musk reposted a hiring announcement from @paveliakovenko for @spacexai. The post encouraged experienced engineers to join its superintelligence development team, highlighting the team and its large supercomputers.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 312,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 663480
+      },
+      "url": "https://x.com/elonmusk/status/2137967586050797784"
+    },
+    {
+      "id": "2137959810251575752",
+      "username": "Starlink",
+      "name": "Starlink",
+      "created_at": "2026-12-29T17:11:54.000Z",
+      "text": "RT @SpaceX: Humanity is ready to establish a permanent presence on the Moon, and we’re developing Lunarlink to connect with future explorer…",
+      "summary": "Starlink reposted SpaceX’s announcement of Lunarlink, a planned communications network connecting Earth and the Moon. Built on Starlink technology, it is intended to provide high-speed connectivity on the lunar surface and in the space between Earth and the Moon.",
+      "topics": [
+        "Starlink"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 3214,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 11155
+      },
+      "url": "https://x.com/Starlink/status/2137959810251575752"
+    },
     {
       "id": "2137941292189372851",
       "username": "SpaceX",
