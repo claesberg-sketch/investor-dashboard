@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T07:07:13Z",
+  "updated": "2026-12-31T16:15:41Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -23,6 +23,163 @@
     }
   },
   "items": [
+    {
+      "id": "media-sa-anthropic-slides-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T16:02:46Z",
+      "title": "Anthropic slides as SpaceX controversy lingers, Amodei's comments weigh on sentiment (ANT)",
+      "source": "Seeking Alpha",
+      "url": "https://www.msn.com/en-us/news/other/anthropic-slides-as-spacex-controversy-lingers-amodeis-comments-weigh-on-sentiment/ar-AA2kHnvl",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "Seeking Alpha reported that Anthropic shares fell nearly 6% on December 31 as its dispute with SpaceX over alleged use of Claude to train Grok continued into a second day. The article also said investor concerns grew after Anthropic CEO Dario Amodei put AI security ahead of faster model development.",
+      "timeSource": "Google News RSS pubDate; confirmed by MSN republication"
+    },
+    {
+      "id": "media-briefs-musk-2026-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:52:00Z",
+      "title": "Elon Musk's Volatile 2026: SpaceX IPO, Trillionaire Peak and a $600B Drop",
+      "source": "Briefs Finance",
+      "url": "https://www.briefs.co/news/elon-musk-s-volatile-2026-spacex-ipo-trillionaire-peak-and-a/",
+      "snippet": "",
+      "topics": [
+        "IPO"
+      ],
+      "summary": "Briefs Finance reported that Elon Musk ended 2026 with a net worth of $943.2 billion, an increase of $323.8 billion over the year. His wealth peaked at $1.33 trillion on June 16 following SpaceX’s IPO and then fell by more than $600 billion over the next 45 days.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-yahoo-anthropic-grok5-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:51:17Z",
+      "title": "Anthropic stock sinks as CEO prioritizes security and Musk releases Grok 5 beta",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/article/anthropic-stock-sinks-as-ceo-prioritizes-security-and-musk-releases-grok-5-beta-155117857.html",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "Yahoo Finance reported that Anthropic shares fell roughly 6% in early trading after CEO Dario Amodei said the company would devote more researchers to security in January, even if that slows model development. It also noted that Elon Musk had opened the Grok 5 beta to selected users without disclosing benchmark scores or a date for a wider release.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-shattered-canada-falcon9-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:42:58Z",
+      "title": "Canada Flew 27 Satellites on Falcon 9, Now Winding Down",
+      "source": "shattered.io",
+      "url": "https://shattered.io/canada-27-satellites-spacex-falcon-9-winding-down-dec-31/",
+      "snippet": "",
+      "topics": [
+        "Launch",
+        "Starship"
+      ],
+      "summary": "Shattered reported, citing Quartz, that all 27 Canadian satellites that reached orbit in 2026 launched on SpaceX Falcon 9 rockets. Canada therefore depends on a rocket that Elon Musk has said SpaceX is winding down as it shifts toward Starship, although SpaceX has not given a date for ending Falcon 9 flights.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-teslanorth-starmind-solar-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:35:52Z",
+      "title": "SpaceX Starmind Satellites Could Get 300 kW of Solar",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2026/12/31/spacex-starmind-300-kw-solar-musk/",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Starlink"
+      ],
+      "summary": "Tesla North reported that Elon Musk said SpaceX would probably give each Starmind AI satellite about 300 kW of solar power, or possibly 400 kW, twice or more the June design’s 150 kW. Musk did not explain the possible increase but said the reasons would become clear within a few weeks.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-thestreet-pallone-hearing-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:33:00Z",
+      "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
+      "source": "TheStreet",
+      "url": "https://www.thestreet.com/technology/spacex-anthropic-3-blunt-words-house-democrat",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "TheStreet reported that Democratic Representative Frank Pallone scheduled a February 9 House hearing with the chief executives of SpaceX, Anthropic and several other AI companies, calling for enforceable AI guardrails. The article noted that new AI restrictions could affect SpaceX’s Grok features and Anthropic’s demand for computing capacity leased from SpaceX.",
+      "timeSource": "Publisher article displayed time (Dec 31, 2026 10:33 AM EST)"
+    },
+    {
+      "id": "media-gurufocus-anthropic-cutoff-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T15:28:45Z",
+      "title": "Elon Musk Cuts Off Anthropic's AI at SpaceX and Tesla After Grok Training Dispute",
+      "source": "GuruFocus",
+      "url": "https://finance.yahoo.com/technology/ai/articles/elon-musk-cuts-off-anthropics-152845647.html",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "GuruFocus summarized a New York Times report that Elon Musk temporarily blocked SpaceX and Tesla employees from using Anthropic’s AI tools after Anthropic complained about alleged use of Claude to train Grok. Access was restored to Tesla employees within days, but Grok engineers reportedly remained barred, and Anthropic obtained rights to audit SpaceX’s use of its AI technology.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-military-pentagon-deal-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T14:45:31Z",
+      "title": "DoD Gave SpaceX $2.84B No-Bid Deal Days Before Naming Elon Musk to New War Panel",
+      "source": "Military.com",
+      "url": "https://www.military.com/dod-gave-spacex-2-84b-no-bid-deal-days-before-naming-elon-musk-to-new-war-panel",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Military.com reported that the Pentagon’s AI office signed a no-bid agreement with SpaceX on September 22, worth up to $2.84 billion if all options are exercised, eight days before Elon Musk was publicly named to co-lead a military study. Only $20 million has been committed so far, and the public records do not show what the Pentagon is buying or establish a link between the deal and Musk’s appointment.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-247wallst-google-exit-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T14:22:31Z",
+      "title": "Google Can Soon Walk Away From Its $920 Million-a-Month SpaceX Deal on 90 Days' Notice",
+      "source": "24/7 Wall St.",
+      "url": "https://247wallst.com/investing/2026/12/31/google-can-soon-walk-away-from-its-920-million-a-month-spacex-deal-on-90-days-notice/",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Earnings"
+      ],
+      "summary": "24/7 Wall St. reported that after December 31, 2026, either Google or SpaceX can end their $920 million monthly computing contract with 90 days’ notice. Nothing in SpaceX’s filing indicates that Google intends to leave, and only about $6 billion of Google’s roughly $30 billion commitment is locked in, according to the article.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-fool-starlink-explained-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T14:00:02Z",
+      "title": "Starlink, Explained: The Engine Behind SpaceX Stock",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/starlink-explained-the-engine-behind-spacex-stock/",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Earnings"
+      ],
+      "summary": "The Motley Fool described Starlink as SpaceX’s main current source of income and said Wall Street expects it to remain the only segment generating free cash flow until the AI segment does so in 2029. The article also noted that Starlink’s cash flow supports SpaceX’s credit rating and helps fund its AI investment.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
     {
       "id": "media-fool-customer-concentration-20261231",
       "type": "media",
