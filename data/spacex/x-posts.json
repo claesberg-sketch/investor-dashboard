@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T17:05:04+01:00",
+  "updated": "2026-12-31T08:07:13+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,349 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2138523654501683429",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T06:32:25.000Z",
+      "text": "It’s that good https://t.co/J1GykSPcVx",
+      "summary": "Elon Musk endorsed a user’s account of Grok Bot diagnosing a long-running home internet problem as packet loss from a faulty Verizon Fios box. The user said the bot called Verizon and booked an appointment, after which a technician replaced the box for free.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 1767,
+        "reposts": 196,
+        "replies": 401,
+        "quotes": 30,
+        "bookmarks": 98,
+        "impressions": 505086
+      },
+      "url": "https://x.com/elonmusk/status/2138523654501683429"
+    },
+    {
+      "id": "2138512981260718579",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T05:50:01.000Z",
+      "text": "@MTSmkts Mueller is legit",
+      "summary": "Elon Musk responded that Tom Mueller is legitimate, replying to a post quoting SpaceX’s first employee about its Starship factory. According to the quoted remarks, SpaceX is building a Starship about every six days, while booster production is somewhat slower.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 1526,
+        "reposts": 81,
+        "replies": 156,
+        "quotes": 11,
+        "bookmarks": 20,
+        "impressions": 43037
+      },
+      "url": "https://x.com/elonmusk/status/2138512981260718579"
+    },
+    {
+      "id": "2138502400084521124",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T05:07:58.000Z",
+      "text": "RT @firesidealpha: David Friedberg says Elon Musk took SpaceX from near bankruptcy to possibly the most important organization in human his…",
+      "summary": "Elon Musk reposted remarks by David Friedberg praising Musk for persisting after SpaceX’s first three rocket flights failed and the company was close to bankruptcy. Friedberg said the fourth flight reached orbit and described SpaceX as possibly the most important organization in human history.",
+      "topics": [
+        "Starship",
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 176,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 376575
+      },
+      "url": "https://x.com/elonmusk/status/2138502400084521124"
+    },
+    {
+      "id": "2138489843030339943",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T04:18:04.000Z",
+      "text": "RT @KatieMiller: 15 million American children now own two shares of a company that has fully recovered an orbital rocket.  https://t.co/hTC…",
+      "summary": "Elon Musk reposted a statement by Katie Miller about the distribution of shares to American children. Miller wrote that 15 million children now each own two shares in a company that has fully recovered an orbital rocket.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 547,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 424239
+      },
+      "url": "https://x.com/elonmusk/status/2138489843030339943"
+    },
+    {
+      "id": "2138485316973375496",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T04:00:05.000Z",
+      "text": "@ArthurMacwaters SpaceX will build a civilization on the Moon",
+      "summary": "Elon Musk said SpaceX will build a civilization on the Moon. He was replying to a post that shared a New York Times headline saying critics blame SpaceX for the United States losing the race to return to the Moon.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 10889,
+        "reposts": 811,
+        "replies": 1016,
+        "quotes": 170,
+        "bookmarks": 213,
+        "impressions": 170534
+      },
+      "url": "https://x.com/elonmusk/status/2138485316973375496"
+    },
+    {
+      "id": "2138485147838107998",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T03:59:25.000Z",
+      "text": "RT @TrumpAccounts: Two shares of SpaceX stock from @elonmusk and @SpaceX have been deposited into an additional nearly 5 million Trump Acco…",
+      "summary": "Elon Musk reposted an announcement from Trump Accounts that two SpaceX shares each, from Musk and SpaceX, had been deposited into nearly five million additional accounts. The announcement urged families to claim their children’s accounts, saying additional accounts remain eligible once claimed.",
+      "topics": [
+        "Leadership"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 0,
+        "reposts": 922,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 365409
+      },
+      "url": "https://x.com/elonmusk/status/2138485147838107998"
+    },
+    {
+      "id": "2138480212983603428",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T03:39:48.000Z",
+      "text": "RT @hamilchin: I (and a few other members of our excellent team) were personally responsible for making sure our data was clean from other…",
+      "summary": "Elon Musk reposted a team member saying they helped keep supervised fine-tuning data free of traces from other AI models without affecting performance. The author called version 4.8 an incredibly strong model, citing its independence from other labs as a possible advantage.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 135,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 369370
+      },
+      "url": "https://x.com/elonmusk/status/2138480212983603428"
+    },
+    {
+      "id": "2138475914967330927",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T03:22:43.000Z",
+      "text": "Most people still don’t realize that Grok @Bot can both save and earn you money. \n\nA friend of mine had Bot call him to cancel a gym membership to see what it was like and Bot was relentless 😂 https://t.co/CX9CqSlZFB",
+      "summary": "Elon Musk said most people still do not realize that Grok Bot can both save and earn money, and joked about the bot’s persistence in cancelling a friend’s gym membership. He quoted a user whose bot negotiated a reduction in his mother’s internet bill, saving her $540 a year.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 8686,
+        "reposts": 754,
+        "replies": 1167,
+        "quotes": 126,
+        "bookmarks": 1784,
+        "impressions": 1499355
+      },
+      "url": "https://x.com/elonmusk/status/2138475914967330927"
+    },
+    {
+      "id": "2138459292634325224",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-31T02:16:40.000Z",
+      "text": "spacex is making a starship every six days how at the end of 2026. This is on pace for over 50 in 2027. https://t.co/TW4rdE93le",
+      "summary": "Brian Wang wrote that SpaceX is making a Starship every six days at the end of 2026 and estimated this puts production on pace for more than 50 Starships in 2027. He quoted a post citing SpaceX’s first employee, Tom Mueller, describing the company’s Starship factory.",
+      "topics": [
+        "Starship"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 95,
+        "reposts": 5,
+        "replies": 4,
+        "quotes": 0,
+        "bookmarks": 12,
+        "impressions": 3377
+      },
+      "url": "https://x.com/nextbigfuture/status/2138459292634325224"
+    },
+    {
+      "id": "2138443824649367910",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-31T01:15:12.000Z",
+      "text": "The next SpaceXAI model was called Grok 4.8 but now it will be called Grok 5 instead $SPCX https://t.co/ha2cTEy5B3",
+      "summary": "Brian Wang wrote that the next SpaceXAI model, previously called Grok 4.8, will instead be called Grok 5. He quoted Elon Musk’s announcement that a selected group of users now has access to the Grok 5 beta.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 98,
+        "reposts": 4,
+        "replies": 5,
+        "quotes": 0,
+        "bookmarks": 3,
+        "impressions": 2937
+      },
+      "url": "https://x.com/nextbigfuture/status/2138443824649367910"
+    },
+    {
+      "id": "2138440381725319215",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-31T01:01:31.000Z",
+      "text": "The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchmarks and keeps getting better. \n\nMakes sense to call it Grok 5. \n\nWe have opened up usage of Grok 5 beta to a select number of users for feedback on what rough edges still need to be addressed.",
+      "summary": "Elon Musk said the new Grok model is exceeding all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks, making the name Grok 5 appropriate. He added that a select number of users can now use the beta to give feedback on issues that still need fixing.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 48472,
+        "reposts": 3553,
+        "replies": 5195,
+        "quotes": 2176,
+        "bookmarks": 2856,
+        "impressions": 3347857
+      },
+      "url": "https://x.com/elonmusk/status/2138440381725319215"
+    },
+    {
+      "id": "2138427176332800340",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-31T00:09:03.000Z",
+      "text": "SpaceX’s first-generation Starmind satellite is now designed with\n\n• 350 kW average power for computing (300-400KW)\n• Up to 400 kW peak power\n• High-speed laser connectivity through Starlink\n\nNow look at what happens when you scale that design to 1 MILLION satellites\n\n• 10,000 satellites →3.5 GW\n• 100,000 satellites → 35 GW\n• 500,000 satellites → 175 GW\n• 1 million satellites → 350 GW\n\nAt that scale, Starmind would consume 3066 TWh of electricity annually for computing alone. This would be more energy than any country other than China and the USA.\n\nThat’s roughly 7.4 TIMES the electricity consumed by ALL the data centers on Earth combined in 2024",
+      "summary": "Brian Wang wrote that SpaceX’s first-generation Starmind satellite is now designed for an average of 350 kW of computing power, up to 400 kW at peak, and high-speed laser connections through Starlink. He estimated that one million such satellites would provide 350 GW and use 3,066 TWh of electricity annually for computing.",
+      "topics": [
+        "AI compute",
+        "Starlink"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 158,
+        "reposts": 22,
+        "replies": 6,
+        "quotes": 1,
+        "bookmarks": 14,
+        "impressions": 5002
+      },
+      "url": "https://x.com/nextbigfuture/status/2138427176332800340"
+    },
+    {
+      "id": "2138425346131366122",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-31T00:01:47.000Z",
+      "text": "$SPCX starmind AI satellites will have 300-400 Kilowatts of power each. This is is more than the original plans and designs to have 175-250 kilowatts of power. This would mean 1 million FCC approved satellites would have about 400 gigawatts of power. https://t.co/sTGcRYoYwR",
+      "summary": "Brian Wang wrote that Starmind AI satellites will have 300 to 400 kW of power each, up from original plans for 175 to 250 kW. He calculated that one million satellites approved by the FCC would amount to about 400 GW of power.",
+      "topics": [
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 31,
+        "reposts": 4,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 2,
+        "impressions": 1769
+      },
+      "url": "https://x.com/nextbigfuture/status/2138425346131366122"
+    },
+    {
+      "id": "2138383700958064700",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T21:16:18.000Z",
+      "text": "RT @GavinSBaker: Important context for the @nytimes article about SpaceX and Claude: the Claude tokens constituted circa 0.0001% of Grok’s…",
+      "summary": "Elon Musk reposted Gavin Baker’s claim that Claude tokens made up approximately 0.0001% of Grok’s training data. Baker described this share as immaterial and disputed the New York Times article’s account concerning SpaceX and Anthropic.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 363,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 547785
+      },
+      "url": "https://x.com/elonmusk/status/2138383700958064700"
+    },
+    {
+      "id": "2138321536889037101",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T17:09:17.000Z",
+      "text": "RT @XFreeze: You can now run an entire ad campaign on 𝕏 simply by telling Grok Bot what you want in plain English\n\nJust share your website…",
+      "summary": "Elon Musk reposted a description of how users can ask Grok Bot in plain English to create an advertising campaign on X. The post said campaigns remain drafts until the user approves them and carry no additional fees beyond advertising spending.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 136,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 562618
+      },
+      "url": "https://x.com/elonmusk/status/2138321536889037101"
+    },
+    {
+      "id": "2138318062994497991",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2026-12-30T16:55:28.000Z",
+      "text": "@Big_Picture_89 SpaceX is trending to carry a majority of the Internet traffic long-term and that’s assuming everyone else continues to grow significantly. \n\nThe demand for communication driven by super intelligence is enormous.",
+      "summary": "Elon Musk said SpaceX is on track to carry most internet traffic in the long term, even if every other provider continues to grow significantly. He attributed this to enormous demand for communications driven by superintelligence, responding to a post about the bandwidth added by Starlink V3 launches.",
+      "topics": [
+        "Starlink",
+        "Starship",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 4485,
+        "reposts": 365,
+        "replies": 239,
+        "quotes": 48,
+        "bookmarks": 187,
+        "impressions": 134620
+      },
+      "url": "https://x.com/elonmusk/status/2138318062994497991"
+    },
     {
       "id": "2138304895585329153",
       "username": "elonmusk",

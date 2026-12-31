@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T16:05:04Z",
+  "updated": "2026-12-31T07:07:13Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -15,7 +15,7 @@
       "label": "SEC EDGAR submissions CIK 0001181412 (data.sec.gov)",
       "ok": true,
       "error": null,
-      "note": "SEC submissions endpoint returned HTTP 403; checked SEC EDGAR company filing list instead. Latest filing remains 23 Dec 2026."
+      "note": "Local script received HTTP 403; SEC EDGAR submissions were read through an alternative public read. Latest filing is 30 Dec 2026."
     },
     "x": {
       "label": "X posts are in x-posts.json (refreshed separately via the X connector; not fetched here)",
@@ -23,6 +23,115 @@
     }
   },
   "items": [
+    {
+      "id": "media-fool-customer-concentration-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T06:50:02Z",
+      "title": "2 Customers Brought In More Than Half of SpaceX's Revenue Last Quarter",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/2-customers-brought-in-more-than-half-of-spacex-s-revenue-last-quarter/",
+      "snippet": "",
+      "topics": [
+        "Earnings",
+        "AI compute"
+      ],
+      "summary": "The Motley Fool reported that two unnamed customers accounted for 51.1% of SpaceX’s $14.6 billion in third-quarter revenue, with the larger one linked to its AI business. The article also warned that SpaceX’s spending on property and equipment in the first nine months of 2026 exceeded its operating cash flow by $35 billion.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-shattered-india-spectrum-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T06:27:56Z",
+      "title": "Starlink India Licence: 3 Firms Still Await Spectrum",
+      "source": "shattered.io",
+      "url": "https://shattered.io/starlink-jio-oneweb-satcom-licences-19-months-after-trai-await-spectrum-dec-31/",
+      "snippet": "",
+      "topics": [
+        "Starlink"
+      ],
+      "summary": "Shattered reported that India’s Department of Telecommunications has granted nationwide satellite broadband licences to Starlink, Jio and OneWeb. None of the three can start commercial service yet because spectrum assignments and security and technical conditions remain outstanding, and the government has not given a start date.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-adhoc-target-hikes-lunarlink-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T05:41:52Z",
+      "title": "Starship's Full Recovery Prompts Two Target Hikes as SpaceX Files for Lunar Broadband Constellation",
+      "source": "AD HOC NEWS",
+      "url": "https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/starship-s-full-recovery-prompts-two-target-hikes-as-spacex-files-for-lunar-broadband-constellation/70713799",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Starlink"
+      ],
+      "summary": "AD HOC NEWS reported that analysts at Yorkville Ives and Stifel raised their SpaceX price targets to $250 and $225, respectively, after Starship Flight 16 recovered both rocket stages. The article also covered SpaceX’s application for the planned 605-satellite Lunarlink network and the resolution of its brief dispute with Anthropic.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-stocktwits-futurum-anthropic-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T04:17:00Z",
+      "title": "SPCX, ANT Stocks In Spotlight: Futurum CEO Says ‘Anthropic Needs SpaceX Right Now’ — ‘This Is Like China, US, Rare Earths And Chips’",
+      "source": "Stocktwits",
+      "url": "https://stocktwits.com/news-articles/markets/equity/spcx-ant-stocks-futurum-ceo-anthropic-needs-space-x-right-now-ai-training-grok-elon-musk/cN3GuW0RaXW",
+      "snippet": "",
+      "topics": [
+        "AI compute",
+        "Grok"
+      ],
+      "summary": "Stocktwits reported that Futurum Group CEO Daniel Newman considers training AI models on other models’ outputs a common industry practice. Newman said Anthropic still needs SpaceX’s computing capacity despite their recent dispute, and the article noted that Anthropic expects to spend around $3 billion a month leasing that capacity.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "filing-0001104659-26-141783",
+      "type": "filing",
+      "date": "2026-12-30",
+      "datetime": "2026-12-31T02:45:09Z",
+      "timeSource": "SEC submissions acceptanceDateTime (2026-12-31T02:45:09Z)",
+      "title": "4 — Musk Elon (CEO, CTO & Chairman), 4.11M-share charitable gift",
+      "source": "SEC EDGAR",
+      "form": "4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml",
+      "topics": [
+        "Filings"
+      ],
+      "summary": "A Form 4 filing shows that Elon Musk’s revocable trust made a charitable gift of 4,112,128 SpaceX Class A shares on December 29, 2026, toward his announced gifts to Trump Accounts under the Invest America program. After the gift, the trust held 827,979,542 Class A shares."
+    },
+    {
+      "id": "media-fool-spacex-nvidia-2027-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T02:13:02Z",
+      "title": "SpaceX or Nvidia? Here's Which Stock Analysts Expect to Perform Better in 2027.",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/30/spacex-or-nvidia-here-s-which-stock-analysts-expect-to-perform-better-in-2027/",
+      "snippet": "",
+      "topics": [
+        "Earnings",
+        "AI compute"
+      ],
+      "summary": "The Motley Fool reported that the median one-year analyst price target for SpaceX is $240, about 55% above its December 24 closing price, while analysts expect a slightly larger gain for Nvidia. The lowest analyst target for SpaceX is $100, and the article said 2027 will test the company’s AI business.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-coinpedia-tdcowen-20261231",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T00:15:39Z",
+      "title": "TD Cowen Sets SpaceX Stock Target for 12 Months Amid Starship Flight 16",
+      "source": "Coinpedia",
+      "url": "https://coinpedia.org/price-analysis/td-cowen-sets-spacex-stock-target-for-12-months-amid-starship-flight-16/",
+      "snippet": "",
+      "topics": [
+        "Starship"
+      ],
+      "summary": "Coinpedia reported that TD Cowen analyst Gautam Khanna maintained a Buy rating on SpaceX and reiterated a $224 12-month price target after Starship Flight 16. It also said 33 Wall Street analysts had an average Strong Buy rating and a mean price target of $266.64.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
     {
       "id": "media-cryptobriefing-anthropic-20261230",
       "type": "media",
