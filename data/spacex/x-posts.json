@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:02:00+01:00",
+  "updated": "2027-01-01T17:04:59+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,662 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2139026951977181423",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:52:21.000Z",
+      "text": "RT @robinebers: Grok 5 remastered Quake 3 in the browser\n\n- it massively upgraded the graphics\n- it made it super fast (120fps on my M5 Max…",
+      "summary": "Elon Musk reposted @robinebers, who said Grok 5 had remastered the game Quake 3 for web browsers with upgraded graphics. The user said it ran at 120 frames per second on an M5 Max and added serverless multiplayer, a mode that does not rely on a central game server.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 54,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 335158
+      },
+      "url": "https://x.com/elonmusk/status/2139026951977181423"
+    },
+    {
+      "id": "2139026816895692960",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:51:49.000Z",
+      "text": "RT @BrianRoemmele: GROK 5 IS THE MOST UNIVERSALLY POWERFUL AI I HAVE EVER SEEN AND USED!\n\nI don’t need a standard test, I have my own. I ra…",
+      "summary": "Elon Musk reposted @BrianRoemmele, who claimed that Grok 5 is the most universally powerful AI the user has seen. The user said Grok 5 outperformed every other AI model overall on 1,871 metrics in the user's own tests.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 48,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 271101
+      },
+      "url": "https://x.com/elonmusk/status/2139026816895692960"
+    },
+    {
+      "id": "2139026660196573493",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:51:11.000Z",
+      "text": "RT @mvanhorn: Okay, Grok 5 might be as goat as the hype. I'd been rewriting a 200,000 line Rust project into Blood and my other agents had…",
+      "summary": "Elon Musk reposted @mvanhorn, who said Grok 5 rewrote a 200,000-line Rust software project into a language called Blood overnight. The user said other AI agents had already spent four days on the task and estimated that it would take another one to two weeks.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 49,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 281496
+      },
+      "url": "https://x.com/elonmusk/status/2139026660196573493"
+    },
+    {
+      "id": "2139026508559831089",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:50:35.000Z",
+      "text": "RT @AlexFinn: It's over. Grok 5 is the greatest AI model I've ever used\n\nThis is the best one shot demo I've ever made\n\nI handed Grok 5 a v…",
+      "summary": "Elon Musk reposted @AlexFinn, who praised Grok 5 as the greatest AI model the user has used and congratulated SpaceX. The user said Grok 5 improved on a Blade Runner simulation after being shown a video of it.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 248,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 290815
+      },
+      "url": "https://x.com/elonmusk/status/2139026508559831089"
+    },
+    {
+      "id": "2139025824615739808",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:47:52.000Z",
+      "text": "RT @mweinbach: I think all things considered, Grok 5 is my favorite model right now",
+      "summary": "Elon Musk reposted @mweinbach, who said that Grok 5 is currently the user's favorite AI model. The user offered this as a personal assessment based on overall impressions.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 48,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 328881
+      },
+      "url": "https://x.com/elonmusk/status/2139025824615739808"
+    },
+    {
+      "id": "2139025604410224679",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:46:59.000Z",
+      "text": "RT @wesbos: I regret to inform you that Grok 5 is really good \n \n25 3D printable toys - each one run through hundreds to simulations and te…",
+      "summary": "Elon Musk reposted @wesbos, who said Grok 5 designed 25 three-dimensional printable toys and tested each through hundreds of simulations for strength and ease of assembly. The user also said the model created a video overnight and that the design files were available on GitHub.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 84,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 297493
+      },
+      "url": "https://x.com/elonmusk/status/2139025604410224679"
+    },
+    {
+      "id": "2139025492363866352",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:46:33.000Z",
+      "text": "RT @XFreeze: I needed a power bank, so I went to a local store, took a photo of the options and asked Grok Bot which one to buy\n\nIt picked…",
+      "summary": "Elon Musk reposted @XFreeze, who described sending Grok Bot a photo of power banks in a store and receiving a recommendation for a phone and laptop. The user said the assistant also reminded them to pack the power bank for an upcoming flight without having been told about it.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 35,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 299948
+      },
+      "url": "https://x.com/elonmusk/status/2139025492363866352"
+    },
+    {
+      "id": "2139024417258897637",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:42:16.000Z",
+      "text": "RT @Mr_Salio: Grok 5 is absolutely insane  \n\nThe stuff this model is making is genuinely impressive I didn't expect Grok to be this good lm…",
+      "summary": "Elon Musk reposted @Mr_Salio, who expressed surprise at the quality of the visual content created by Grok 5. The user noted that the shared work had not been made with Blender, a common program for creating three-dimensional graphics.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 46,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 330728
+      },
+      "url": "https://x.com/elonmusk/status/2139024417258897637"
+    },
+    {
+      "id": "2139023805620371896",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:39:51.000Z",
+      "text": "RT @mustafaakin: I've had early access to @spacexai's Grok 5 Beta for a few days. Best model I've used: great UX taste, handles hard proble…",
+      "summary": "Elon Musk reposted @mustafaakin, an early tester who rated Grok 5 Beta above Opus and Astra and used it to build a Windows 98 emulator for Mac and iPad. The user said the model then spent three and a half hours independently testing 28 games and fixing the emulator.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 39,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 336949
+      },
+      "url": "https://x.com/elonmusk/status/2139023805620371896"
+    },
+    {
+      "id": "2139022912069775649",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:36:18.000Z",
+      "text": "RT @ArtemisConsort: Happy New Year, the acceleration will continue, Grok is #1 at recursive self-improvement, patriots are in control, and…",
+      "summary": "Elon Musk reposted a New Year's message from @ArtemisConsort claiming that Grok ranks first at recursive self-improvement, meaning AI helping to improve itself. The post also predicted that the pace of progress would continue to accelerate.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 96,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 344990
+      },
+      "url": "https://x.com/elonmusk/status/2139022912069775649"
+    },
+    {
+      "id": "2139022429091426707",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:34:22.000Z",
+      "text": "Grok 5 https://t.co/pH6Vu7YWir",
+      "summary": "Elon Musk quoted a post by @tetsuoai describing how Grok 5 built a three-dimensional graphics engine from scratch in a few hours. The resulting browser flight simulator used real terrain data from Jasper, Canada, and reportedly ran at more than 120 frames per second.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3104,
+        "reposts": 274,
+        "replies": 533,
+        "quotes": 46,
+        "bookmarks": 137,
+        "impressions": 497051
+      },
+      "url": "https://x.com/elonmusk/status/2139022429091426707"
+    },
+    {
+      "id": "2139022282055897323",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:33:47.000Z",
+      "text": "RT @JonasBadalic: It is such a joy to use Grok 5, like it genuinely feels like the first model built for actual hard engineering problems.…",
+      "summary": "Elon Musk reposted @JonasBadalic, who said Grok 5 feels like the first AI model built for genuinely difficult engineering problems. The user described it as a productive and enjoyable tool.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 43,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 329493
+      },
+      "url": "https://x.com/elonmusk/status/2139022282055897323"
+    },
+    {
+      "id": "2139022036210950630",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:32:49.000Z",
+      "text": "RT @XFreeze: Grok 5 is now #1 on threejseval for creating 3D scenes with code, outperforming Claude Opus 5.6 and GPT-6.3 Astra\n\nIt ranks #1…",
+      "summary": "Elon Musk reposted @XFreeze's claim that Grok 5 ranks first on threejseval, a test of creating three-dimensional scenes with code, ahead of Claude Opus 5.6 and GPT-6.3 Astra. The post said Grok 5 cost an average of $0.69 per scene, 64% less than Opus and 30% less than Astra.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 78,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 348736
+      },
+      "url": "https://x.com/elonmusk/status/2139022036210950630"
+    },
+    {
+      "id": "2139016303579132110",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:10:02.000Z",
+      "text": "RT @arnabgho: Grok 5 built the 3D engine, built London, and caught the rocket. \n\nSimplicity is the ultimate sophistication. https://t.co/GC…",
+      "summary": "Elon Musk reposted @arnabgho, who wrote that Grok 5 had built a three-dimensional engine, built London and caught a rocket. The user added the saying that simplicity is the ultimate sophistication.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 92,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 435983
+      },
+      "url": "https://x.com/elonmusk/status/2139016303579132110"
+    },
+    {
+      "id": "2139016067909571067",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:09:06.000Z",
+      "text": "Value for money https://t.co/KUZ1XZFU8Z",
+      "summary": "Elon Musk commented “Value for money” on a post by @techdevnotes about Grok 5. That post said the Medium setting of the Grok 5 beta ranks first in intelligence per dollar.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 3581,
+        "reposts": 294,
+        "replies": 698,
+        "quotes": 62,
+        "bookmarks": 130,
+        "impressions": 616845
+      },
+      "url": "https://x.com/elonmusk/status/2139016067909571067"
+    },
+    {
+      "id": "2139015188904894931",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:05:36.000Z",
+      "text": "RT @abundant_labs: Grok 5 is the new leader on FrontierRSI! Amazing work by @elonmusk and @spacexai team!! https://t.co/hTuJUdc2Vt",
+      "summary": "Elon Musk reposted Abundant Labs, which announced that Grok 5 had become the new leader on FrontierRSI. The company congratulated Musk and the SpaceX AI team.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 80,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 394397
+      },
+      "url": "https://x.com/elonmusk/status/2139015188904894931"
+    },
+    {
+      "id": "2139015137646555321",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:05:24.000Z",
+      "text": "RT @asadovsky: Really strong performance by Grok 5 on LAB 2.0, a challenging eval of complex, real-world legal tasks. We only recently anno…",
+      "summary": "Elon Musk reposted @asadovsky's praise for Grok 5's performance on LAB 2.0, a challenging test of complex legal tasks. The post said the test tasks had not been made public, making it unlikely that the model had been specifically tuned to perform well on them.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 44,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 341910
+      },
+      "url": "https://x.com/elonmusk/status/2139015137646555321"
+    },
+    {
+      "id": "2139015027567026447",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:04:58.000Z",
+      "text": "RT @mercor: Grok 5 from @spacexai improves on APEX-Agents 1.1 and its harder successor, APEX-Agents Pro.\n\nCompared with Grok 4.7:\n\nAPEX-Age…",
+      "summary": "Elon Musk reposted Mercor's results showing that Grok 5 scored 84.0% on its APEX-Agents 1.1 test, up from 70.0% for Grok 4.7. Its score on the harder APEX-Agents Pro test rose from 28.4% to 49.6%, and Mercor said only Gemini 4 Carbon ranked higher on the first test.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 59,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 346024
+      },
+      "url": "https://x.com/elonmusk/status/2139015027567026447"
+    },
+    {
+      "id": "2139014982553800768",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:04:47.000Z",
+      "text": "RT @ivanzhouyq: Grok 5 Beta stands out on our @databricks' benchmarks. It excels at the data reasoning and long-horizon tasks for enterpris…",
+      "summary": "Elon Musk reposted @ivanzhouyq, who said Grok 5 Beta reached the leading group on Databricks' OfficeQA Pro V2 test alongside 6.3 Astra and Gemini Neon. The post added that Grok 5 set a new best score on Databricks' LongHorizonBench, which tests tasks that take a long series of steps.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 54,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 339124
+      },
+      "url": "https://x.com/elonmusk/status/2139014982553800768"
+    },
+    {
+      "id": "2139014945052479604",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:04:38.000Z",
+      "text": "RT @GavinSBaker: Grok 5 looks really strong, especially in the external evaluations from Databricks, Semianalysis, Mercor, Harvey and Front…",
+      "summary": "Elon Musk reposted investor Gavin Baker, who praised Grok 5's results in external evaluations and suggested it could have particularly strong commercial prospects in cybersecurity and coding. Baker expected SpaceX to offer less computing capacity to outside customers, but said higher prices could still keep SpaceX's computing revenue in line with or above expectations.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 84,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 356576
+      },
+      "url": "https://x.com/elonmusk/status/2139014945052479604"
+    },
+    {
+      "id": "2139013810967249367",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T15:00:08.000Z",
+      "text": "RT @tetsuoai: The Oskel Drift, a multiplayer space sandbox I'm building with Grok 5 in Unreal Engine 5.\n\nMine it. Haul it. Try not to lose…",
+      "summary": "Elon Musk reposted @tetsuoai's showcase of The Oskel Drift, a multiplayer space game being built with Grok 5 in Unreal Engine 5. The game centers on mining resources and transporting them without losing them.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 83,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 408325
+      },
+      "url": "https://x.com/elonmusk/status/2139013810967249367"
+    },
+    {
+      "id": "2139008186221052258",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T14:37:47.000Z",
+      "text": "@ArthurMacwaters Propellant needs to be pumped from the donor to receiver ship",
+      "summary": "Elon Musk replied to @ArthurMacwaters, who had shared something that Grok 5 reportedly generated on the first attempt. Musk wrote that propellant needs to be pumped from the donor ship to the receiver ship.",
+      "topics": [
+        "Starship",
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 2038,
+        "reposts": 102,
+        "replies": 254,
+        "quotes": 12,
+        "bookmarks": 66,
+        "impressions": 72710
+      },
+      "url": "https://x.com/elonmusk/status/2139008186221052258"
+    },
+    {
+      "id": "2139007383611527241",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T14:34:35.000Z",
+      "text": "RT @XFreeze: Grok 5 is crazy. After the Mars video, I asked it to show me what a Starship landing on the Moon would look like, and it liter…",
+      "summary": "Elon Musk reposted @XFreeze, who said Grok 5 had created an entire video showing what a Starship landing on the Moon would look like. The user said the video was generated entirely with code, following an earlier Mars video made with the model.",
+      "topics": [
+        "Starship",
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 142,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 374130
+      },
+      "url": "https://x.com/elonmusk/status/2139007383611527241"
+    },
+    {
+      "id": "2139006916059910450",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T14:32:44.000Z",
+      "text": "RT @mikepat711: Grok 5 takes a crack at the Grid explainer video test. \n\nFor this test, Grok 5 had access to my explainer pipeline with ren…",
+      "summary": "Elon Musk reposted @mikepat711, who tested Grok 5 on creating an explanatory video about the power grid. The user said the model wrote and animated the video by itself while using the user's existing production process and rendering tools.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 67,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 413981
+      },
+      "url": "https://x.com/elonmusk/status/2139006916059910450"
+    },
+    {
+      "id": "2139005586222338213",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T14:27:27.000Z",
+      "text": "RT @tetsuoai: Grok 5 made this video in just over an hour.\n\nI gave it a song, a few skills I wrote and almost no instructions.\n\nThis would’…",
+      "summary": "Elon Musk reposted @tetsuoai, who said Grok 5 made a video in just over an hour from a song and a few reusable skills provided by the user. The user said the same work would have taken two days with any other model.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 165,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 433841
+      },
+      "url": "https://x.com/elonmusk/status/2139005586222338213"
+    },
+    {
+      "id": "2139005518161047758",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T14:27:10.000Z",
+      "text": "RT @tetsuoai: I gave Grok 5 a few sentences and it built me a full 3D game. About 30 minutes later I had a playable game.\n\nYou don't need a…",
+      "summary": "Elon Musk reposted @tetsuoai, who said Grok Build turned a few sentences into a playable three-dimensional browser game in about 30 minutes. The game is about 23 MB and also has a lighter 10 MB version with touch controls for phones.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 144,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 390746
+      },
+      "url": "https://x.com/elonmusk/status/2139005518161047758"
+    },
+    {
+      "id": "2138898781123096664",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T07:23:02.000Z",
+      "text": "RT @skirano: Grok 5 is legitimately insane.\nI am going to post some videos tomorrow. Best model in the world by a wide margin.",
+      "summary": "Elon Musk reposted @skirano, who described Grok 5 as the best AI model in the world by a wide margin. The user said they would post videos the following day.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 170,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 463715
+      },
+      "url": "https://x.com/elonmusk/status/2138898781123096664"
+    },
+    {
+      "id": "2138898252649136453",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T07:20:56.000Z",
+      "text": "RT @rayanabdulcader: None of this was filmed. It's all code.\n\nGrok 5 wrote programs that work out every wave, every shadow, even the foam o…",
+      "summary": "Elon Musk reposted @rayanabdulcader, who said Grok 5 wrote programs that simulate waves, shadows and even the foam on coffee. The user said ten of these simulated worlds run live in a browser tab without a game engine or downloaded three-dimensional models.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 134,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 480866
+      },
+      "url": "https://x.com/elonmusk/status/2138898252649136453"
+    },
+    {
+      "id": "2138897498634649836",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T07:17:57.000Z",
+      "text": "RT @cb_doge: BREAKING: Grok 5 takes the #1 spot on the Three.js benchmark for generating 3D scenes, beating 66 other AI models.\n\nAt just $0…",
+      "summary": "Elon Musk reposted @cb_doge's claim that Grok 5 ranked first among 67 AI models on a Three.js test for generating three-dimensional scenes. The post said each evaluation cost $0.69, which was 64% cheaper than Opus 5.6 High and 30% cheaper than GPT-6.3 Astra High.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 151,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 471753
+      },
+      "url": "https://x.com/elonmusk/status/2138897498634649836"
+    },
+    {
+      "id": "2138897431504801971",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T07:17:41.000Z",
+      "text": "RT @teslaownersSV: One developer built a Max Payne-style shooter in the browser with Grok 5 and ThreeJS.\nHe says Grok 5 is \"probably the be…",
+      "summary": "Elon Musk reposted @teslaownersSV's account of a developer who used Grok 5 to build a browser shooting game similar to Max Payne. The developer reportedly said Grok 5 designed the entire 20-to-30-minute game, including its levels and visual effects.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 84,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 458742
+      },
+      "url": "https://x.com/elonmusk/status/2138897431504801971"
+    },
+    {
+      "id": "2138895342888222769",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T07:09:23.000Z",
+      "text": "RT @konda4el0: This is f*cking insane. Right as Grok surged to 119.6 million monthly active users, X daily US time jumped 37%, and SpaceXSI…",
+      "summary": "Elon Musk reposted @konda4el0, who described a demonstration by engineer Lauren Tan of a tool that rewrites and checks prompts before AI agents carry out work. The post also claimed that Grok had reached 119.6 million monthly active users and that SpaceXSI had doubled Grok Bot's holiday usage limits into January.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 222,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 530023
+      },
+      "url": "https://x.com/elonmusk/status/2138895342888222769"
+    },
     {
       "id": "2138891172365865168",
       "username": "elonmusk",

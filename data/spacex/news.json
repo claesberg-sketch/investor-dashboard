@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T07:02:00Z",
+  "updated": "2027-01-01T16:04:59Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
@@ -9,13 +9,13 @@
       "label": "Google News RSS (SpaceX OR Starlink OR SPCX, 14 days)",
       "ok": true,
       "error": null,
-      "note": "Google News RSS supplemented with direct publisher articles."
+      "note": "Local script failed (HTTP Error 503: Service Unavailable); refreshed from Google News RSS through an alternative public read, supplemented with direct publisher articles."
     },
     "filings": {
       "label": "SEC EDGAR submissions CIK 0001181412 (data.sec.gov)",
       "ok": true,
       "error": null,
-      "note": "Local script received HTTP 403; SEC EDGAR submissions were read through an alternative public read. Latest filing was accepted 31 Dec 2026 UTC."
+      "note": "Local script failed (HTTP Error 403: Forbidden); SEC EDGAR company filings were read through an alternative public read. Latest filing was accepted 31 Dec 2026 UTC."
     },
     "x": {
       "label": "X posts are in x-posts.json (refreshed separately via the X connector; not fetched here)",
@@ -23,6 +23,158 @@
     }
   },
   "items": [
+    {
+      "id": "media-tikr-gavin-baker-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T15:41:00Z",
+      "title": "Grok 5 “Feels Underappreciated by the Market,” per Gavin Baker. That’s Great News for Nvidia - TIKR.com",
+      "source": "TIKR.com",
+      "url": "https://www.tikr.com/blog/grok-5-feels-underappreciated-by-the-market-per-gavin-baker-thats-great-news-for-nvidia",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "TIKR reported that Atreides Management CIO Gavin Baker believes the market underappreciates Grok 5 and expects SpaceX to keep more computing capacity for its own use. SpaceX currently rents out computing capacity at its Colossus data centers to customers including Anthropic and Alphabet, and some of those agreements allow earlier termination.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-teslanorth-grok36-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T15:37:00Z",
+      "title": "Grok 3.6T Model: Musk Says Training Is 35% Done - Tesla North",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2027/01/01/spacex-grok-3-6t-training-progress/",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "Tesla North reported that Elon Musk says SpaceX’s upcoming 3.6-trillion-parameter Grok model is 35% through training, which he now estimates will take 18 days in total, down from about 20. Musk later clarified that the larger model’s prediction error is not yet better than that of the current 1.8-trillion-parameter model, although he expects it to become significantly better.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-businessinsider-vercel-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T14:49:52Z",
+      "title": "Vercel's CEO Sparks SpaceX Speculation With 4 Words and an Emoji - Business Insider",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/vercel-ceo-spacex-acquisition-speculation-takeoff-emoji-2027-1",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Business Insider reported that a New Year’s post by Vercel CEO Guillermo Rauch saying “Get ready for takeoff” led some users on X to speculate that SpaceX might buy the company. Neither SpaceX nor Vercel immediately responded to requests for comment, and the article noted that the two companies already work together on providing Grok models and coding tools.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-cryptonews-newyork-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T14:10:06Z",
+      "title": "OpenAI, Anthropic, and SpaceX face 72-hour AI safety reporting deadline under New York law - Cryptonews.net",
+      "source": "Cryptonews.net",
+      "url": "https://cryptonews.net/news/legal/33974261/",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "Cryptonews.net reported that New York’s RAISE Act took effect on January 1 and applies to SpaceX and five other major AI developers that have registered with the state. These companies must report critical AI safety incidents within 72 hours of discovering them, and within 24 hours when there is an imminent risk of physical harm.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-vcstar-california-launch-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T14:00:00Z",
+      "title": "SpaceX Falcon 9 set for first California rocket launch of 2027 - Ventura County Star",
+      "source": "Ventura County Star",
+      "url": "https://www.vcstar.com/story/news/local/california/2027/01/01/spacex-space-force-rocket-launch-today-california/93394039007/",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "According to the freely visible opening of a paywalled Ventura County Star article, SpaceX is aiming to launch a Falcon 9 from Vandenberg Space Force Base this weekend on a mission that has already been postponed twice. The article said it could be California’s first rocket launch of 2027, following a record 86 launches in the state in 2026.",
+      "timeSource": "Google News RSS pubDate; confirmed by publisher byline"
+    },
+    {
+      "id": "media-financefeeds-yearend-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T13:32:51Z",
+      "title": "SpaceX Stock $152: Ends 2026 13% Above Its $135 IPO Price - FinanceFeeds",
+      "source": "FinanceFeeds",
+      "url": "https://financefeeds.com/spacex-spcx-stock-152-friday-13-percent-above-ipo-bull-160-bear-128/",
+      "snippet": "",
+      "topics": [],
+      "summary": "FinanceFeeds reported that SpaceX stock closed 2026 at $152.34, which is 12.8% above its $135 IPO price and 27.9% below its record close in June. The shares rose 10.5% in December, while FinanceFeeds identified $128.20 and $159.90 as its bearish and bullish reference levels.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-ibtimes-pentagon-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T13:17:36Z",
+      "title": "Pentagon Quietly Opened $2.84B No-Bid Path for SpaceX Days Before Naming Musk To War Study - International Business Times UK",
+      "source": "International Business Times UK",
+      "url": "https://www.ibtimes.co.uk/pentagon-spacex-experimental-agreement-potential-value-1842290",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "International Business Times UK reported that the Pentagon signed an experimental purchases agreement with SpaceX on September 22, 2026, with a potential value of $2.84 billion if all options are exercised, and recorded it as not competed. Eight days later Elon Musk was named co-leader of a Pentagon study on future warfare; a department official said several vendors had been evaluated before the award.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-benzinga-starlink-mobile-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T13:00:00Z",
+      "title": "EXCLUSIVE: Elon Musk’s Starlink Mobile Poses ‘Zero Risk’ to AT&T, Verizon and T-Mobile in 2027, Telecom A - Benzinga",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/news/space/26/01/64547850/exclusive-elon-musks-starlink-mobile-poses-zero-risk-to-att-verizon-and-t-mobile-in-2027-telecom-analyst-says",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "summary": "Benzinga reported that Recon Analytics analyst Roger Entner expects Starlink Mobile to pose no competitive risk to AT&T, Verizon and T-Mobile in 2027 because the standalone service will not yet have launched. SpaceX CFO Bret Johnsen previously said next-generation mobile satellites would be deployed during 2027, with service targeted for the first half of 2028.",
+      "timeSource": "Google News RSS pubDate; confirmed by publisher byline"
+    },
+    {
+      "id": "media-teslanorth-launch-count-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T13:00:00Z",
+      "title": "SpaceX Launches in 2026: Final Count and What's Next - Tesla North",
+      "source": "Tesla North",
+      "url": "https://teslanorth.com/2027/01/01/spacex-2026-launch-count-starship-milestones/",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Tesla North reported that SpaceX carried out 141 launches in 2026, consisting of 136 Falcon missions and five Starship flights, down about 17% from 170 launches in 2025. Elon Musk said in October that weekly Starship launches should begin in the first half of 2027 and rise to two or more a week by the end of the year.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-businessinsider-rival-research-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T11:11:52Z",
+      "title": "Elon Musk says SpaceX won't limit its new Grok model when used in rival AI research - Business Insider",
+      "source": "Business Insider",
+      "url": "https://www.businessinsider.com/elon-musk-grok-5-building-rival-ai-research-spacex-anthropic-2027-1",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Business Insider reported that Elon Musk said SpaceX has not restricted Grok 5 from helping users with research on competing AI models, contrasting this with Anthropic’s planned limits for Claude. The article noted that SpaceX’s enterprise terms still prohibit customers from using Grok outputs to train other foundation models or AI systems.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
     {
       "id": "media-ynet-starship-2026-20270101",
       "type": "media",
