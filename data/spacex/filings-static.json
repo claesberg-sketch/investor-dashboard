@@ -1,7 +1,22 @@
 {
-  "updated": "2026-12-24T08:06:00+01:00",
+  "updated": "2027-01-01T07:34:00+01:00",
   "source": "data.sec.gov submissions CIK 0001181412, retrieved 11 Nov 2026. Re-fetched in GitHub Actions when the SEC allows the runner User-Agent.",
   "items": [
+    {
+      "id": "filing-0001104659-26-141783",
+      "type": "filing",
+      "date": "2026-12-30",
+      "datetime": "2026-12-31T02:45:09Z",
+      "timeSource": "SEC submissions acceptanceDateTime (2026-12-31T02:45:09Z)",
+      "title": "4 — Musk Elon (CEO, CTO & Chairman), 4.11M-share charitable gift",
+      "source": "SEC EDGAR",
+      "form": "4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1181412/000110465926141783/xslF345X06/tm2632913-1_4seq1.xml",
+      "topics": [
+        "Filings"
+      ],
+      "summary": "A Form 4 filing shows that Elon Musk’s revocable trust made a charitable gift of 4,112,128 SpaceX Class A shares on December 29, 2026, toward his announced gifts to Trump Accounts under the Invest America program. After the gift, the trust held 827,979,542 Class A shares."
+    },
     {
       "id": "filing-0001104659-26-140710",
       "type": "filing",

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30",
+ "updated": "2027-01-01",
  "timezoneNote": "Launch windows in U.S. Eastern Time unless stated. Displayed to visitors in Europe/Stockholm as well.",
  "events": [
   {
@@ -122,8 +122,8 @@
    "dateLabel": "18 Dec 2026 (waiver effective)",
    "type": "lockup",
    "title": "Limited lock-up waiver: Musk may contribute shares to Trump Accounts",
-   "detail": "SpaceX announced on Wednesday, 16 Dec 2026 (23:22 ET) that Goldman Sachs, the lock-up release agent, is waiving a condition of Elon Musk’s lock-up agreement solely to permit him to contribute, directly or indirectly, the Class A shares needed to provide one share for each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed (claim deadline Dec 2028). The waiver took effect Friday, 18 Dec 2026. Per a Form 4 filed 21 Dec 2026, Musk gifted 10,000,000 Class A shares on 18 Dec from the Elon Musk Revocable Trust toward this pledge, leaving 832,091,670 Class A shares in the trust (plus 7,402,770 in EM 2024 GRAT-A). SpaceX’s 21 Dec IR update says the first distribution funded 9.2 million claimed Trump Accounts (as of 17 Dec), with one newly issued SpaceX share and one matched Musk share per account; more distributions will follow as additional accounts are claimed. (Separately, SpaceX noted Gwynne Shotwell and her husband gifted shares to ~2M children ages 11–17; her 23 Dec Form 4 reports a 652,598-share gift.) This is a gift-only exception: it does not release Musk’s remaining locked shares, which remain locked until 12 Jun 2027 (first session 14 Jun 2027).",
-   "source": "SpaceX IR release, 21 Dec 2026; Form 4 (0001104659-26-139807), 21 Dec 2026; PR Newswire, 16 Dec 2026",
+   "detail": "SpaceX announced on Wednesday, 16 Dec 2026 (23:22 ET) that Goldman Sachs, the lock-up release agent, is waiving a condition of Elon Musk’s lock-up agreement solely to permit him to contribute, directly or indirectly, the Class A shares needed to provide one share for each eligible child born on or before 31 Dec 2026 for whom a Trump Account has been claimed (claim deadline Dec 2028). The waiver took effect Friday, 18 Dec 2026. Per a Form 4 filed 21 Dec 2026, Musk gifted 10,000,000 Class A shares on 18 Dec from the Elon Musk Revocable Trust toward this pledge, leaving 832,091,670 Class A shares in the trust (plus 7,402,770 in EM 2024 GRAT-A). A later Form 4 filed 30 Dec 2026 reports a further charitable gift of 4,112,128 Class A shares on 29 Dec 2026 from the same trust toward the Trump Accounts pledge, leaving 827,979,542 Class A shares in the trust (plus 7,402,770 in EM 2024 GRAT-A). SpaceX’s 21 Dec IR update says the first distribution funded 9.2 million claimed Trump Accounts (as of 17 Dec), with one newly issued SpaceX share and one matched Musk share per account; more distributions will follow as additional accounts are claimed. (Separately, SpaceX noted Gwynne Shotwell and her husband gifted shares to ~2M children ages 11–17; her 23 Dec Form 4 reports a 652,598-share gift.) This is a gift-only exception: it does not release Musk’s remaining locked shares, which remain locked until 12 Jun 2027 (first session 14 Jun 2027).",
+   "source": "SpaceX IR release, 21 Dec 2026; Form 4 (0001104659-26-139807), 21 Dec 2026; Form 4 (0001104659-26-141783), 30 Dec 2026; PR Newswire, 16 Dec 2026",
    "url": "https://ir.spacex.com/updates/releases-details/2026/SpaceX-Shares-Now-in-the-Hands-of-9-2-Million-American-Children-2026-uB7Rhg_vGQ/",
    "topics": [
     "Lock-up",
@@ -198,13 +198,26 @@
    ]
   },
   {
+   "id": "lf05",
+   "date": "2027-01-07",
+   "dateLabel": "7 Jan 2027 (targeted 18:59 ET)",
+   "type": "launch",
+   "title": "Falcon 9 — LF-05 (Amazon Leo)",
+   "detail": "Cape Canaveral SFS (SLC-40). SpaceX’s LF-05 mission page targets Thursday, 7 Jan 2027, with liftoff targeted for 6:59 p.m. ET and additional opportunities until 11:10 p.m. ET; a backup is available Friday, 8 Jan 2027 starting at 6:37 p.m. ET. Launch trackers (Next Spaceflight, Space Launch Now, checked 1 Jan 2027) identify the mission as Amazon Leo (LF-05). SpaceX says this will be the 20th flight of the first-stage booster, which previously launched Ax-2, Euclid, Ax-3, CRS-30, SES ASTRA 1P, NG-21, O3b mPOWER-F and 22 Starlink missions, with a droneship landing on A Shortfall of Gravitas. Subject to change.",
+   "source": "SpaceX LF-05 mission page, checked 1 Jan 2027; Next Spaceflight / Space Launch Now for the Amazon Leo designation",
+   "url": "https://www.spacex.com/launches/lf-05",
+   "topics": [
+    "Falcon 9"
+   ]
+  },
+  {
    "id": "nrol159",
    "date": "2027-01-12",
    "dateLabel": "12 Jan 2027 (window opens 10:20 PT / 13:20 ET)",
    "type": "launch",
    "title": "Falcon 9 — NROL-159",
-   "detail": "Vandenberg SFB (SLC-4E), landing at Landing Zone 4. SpaceX’s NROL-159 mission page targets Tuesday, 12 Jan 2027, with a 30-minute window opening at 10:20 a.m. PT (1:20 p.m. ET; 18:20 UTC) and a backup on Wednesday, 13 Jan 2027 at 10:06 a.m. PT. The NRO also lists the launch for 12 Jan 2027 from SLC-4E. 22nd flight of the first-stage booster, which previously launched NROL-126, Transporter-12, SPHEREx, NROL-57, USSF-366, NROL-132, and 15 Starlink missions. Subject to change.",
-   "source": "SpaceX NROL-159 mission page and NRO launch page, checked 30 Dec 2026",
+   "detail": "Vandenberg SFB (SLC-4E), landing at Landing Zone 4. SpaceX’s NROL-159 mission page targets Tuesday, 12 Jan 2027, with a 30-minute window opening at 10:20 a.m. PT (1:20 p.m. ET; 18:20 UTC) and a backup on Wednesday, 13 Jan 2027 at 10:06 a.m. PT. The NRO also lists the launch for 12 Jan 2027 from SLC-4E. SpaceX’s mission page, checked 1 Jan 2027, says this will be the 20th flight of the first-stage booster, which previously launched SDA-T1TL-B, SDA-T1TL-C, Transporter-16, USSF-491 and 15 Starlink missions. Subject to change.",
+   "source": "SpaceX NROL-159 mission page, checked 1 Jan 2027; NRO launch page, checked 30 Dec 2026",
    "url": "https://www.spacex.com/launches/nrol159",
    "topics": [
     "Falcon 9"
