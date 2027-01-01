@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-31T16:15:41Z",
+  "updated": "2027-01-01T07:02:00Z",
   "feeds": {
     "press": {
       "label": "Company / IR press (static, curated from official releases)",
-      "updated": "2026-12-30T08:01:00+01:00"
+      "updated": "2027-01-01T08:02:00+01:00"
     },
     "media": {
       "label": "Google News RSS (SpaceX OR Starlink OR SPCX, 14 days)",
       "ok": true,
       "error": null,
-      "note": "Local script received HTTP 503; refreshed from the same Google News RSS through an alternative public read, supplemented with direct publisher articles."
+      "note": "Google News RSS supplemented with direct publisher articles."
     },
     "filings": {
       "label": "SEC EDGAR submissions CIK 0001181412 (data.sec.gov)",
       "ok": true,
       "error": null,
-      "note": "Local script received HTTP 403; SEC EDGAR submissions were read through an alternative public read. Latest filing is 30 Dec 2026."
+      "note": "Local script received HTTP 403; SEC EDGAR submissions were read through an alternative public read. Latest filing was accepted 31 Dec 2026 UTC."
     },
     "x": {
       "label": "X posts are in x-posts.json (refreshed separately via the X connector; not fetched here)",
@@ -23,6 +23,190 @@
     }
   },
   "items": [
+    {
+      "id": "media-ynet-starship-2026-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T06:30:41Z",
+      "title": "The year Starship amazed the world and transformed the space race",
+      "source": "Ynetnews",
+      "url": "https://www.ynetnews.com/environment/article/b1s1gt4mxe",
+      "snippet": "",
+      "topics": [
+        "Starship",
+        "Launch"
+      ],
+      "summary": "Ynetnews looked back at 2026, when SpaceX carried out 139 orbital launches, down from 165 the previous year, as it shifted toward developing Starship. It highlighted Starship’s first orbital flight and the recent double recovery of both the booster and the spacecraft at the launch tower.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-benzinga-grok5-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T06:24:09Z",
+      "title": "SpaceX Launches Grok 5 Beta With Strong Engineering Scores - SpaceX (NASDAQ:SPCX)",
+      "source": "Benzinga",
+      "url": "https://www.benzinga.com/markets/tech/26/01/64547329/spacex-grok-5-beta-engineering-benchmarks-ai-competition",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "Benzinga reported that SpaceXSI launched the Grok 5 beta and claimed the model scored 85.3% on its internal engineering benchmarks, ahead of Anthropic’s Claude Opus 5.6 at 82.7%. Independent Artificial Analysis results were more mixed, with Grok 5 scoring 60, behind Claude Opus 5.6 and OpenAI’s GPT-6.3 Astra.",
+      "timeSource": "Google News RSS pubDate; confirmed by publisher byline"
+    },
+    {
+      "id": "media-spacecoast-lf05-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T05:43:44Z",
+      "title": "SpaceX Targets Rocket Launch for Thursday, January 7 From Cape Canaveral",
+      "source": "Space Coast Daily",
+      "url": "https://spacecoastdaily.com/2027/01/spacex-targets-rocket-launch-for-thursday-january-7-from-cape-canaveral/",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Space Coast Daily reported that SpaceX is targeting January 7, 2027, at 6:59 p.m. ET for a Falcon 9 launch of the LF-05 mission from Cape Canaveral, with a backup opportunity on January 8. The first-stage booster will be on its 20th flight and carries more than 1,400 pieces of space-themed artwork by students.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-news-international-anthropic-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T05:34:00Z",
+      "title": "Musk’s SpaceX shares fall after engineers were caught using rival AI chatbot Claude",
+      "source": "The News International",
+      "url": "https://www.thenews.com.pk/latest/1429842-musks-spacex-shares-fall-after-engineers-were-caught-using-rival-ai-chatbot-claude",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "The News International reported that SpaceX shares fell more than three percent on Wednesday after reports that its engineers had secretly used Anthropic’s Claude to train Grok. Despite the dispute, Anthropic still has an agreement to rent computing capacity at SpaceX’s Colossus 1 data centre.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-digitaltrends-grok5-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T04:21:51Z",
+      "title": "Musk's smartest Grok yet is finally here, but you'll need an invite or $200 a month to touch it for now",
+      "source": "Digital Trends",
+      "url": "https://www.digitaltrends.com/computing/musks-smartest-grok-yet-is-finally-here-but-youll-need-an-invite-or-200-a-month-to-touch-it-for-now/",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Digital Trends reported that Grok 5 is currently available only to invited beta testers and subscribers to the $200-a-month Ultra plan. It scored 60 on the Artificial Analysis Intelligence Index, up from 34 for Grok 4.7.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-economictimes-grok5-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T04:04:01Z",
+      "title": "SpaceXSI launches Grok 5 in beta, says it beats rival models on SpaceX and Tesla engineering tests",
+      "source": "The Economic Times",
+      "url": "https://economictimes.indiatimes.com/tech/technology/spacexsi-launches-grok-5-in-beta-says-it-beats-rival-models-on-spacex-and-tesla-engineering-tests/articleshow/137215267.cms",
+      "snippet": "",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "The Economic Times reported that SpaceXSI launched Grok 5 in beta for coding, engineering and knowledge work. According to the company, the 1.8-trillion-parameter model was trained using 220,000 Nvidia GPUs over 11 days.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-cryptobriefing-hallucination-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T03:00:03Z",
+      "title": "Kalshi says Grok 5 has the lowest hallucination rate among leading AI models",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/grok-5-lowest-hallucination-rate-ai-models/",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Crypto Briefing reported Kalshi’s claim that Grok 5 has the lowest hallucination rate among leading AI models, at 6% on the AA-Omniscience benchmark. The article noted that results and rankings vary depending on the benchmark and methodology used.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-forbes-dragon-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T01:49:50Z",
+      "title": "SpaceX Wants To Sunset Dragon Capsule - What If NASA Takes It Over?",
+      "source": "Forbes",
+      "url": "https://www.forbes.com/sites/kevinholdenplatt/2026/12/31/spacex-wants-to-sunset-dragon-capsulewhat-if-nasa-takes-it-over/",
+      "snippet": "",
+      "topics": [
+        "Launch"
+      ],
+      "summary": "Forbes contributor Kevin Holden Platt proposed that NASA could take over Dragon operations in a friendly arrangement before SpaceX stops flying its Crew Dragon capsule by the end of the decade. He argued that ending Dragon flights could leave NASA short of ways to send astronauts to the International Space Station, which Congress extended until at least 2032.",
+      "timeSource": "Google News RSS pubDate; confirmed by publisher byline"
+    },
+    {
+      "id": "media-cryptobriefing-distillation-20270101",
+      "type": "media",
+      "date": "2027-01-01",
+      "datetime": "2027-01-01T00:44:25Z",
+      "title": "SemiAnalysis founder Dylan Patel says Grok 5 was not distilled from Anthropic models",
+      "source": "Crypto Briefing",
+      "url": "https://cryptobriefing.com/dylan-patel-grok-5-not-distilled-anthropic/",
+      "snippet": "",
+      "topics": [
+        "Grok"
+      ],
+      "summary": "Crypto Briefing reported that SemiAnalysis founder Dylan Patel doubts Grok 5 was distilled from Anthropic’s Claude. Patel pointed to differences between the models in performance across subject areas and in the ways they fail.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-fool-nvidia-customer-20270101",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T23:45:01Z",
+      "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+      "source": "The Motley Fool",
+      "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
+      "snippet": "",
+      "topics": [
+        "AI compute"
+      ],
+      "summary": "The Motley Fool discussed a New York Times report that SpaceX will spend about $250 billion on Nvidia chips in 2027, which would make it Nvidia’s largest customer. Neither company had confirmed the order, and Elon Musk said that, as far as he knows, SpaceX pays the same price as everyone else.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "media-yahoo-verizon-starlink-20270101",
+      "type": "media",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T23:42:07Z",
+      "title": "Shots Fired: “There Is No Satellite Competitor,” Says Verizon’s CEO. Is He Underestimating Starlink?",
+      "source": "Yahoo Finance",
+      "url": "https://finance.yahoo.com/technology/articles/shots-fired-no-satellite-competitor-234207565.html",
+      "snippet": "",
+      "topics": [
+        "Starlink",
+        "Direct-to-cell"
+      ],
+      "summary": "Yahoo Finance reported that Verizon CEO Dan Schulman argues satellite service cannot replace a nationwide terrestrial wireless network. The article noted that SpaceX signed SoftBank for Starlink Mobile V2 and is targeting early 2028 for its upgraded mobile service.",
+      "timeSource": "Publisher article metadata datePublished"
+    },
+    {
+      "id": "pr-spacexsi-grok5",
+      "type": "press",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T20:43:42Z",
+      "timeSource": "Official SpaceXSI X post announcing Grok 5; official release page lists 31 December 2026",
+      "title": "Introducing Grok 5",
+      "source": "SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "SpaceX Super Intelligence launched Grok 5 in beta as its new frontier model for coding, engineering and knowledge work. During the beta, API pricing is discounted by 50% and usage limits are substantially higher."
+    },
     {
       "id": "media-sa-anthropic-slides-20261231",
       "type": "media",

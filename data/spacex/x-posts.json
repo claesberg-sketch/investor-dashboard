@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-31T17:15:41+01:00",
+  "updated": "2027-01-01T08:02:00+01:00",
   "timezone": "Europe/Stockholm",
   "source": "X API public reads (get_users_posts) on 8 Dec 2026. Official accounts: original posts since 1 Oct 2026. @elonmusk and @nextbigfuture: company-relevant posts only (SpaceX, Starlink, Starship, SPCX, Starmind, Grok/SI). Short off-topic replies were omitted. created_at is the original X timestamp (UTC).",
   "accounts": [
@@ -40,6 +40,497 @@
     "@grok is a very high-volume product account and is linked from the page rather than fully ingested."
   ],
   "posts": [
+    {
+      "id": "2138891172365865168",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:52:48.000Z",
+      "text": "@_jainyash Trained in BF16, running inference in MXFP8. \n\nNext big training run will be mostly in MXFP8 and hopefully inferring mostly in NVFP4.",
+      "summary": "Replying to a question about Grok 5, Elon Musk said the model was trained in BF16 and runs inference in MXFP8, two numerical formats for AI calculations. He said the next big training run will mostly use MXFP8 and, he hopes, mostly use NVFP4 for inference.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 73,
+        "reposts": 11,
+        "replies": 14,
+        "quotes": 4,
+        "bookmarks": 10,
+        "impressions": 13958
+      },
+      "url": "https://x.com/elonmusk/status/2138891172365865168"
+    },
+    {
+      "id": "2138888446965875042",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:41:59.000Z",
+      "text": "RT @cb_doge: Grok 5 ranks #1 with a hallucination rate of just 6%, outperforming every other AI model tested. https://t.co/AwmeFjjpek",
+      "summary": "Elon Musk reposted a claim by @cb_doge that Grok 5 ranks first with a hallucination rate of just 6%. The post said this result was better than that of every other AI model tested.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 88,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 336012
+      },
+      "url": "https://x.com/elonmusk/status/2138888446965875042"
+    },
+    {
+      "id": "2138888149996867938",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:40:48.000Z",
+      "text": "RT @liurundotuotuo: Since building highly realistic games is known to be challenging, so we @abundant_labs  ask Grok 5 and Astra 6.3 to bui…",
+      "summary": "Elon Musk reposted @liurundotuotuo of Abundant Labs, who said the team asked Grok 5 and Astra 6.3 to build air combat games using 3js. The user suggested the result was obvious and shared a link to the complete flight test.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 53,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 277329
+      },
+      "url": "https://x.com/elonmusk/status/2138888149996867938"
+    },
+    {
+      "id": "2138888130161737888",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:40:43.000Z",
+      "text": "RT @0xdav1d_k: This is f*cking insane. Hours after Elon Musk officially named SpaceXSI's new frontier model Grok 5 across 3.58 million view…",
+      "summary": "Elon Musk reposted a user describing a software-development setup by SpaceXSI lead Lauren Tan that divides work among six specialist bot roles. The user claimed the system landed 5,386 code changes in seven days with only three reversals.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 58,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 269139
+      },
+      "url": "https://x.com/elonmusk/status/2138888130161737888"
+    },
+    {
+      "id": "2138887352307048471",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:37:38.000Z",
+      "text": "RT @ProximalHQ: On FrontierSWE v2, Grok 5 ranks #1 beating Fable 5.2.\n\nOn Performance Optimization tasks, Grok 5 scored 30% higher than any…",
+      "summary": "Elon Musk reposted ProximalHQ, which said Grok 5 ranks first on the FrontierSWE v2 software engineering benchmark, ahead of Fable 5.2. It also said Grok 5 scored 30% higher than any other evaluated model on performance optimization tasks.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 37,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 310893
+      },
+      "url": "https://x.com/elonmusk/status/2138887352307048471"
+    },
+    {
+      "id": "2138886923020054718",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:35:55.000Z",
+      "text": "@XFreeze The NLL is not yet better than the 1.8T, but it’s absolutely trending there and will end up significantly better",
+      "summary": "Elon Musk replied to a post saying that the 3.6-trillion-parameter model was already outperforming Grok 5’s foundation model after 35% of its training. Musk said its negative log-likelihood, a measure of prediction error, is not yet better than that of the 1.8-trillion-parameter model, but is trending that way and will end up significantly better.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 542,
+        "reposts": 48,
+        "replies": 124,
+        "quotes": 7,
+        "bookmarks": 16,
+        "impressions": 24188
+      },
+      "url": "https://x.com/elonmusk/status/2138886923020054718"
+    },
+    {
+      "id": "2138886033399767275",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:32:23.000Z",
+      "text": "RT @XFreeze: Grok 5 literally made this entire 67-second video of a futuristic city on Mars, with Cybertrucks driving through the streets a…",
+      "summary": "Elon Musk reposted @XFreeze, who said Grok 5 created an entire 67-second video of a futuristic city on Mars. The video shows Cybertrucks driving through the streets and Optimus robots watching Starship land.",
+      "topics": [
+        "Grok",
+        "Starship"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 100,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 329344
+      },
+      "url": "https://x.com/elonmusk/status/2138886033399767275"
+    },
+    {
+      "id": "2138880863404163108",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T06:11:50.000Z",
+      "text": "RT @SemiAnalysis_: Congrats to the Grok team on launching Grok 5! It ranks third overall on GDPx at 29.9%, behind only Claude Opus 5.6 (33.…",
+      "summary": "Elon Musk reposted SemiAnalysis, which reported that Grok 5 ranked third on its GDPx benchmark with 29.9%, behind Claude Opus 5.6 and GPT-Ada. SemiAnalysis said Grok 5 scored slightly above GPT-6.3 Astra at less than half the average cost per task.",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 176,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 379539
+      },
+      "url": "https://x.com/elonmusk/status/2138880863404163108"
+    },
+    {
+      "id": "2138848634955239790",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T04:03:47.000Z",
+      "text": "RT @aaronburnett: Best I can tell the “distilled from Claude” implication was very peculiarly timed. Makes far more sense that someone want…",
+      "summary": "Elon Musk reposted Aaron Burnett, who questioned the timing of suggestions that Grok 5 had been distilled from Claude. Burnett said the SpaceX team has demonstrated for more than a decade that it can execute at a high level.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 142,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 480187
+      },
+      "url": "https://x.com/elonmusk/status/2138848634955239790"
+    },
+    {
+      "id": "2138848250962788815",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2027-01-01T04:02:15.000Z",
+      "text": "grok 5 scoring by domains https://t.co/mCRX7CElld",
+      "summary": "Brian Wang shared a SemiAnalysis comparison of Grok 5’s scores across different subject areas. SemiAnalysis said Grok 5 led its leaderboard in recursive self-improvement at 39.0% and finance at 11.1%.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 18,
+        "reposts": 0,
+        "replies": 1,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 1345
+      },
+      "url": "https://x.com/nextbigfuture/status/2138848250962788815"
+    },
+    {
+      "id": "2138807211526627400",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T01:19:11.000Z",
+      "text": "RT @SawyerMerritt: SpaceX has just officially introduced Grok 5, its most powerful AI model to date.\n\nHighlights:\n• Scored 94.8% on SpaceX’…",
+      "summary": "Elon Musk reposted Sawyer Merritt’s summary of the Grok 5 launch, including a score of 94.8% on SpaceX’s rocket guidance, navigation and control benchmark. The post also listed beta access, pricing with a 50% discount on API use during the beta, and reported speed improvements.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 309,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 437759
+      },
+      "url": "https://x.com/elonmusk/status/2138807211526627400"
+    },
+    {
+      "id": "2138801526424707371",
+      "username": "elonmusk",
+      "name": "Elon Musk",
+      "created_at": "2027-01-01T00:56:35.000Z",
+      "text": "Exactly https://t.co/lAzOdgC1AT",
+      "summary": "Elon Musk agreed with a post arguing that Grok 5 was not distilled from Anthropic’s models. The quoted post cited differences in benchmark performance and failure patterns between the models.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5471,
+        "reposts": 473,
+        "replies": 629,
+        "quotes": 46,
+        "bookmarks": 342,
+        "impressions": 1388688
+      },
+      "url": "https://x.com/elonmusk/status/2138801526424707371"
+    },
+    {
+      "id": "2138791736499720461",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2027-01-01T00:17:41.000Z",
+      "text": "$spcx on track to number 1 AI https://t.co/Gw5PScCHFI",
+      "summary": "Brian Wang wrote that SpaceX is on track to become the number one AI company. He quoted Elon Musk saying that Grok 5 will continue to improve rapidly almost every day and that there is now a clear path to first place.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 122,
+        "reposts": 8,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 5,
+        "impressions": 2153
+      },
+      "url": "https://x.com/nextbigfuture/status/2138791736499720461"
+    },
+    {
+      "id": "2138757863585546620",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-31T22:03:05.000Z",
+      "text": "Congratulations to the entire SpaceX team on 136 Falcon missions and five Starship flights in 2026!\n\nThis year, across 133 Falcon 9 and three Falcon Heavy missions, Falcon delivered thousands of payloads to orbit including @Starlink satellites providing connectivity around the world and Starshield for critical national security missions, Dragon flew eight astronauts to the @Space_Station and delivered science and research on two resupply missions for @NASA, and a Falcon 9 first stage became the first to launch and land 37 times.\n\nStarship made tremendous strides, starting with the debut of Starship and Super Heavy V3 powered by Raptor 3. Every flight built on the last, bringing the first Starship mission to orbit, the first Starlink V3 deployments, and the first Starship catch. On our final flight of the year, the tower caught both Super Heavy and Starship, the first full recovery of an orbital launch system and a fundamental breakthrough needed to make life multiplanetary and open humanity’s pathway to the stars.\n\nAt @spacexai, our supercomputer facilities became some of the world’s most advanced SI training clusters, Grok shipped multiple major model updates with Grok 5 now competitive at the frontier, and Starmind received FCC approval to take SI compute to orbit",
+      "summary": "SpaceX congratulated its team on 136 Falcon missions and five Starship flights in 2026, ending with the first recovery of both Super Heavy and Starship at the launch tower. It also highlighted Grok 5 and FCC approval for Starmind to take AI computing into orbit.",
+      "topics": [
+        "Launch",
+        "Starship",
+        "Starlink",
+        "Grok",
+        "AI compute"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 14675,
+        "reposts": 1719,
+        "replies": 530,
+        "quotes": 162,
+        "bookmarks": 463,
+        "impressions": 488831
+      },
+      "url": "https://x.com/SpaceX/status/2138757863585546620"
+    },
+    {
+      "id": "2138751957707935749",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-31T21:39:37.000Z",
+      "text": "$SPCX Grok 5 ends 2026 in fourth place behind Anthropic Opus 5.6 and Fable 5.2 and OpenAI GPT 6.3. https://t.co/uFrbS63vg2 https://t.co/tjLOzJ31yl",
+      "summary": "Brian Wang said Grok 5 ended 2026 in fourth place, behind Anthropic’s Opus 5.6 and Fable 5.2 and OpenAI’s GPT 6.3. He quoted a post giving Grok 5 a score of 60 on the Artificial Analysis Intelligence Index.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 34,
+        "reposts": 2,
+        "replies": 2,
+        "quotes": 0,
+        "bookmarks": 4,
+        "impressions": 1573
+      },
+      "url": "https://x.com/nextbigfuture/status/2138751957707935749"
+    },
+    {
+      "id": "2138743225779396761",
+      "username": "nextbigfuture",
+      "name": "Brian Wang",
+      "created_at": "2026-12-31T21:04:55.000Z",
+      "text": "$spcx grok 5 has an AA score of 60 and is an overall strong AI model. https://t.co/EB6G2EoeHa https://t.co/AhLnayNa8q",
+      "summary": "Brian Wang wrote that Grok 5 scored 60 on Artificial Analysis and is an overall strong AI model. He quoted SpaceXSI saying the model exceeds other frontier models on real-world SpaceX and Tesla engineering benchmarks.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 51,
+        "reposts": 3,
+        "replies": 3,
+        "quotes": 1,
+        "bookmarks": 2,
+        "impressions": 1662
+      },
+      "url": "https://x.com/nextbigfuture/status/2138743225779396761"
+    },
+    {
+      "id": "2138738891394036134",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-31T20:47:42.000Z",
+      "text": "RT @spacexai: Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is on…",
+      "summary": "SpaceX reposted SpaceXSI’s announcement that Grok 5 exceeds all other frontier models on real-world SpaceX and Tesla engineering benchmarks. SpaceXSI said its Artificial Analysis score of 60 brings SpaceX into the top three super intelligence companies.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 4047,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 74466
+      },
+      "url": "https://x.com/SpaceX/status/2138738891394036134"
+    },
+    {
+      "id": "2138737898082226601",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-31T20:43:45.000Z",
+      "text": "Grok 5 is available today in beta. If you're willing to share feedback and help us improve the model, apply to join the beta.\n\nhttps://t.co/mPPuMg15lD",
+      "summary": "SpaceXSI announced that Grok 5 is available today in beta. It invited users who are willing to share feedback to apply for access and help improve the model.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 4442,
+        "reposts": 303,
+        "replies": 265,
+        "quotes": 217,
+        "bookmarks": 750,
+        "impressions": 381006
+      },
+      "url": "https://x.com/SpaceXSI/status/2138737898082226601"
+    },
+    {
+      "id": "2138737896547057845",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-31T20:43:45.000Z",
+      "text": "Grok 5 is built for hard problems in engineering, math, and science, from chip design and vehicle simulation to open research questions.\n\nIt's designed to hold firm against serious harm without refusing legitimate work in cybersecurity and biomedical research.",
+      "summary": "SpaceXSI said Grok 5 is built for hard problems in engineering, mathematics and science, including chip design and vehicle simulation. It said the model is designed to resist serious harmful uses without refusing legitimate cybersecurity and biomedical research.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 5803,
+        "reposts": 319,
+        "replies": 91,
+        "quotes": 48,
+        "bookmarks": 227,
+        "impressions": 447347
+      },
+      "url": "https://x.com/SpaceXSI/status/2138737896547057845"
+    },
+    {
+      "id": "2138737894349029794",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-31T20:43:44.000Z",
+      "text": "Grok 5 is also exceptional at creating games, 3D environments, photo realistic scenes, and at solving other difficult tasks https://t.co/1XW6mkxuYK",
+      "summary": "SpaceXSI said Grok 5 is exceptional at creating games and three-dimensional environments. The company also listed photorealistic scenes and other difficult tasks among its capabilities.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 7865,
+        "reposts": 469,
+        "replies": 117,
+        "quotes": 132,
+        "bookmarks": 664,
+        "impressions": 600014
+      },
+      "url": "https://x.com/SpaceXSI/status/2138737894349029794"
+    },
+    {
+      "id": "2138737892050514315",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-31T20:43:43.000Z",
+      "text": "Grok 5 sets a new cost-performance frontier on CodeBench 4.1 at every effort level https://t.co/RjH0GFfWIy",
+      "summary": "SpaceXSI shared results for Grok 5 on the CodeBench 4.1 coding benchmark. It claimed that the model sets a new standard for performance relative to cost at every effort level.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 6746,
+        "reposts": 364,
+        "replies": 91,
+        "quotes": 105,
+        "bookmarks": 368,
+        "impressions": 546125
+      },
+      "url": "https://x.com/SpaceXSI/status/2138737892050514315"
+    },
+    {
+      "id": "2138737888007487986",
+      "username": "SpaceXSI",
+      "name": "SpaceX Super Intelligence",
+      "created_at": "2026-12-31T20:43:42.000Z",
+      "text": "Grok 5 exceeds all other frontier models on real world SpaceX and Tesla engineering benchmarks and, with a score of 60, is one of the strongest models on Artificial Analysis.\n\nThis brings SpaceX into the top three Super Intelligence companies. https://t.co/bLqXJYMtf9",
+      "summary": "SpaceXSI said Grok 5 exceeds all other frontier models on real-world SpaceX and Tesla engineering benchmarks. It added that its Artificial Analysis score of 60 makes it one of the strongest models and brings SpaceX into the top three super intelligence companies.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": true,
+      "metrics": {
+        "likes": 37635,
+        "reposts": 4047,
+        "replies": 1724,
+        "quotes": 3003,
+        "bookmarks": 5087,
+        "impressions": 7888542
+      },
+      "url": "https://x.com/SpaceXSI/status/2138737888007487986"
+    },
+    {
+      "id": "2138671488362492016",
+      "username": "SpaceX",
+      "name": "SpaceX",
+      "created_at": "2026-12-31T16:19:52.000Z",
+      "text": "RT @elonmusk: The new Grok model is now exceeding all publicly released frontier models on some real-world Tesla/SpaceX engineering benchma…",
+      "summary": "SpaceX reposted Elon Musk saying that the new Grok model exceeds all publicly released frontier models on some real-world Tesla and SpaceX engineering benchmarks. Musk said it makes sense to call the model Grok 5 and that selected users are testing the beta.",
+      "topics": [
+        "Grok"
+      ],
+      "highlight": false,
+      "metrics": {
+        "likes": 0,
+        "reposts": 5829,
+        "replies": 0,
+        "quotes": 0,
+        "bookmarks": 0,
+        "impressions": 50128
+      },
+      "url": "https://x.com/SpaceX/status/2138671488362492016"
+    },
     {
       "id": "2138523654501683429",
       "username": "elonmusk",

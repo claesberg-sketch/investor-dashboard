@@ -1,6 +1,21 @@
 {
-  "updated": "2026-12-30T08:01:00+01:00",
+  "updated": "2027-01-01T08:02:00+01:00",
   "items": [
+    {
+      "id": "pr-spacexsi-grok5",
+      "type": "press",
+      "date": "2026-12-31",
+      "datetime": "2026-12-31T20:43:42Z",
+      "timeSource": "Official SpaceXSI X post announcing Grok 5; official release page lists 31 December 2026",
+      "title": "Introducing Grok 5",
+      "source": "SpaceX Super Intelligence",
+      "url": "https://spacexsi.com/news/grok-5",
+      "topics": [
+        "Grok",
+        "AI compute"
+      ],
+      "summary": "SpaceX Super Intelligence launched Grok 5 in beta as its new frontier model for coding, engineering and knowledge work. During the beta, API pricing is discounted by 50% and usage limits are substantially higher."
+    },
     {
       "id": "pr-nrol159",
       "type": "press",
